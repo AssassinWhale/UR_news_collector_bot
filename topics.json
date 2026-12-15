@@ -1,0 +1,119 @@
+[
+  {
+    "id": "bongda",
+    "emoji": "⚽",
+    "name": "Bóng đá",
+    "hint": "Bóng đá châu Âu: Ngoại hạng Anh, Champions League, La Liga (kết quả trận đấu, chuyển nhượng, tin lớn về CLB và cầu thủ).",
+    "max_items": 7,
+    "feeds": [
+      {"name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml"},
+      {"name": "The Guardian", "url": "https://www.theguardian.com/football/rss"},
+      {"name": "Sky Sports", "url": "https://www.skysports.com/rss/12040"},
+      {"name": "VnExpress", "url": "https://vnexpress.net/rss/bong-da.rss"},
+      {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/the-thao.rss"},
+      {"name": "Dân trí", "url": "https://dantri.com.vn/rss/the-thao.rss"},
+      {"name": "Google News (EN)", "gnews": "Premier League OR \"Champions League\" OR \"La Liga\"", "lang": "en"},
+      {"name": "Google News (VI)", "gnews": "\"Ngoại hạng Anh\" OR \"Champions League\" OR \"La Liga\"", "lang": "vi"}
+    ]
+  },
+  {
+    "id": "cr7",
+    "emoji": "🐐",
+    "name": "Cristiano Ronaldo (CR7)",
+    "hint": "Chỉ tin thực sự về Cristiano Ronaldo: thi đấu cho CLB, tuyển Bồ Đào Nha, kỷ lục, phát biểu, hợp đồng. Bỏ bài chỉ nhắc tên anh ấy qua loa.",
+    "max_items": 4,
+    "feeds": [
+      {"name": "Google News (EN)", "gnews": "\"Cristiano Ronaldo\"", "lang": "en"},
+      {"name": "Google News (VI)", "gnews": "\"Cristiano Ronaldo\" OR \"Ronaldo\" OR \"CR7\"", "lang": "vi"}
+    ]
+  },
+  {
+    "id": "dtvn",
+    "emoji": "🇻🇳",
+    "name": "Đội tuyển Việt Nam",
+    "hint": "Đội tuyển bóng đá quốc gia Việt Nam (nam, nữ, các lứa U): lịch thi đấu, kết quả, danh sách, HLV, bốc thăm.",
+    "max_items": 4,
+    "feeds": [
+      {"name": "Google News (VI)", "gnews": "\"đội tuyển Việt Nam\" OR \"tuyển Việt Nam\" bóng đá", "lang": "vi"},
+      {"name": "VnExpress", "url": "https://vnexpress.net/rss/bong-da.rss"},
+      {"name": "Dân trí", "url": "https://dantri.com.vn/rss/the-thao.rss"},
+      {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/the-thao.rss"}
+    ]
+  },
+  {
+    "id": "game",
+    "emoji": "🎮",
+    "name": "Game",
+    "hint": "Tin game: game mới ra mắt hoặc công bố, bản cập nhật lớn, ngành công nghiệp game, sự kiện, phần cứng chơi game. Bỏ tin khuyến mãi nhỏ lẻ.",
+    "max_items": 6,
+    "feeds": [
+      {"name": "IGN", "url": "https://feeds.ign.com/ign/games-all"},
+      {"name": "PC Gamer", "url": "https://www.pcgamer.com/rss/"},
+      {"name": "Eurogamer", "url": "https://www.eurogamer.net/feed"},
+      {"name": "GameSpot", "url": "https://www.gamespot.com/feeds/news/"},
+      {"name": "Kotaku", "url": "https://kotaku.com/rss"},
+      {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/game.rss"},
+      {"name": "Google News (GameK)", "gnews": "site:gamek.vn", "lang": "vi"}
+    ]
+  },
+  {
+    "id": "ai",
+    "emoji": "🤖",
+    "name": "AI",
+    "hint": "Trí tuệ nhân tạo: mô hình mới, sản phẩm AI, nghiên cứu đáng chú ý, chính sách và quy định về AI, thương vụ lớn của OpenAI, Google, Anthropic, Meta, Nvidia...",
+    "max_items": 7,
+    "feeds": [
+      {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
+      {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+      {"name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/"},
+      {"name": "Hacker News", "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+Gemini&points=100"},
+      {"name": "VnExpress Số hóa", "url": "https://vnexpress.net/rss/so-hoa.rss"},
+      {"name": "Google News (VI)", "gnews": "\"trí tuệ nhân tạo\" OR ChatGPT OR Gemini OR Claude", "lang": "vi"}
+    ]
+  },
+  {
+    "id": "suckhoe",
+    "emoji": "🩺",
+    "name": "Sức khỏe",
+    "note": "Chỉ mang tính tham khảo, không thay thế tư vấn của bác sĩ.",
+    "hint": "Sức khỏe và y tế: dịch bệnh, cảnh báo của cơ quan y tế, nghiên cứu y học đáng tin cậy, dinh dưỡng, thuốc và vaccine mới. Bỏ mẹo chữa bệnh thiếu căn cứ và quảng cáo.",
+    "max_items": 6,
+    "feeds": [
+      {"name": "VnExpress", "url": "https://vnexpress.net/rss/suc-khoe.rss"},
+      {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/suc-khoe.rss"},
+      {"name": "Dân trí", "url": "https://dantri.com.vn/rss/suc-khoe.rss"},
+      {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/suc-khoe.rss"},
+      {"name": "WHO", "url": "https://www.who.int/rss-feeds/news-english.xml"},
+      {"name": "Google News (EN)", "gnews": "\"health study\" OR \"outbreak\" OR \"FDA approves\"", "lang": "en"}
+    ]
+  },
+  {
+    "id": "chinhphu",
+    "emoji": "🏛",
+    "name": "Thông tin Chính phủ",
+    "hint": "Chính phủ và các bộ ngành Việt Nam: nghị định, nghị quyết, quyết định, chỉ đạo của Thủ tướng, thay đổi về luật, thuế, lương, bảo hiểm, giáo dục, giao thông ảnh hưởng trực tiếp đến người dân.",
+    "max_items": 6,
+    "feeds": [
+      {"name": "Báo Chính phủ", "gnews": "site:baochinhphu.vn", "lang": "vi"},
+      {"name": "Cổng TTĐT Chính phủ", "gnews": "site:chinhphu.vn", "lang": "vi"},
+      {"name": "VnExpress", "url": "https://vnexpress.net/rss/thoi-su.rss"},
+      {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/thoi-su.rss"},
+      {"name": "Google News (VI)", "gnews": "\"Thủ tướng\" OR \"Chính phủ\" OR \"nghị định\" OR \"Quốc hội\"", "lang": "vi"}
+    ]
+  },
+  {
+    "id": "nguoinoitieng",
+    "emoji": "⭐",
+    "name": "Người nổi tiếng",
+    "note": "Đã lọc bớt tin đồn chưa kiểm chứng.",
+    "hint": "Showbiz và người nổi tiếng trong nước và quốc tế (ca sĩ, diễn viên, người mẫu, nghệ sĩ): dự án mới, giải thưởng, sự kiện công khai. Bỏ tin đồn chưa kiểm chứng, đời tư nhạy cảm, bê bối chưa có kết luận.",
+    "max_items": 6,
+    "feeds": [
+      {"name": "VnExpress", "url": "https://vnexpress.net/rss/giai-tri.rss"},
+      {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/giai-tri.rss"},
+      {"name": "Dân trí", "url": "https://dantri.com.vn/rss/giai-tri.rss"},
+      {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/giai-tri.rss"},
+      {"name": "BBC Entertainment", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"}
+    ]
+  }
+]
