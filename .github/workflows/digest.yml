@@ -1,0 +1,64 @@
+name: Bản tin 6h-12h-21h
+
+on:
+  schedule:
+    # GitHub dùng giờ UTC. Giờ Việt Nam = UTC + 7
+    - cron: "0 23 * * *"   # 06:00 giờ Việt Nam
+    - cron: "0 5 * * *"    # 12:00 giờ Việt Nam
+    - cron: "0 14 * * *"   # 21:00 giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "digest = gửi bản tin, feeds = kiểm tra các nguồn tin còn sống không"
+        type: choice
+        options: [digest, feeds]
+        default: digest
+      hours:
+        description: "Chạy thử: lấy tin trong N giờ gần nhất (để trống = theo khung giờ chuẩn)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tạo và gửi bản tin
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          MODE: ${{ github.event.inputs.mode }}
+          HOURS: ${{ github.event.inputs.hours }}
+        run: |
+          MODE="${MODE:-digest}"
+          if [ "$MODE" = "feeds" ]; then
+            python3 digest.py feeds
+          elif [ -n "$HOURS" ]; then
+            python3 digest.py digest --hours "$HOURS"
+          else
+            python3 digest.py digest
+          fi
+
+      - name: Lưu thay đổi (nếu có)
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add prefs.json keepalive.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Cập nhật tự động"
+            for i in 1 2 3; do
+              git pull --rebase -q && git push -q && break
+              sleep 5
+            done
+          fi
