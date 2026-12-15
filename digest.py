@@ -34,7 +34,7 @@ TG_LIMIT = 3800                   # Telegram giới hạn ~4096 ký tự mỗi t
 PER_FEED_CAP = 25                 # tối đa số bài lấy từ mỗi nguồn
 TOPIC_CAP = 60                    # tối đa số bài đưa cho AI mỗi chủ đề
 GEMINI_PAUSE = 4                  # nghỉ giữa các lần gọi AI (gói miễn phí giới hạn tốc độ)
-DEFAULT_MODELS = ["gemini-flash-latest", "gemini-3.8-flash", "gemini-2.5-flash"]
+DEFAULT_MODELS = ["gemini-3.5-flash-lite", "gemini-2.5-flash"]
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 DRY = False
