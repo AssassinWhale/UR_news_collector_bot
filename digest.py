@@ -161,6 +161,15 @@ def parse_dt(s):
     if not s:
         return None
     s = s.strip()
+    # "GMT+7" / "+07" (GameK, Genk) -> "+0700"
+    s = re.sub(r"\s(?:GMT|UTC)?([+-])(\d{1,2})(?::?(\d{2}))?$",
+               lambda m: f" {m.group(1)}{int(m.group(2)):02d}{m.group(3) or '00'}", s)
+    # "12/16/2026 4:27:00 PM" (Báo Chính phủ, giờ Việt Nam)
+    m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4}) (\d{1,2}):(\d{2})(?::(\d{2}))?\s*([AP]M)?$", s, re.I)
+    if m:
+        mo, dd, yy, hh, mi, ss, ap = m.groups()
+        hh = int(hh) % 12 + (12 if ap and ap.upper() == "PM" else 0) if ap else int(hh)
+        return datetime(int(yy), int(mo), int(dd), hh, int(mi), int(ss or 0), tzinfo=VN).astimezone(timezone.utc)
     try:
         d = parsedate_to_datetime(s)
     except Exception:
@@ -258,6 +267,9 @@ def select_articles(topic, fetched, start, end, sent_links=(), sent_titles=()):
     for f in topic["feeds"]:
         items, _err = fetched.get(feed_url(f), ([], "chưa tải"))
         sel = [a for a in items if a["dt"] and start <= a["dt"] < end]
+        kw = [k.lower() for k in topic.get("keywords", [])]
+        if kw and not f.get("gnews"):  # nguồn chung (vd. thể thao): chỉ lấy bài có nhắc từ khóa
+            sel = [a for a in sel if any(k in (a["title"] + " " + a["desc"]).lower() for k in kw)]
         sel.sort(key=lambda a: a["dt"], reverse=True)
         for a in sel[:PER_FEED_CAP]:
             nt = norm_title(a["title"])

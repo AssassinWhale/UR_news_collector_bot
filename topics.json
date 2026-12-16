@@ -44,6 +44,18 @@
         "name": "Google News (Tuyển VN)",
         "gnews": "\"đội tuyển Việt Nam\" OR \"tuyển Việt Nam\" bóng đá",
         "lang": "vi"
+      },
+      {
+        "name": "VietNamNet",
+        "url": "https://vietnamnet.vn/rss/the-thao.rss"
+      },
+      {
+        "name": "Thanh Niên",
+        "url": "https://thanhnien.vn/rss/the-thao.rss"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/espn/rss/soccer/news"
       }
     ],
     "style": "brief"
@@ -64,9 +76,25 @@
         "name": "Google News (VI)",
         "gnews": "\"Cristiano Ronaldo\" OR \"Ronaldo\" OR \"CR7\"",
         "lang": "vi"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/espn/rss/soccer/news"
+      },
+      {
+        "name": "VietNamNet",
+        "url": "https://vietnamnet.vn/rss/the-thao.rss"
+      },
+      {
+        "name": "VnExpress",
+        "url": "https://vnexpress.net/rss/the-thao.rss"
       }
     ],
-    "style": "detail"
+    "style": "detail",
+    "keywords": [
+      "Ronaldo",
+      "CR7"
+    ]
   },
   {
     "id": "game",
@@ -100,9 +128,8 @@
         "url": "https://thanhnien.vn/rss/cong-nghe/game.rss"
       },
       {
-        "name": "Google News (GameK)",
-        "gnews": "site:gamek.vn",
-        "lang": "vi"
+        "name": "GameK",
+        "url": "https://gamek.vn/home.rss"
       }
     ],
     "style": "brief"
@@ -139,6 +166,10 @@
         "name": "Google News (VI)",
         "gnews": "\"trí tuệ nhân tạo\" OR ChatGPT OR Gemini OR Claude",
         "lang": "vi"
+      },
+      {
+        "name": "Genk AI",
+        "url": "https://genk.vn/rss/ai.rss"
       }
     ],
     "style": "brief"
@@ -175,6 +206,14 @@
         "name": "Google News (EN)",
         "gnews": "\"health study\" OR \"outbreak\" OR \"FDA approves\"",
         "lang": "en"
+      },
+      {
+        "name": "VietNamNet",
+        "url": "https://vietnamnet.vn/suc-khoe.rss"
+      },
+      {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/rss/health_medicine.xml"
       }
     ],
     "style": "brief"
@@ -188,8 +227,7 @@
     "feeds": [
       {
         "name": "Báo Chính phủ",
-        "gnews": "site:baochinhphu.vn",
-        "lang": "vi"
+        "url": "https://baochinhphu.vn/home.rss"
       },
       {
         "name": "Cổng TTĐT Chính phủ",
@@ -208,6 +246,14 @@
         "name": "Google News (VI)",
         "gnews": "\"Thủ tướng\" OR \"Chính phủ\" OR \"nghị định\" OR \"Quốc hội\"",
         "lang": "vi"
+      },
+      {
+        "name": "Thanh Niên Chính trị",
+        "url": "https://thanhnien.vn/rss/chinh-tri.rss"
+      },
+      {
+        "name": "VietNamNet",
+        "url": "https://vietnamnet.vn/thoi-su.rss"
       }
     ],
     "style": "detail"
@@ -238,6 +284,10 @@
       {
         "name": "BBC Entertainment",
         "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+      },
+      {
+        "name": "VietNamNet",
+        "url": "https://vietnamnet.vn/rss/giai-tri.rss"
       }
     ],
     "style": "brief"
