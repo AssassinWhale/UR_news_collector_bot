@@ -1,11 +1,6 @@
-name: Bản tin 6h-12h-21h
+name: Bản tin 6h-12h-18h-21h
 
 on:
-  schedule:
-    # GitHub dùng giờ UTC. Giờ Việt Nam = UTC + 7
-    - cron: "50 22 * * *"   # 06:00 giờ Việt Nam
-    - cron: "50 4 * * *"    # 12:00 giờ Việt Nam
-    - cron: "50 13 * * *"   # 21:00 giờ Việt Nam
   workflow_dispatch:
     inputs:
       mode:
@@ -54,7 +49,7 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add prefs.json keepalive.txt
+          git add keepalive.txt sent.json
           if ! git diff --cached --quiet; then
             git commit -m "Cập nhật tự động"
             for i in 1 2 3; do

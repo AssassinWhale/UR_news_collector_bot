@@ -59,7 +59,7 @@ Trong kho, vào **Settings → Secrets and variables → Actions → New reposit
 ### Bước 6. Chạy thử
 
 1. Vào tab **Actions**. Nếu GitHub hỏi, bấm nút cho phép chạy workflow.
-2. Chọn **Bản tin 6h-12h-21h** ở cột trái, bấm **Run workflow**, ô `mode` chọn `feeds` rồi chạy. Sau khoảng 1 phút bot gửi vào Telegram danh sách nguồn nào còn hoạt động. Nguồn nào lỗi thì có thể bỏ qua, bot vẫn chạy bình thường với các nguồn còn lại (xem phần Tuỳ chỉnh để sửa).
+2. Chọn **Bản tin 6h-12h-18h-21h** ở cột trái, bấm **Run workflow**, ô `mode` chọn `feeds` rồi chạy. Sau khoảng 1 phút bot gửi vào Telegram danh sách nguồn nào còn hoạt động. Nguồn nào lỗi thì có thể bỏ qua, bot vẫn chạy bình thường với các nguồn còn lại (xem phần Tuỳ chỉnh để sửa).
 3. Chạy lại lần nữa, lần này `mode` chọn `digest` và ô `hours` điền `12`. Sau khoảng 2 phút bạn nhận một bản tin thử gồm tin 12 giờ gần nhất.
 
 Xong. Từ giờ bot tự gửi vào 6h, 12h, 18h, 21h mỗi ngày.
