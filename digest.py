@@ -29,6 +29,7 @@ from email.utils import parsedate_to_datetime
 ROOT = os.path.dirname(os.path.abspath(__file__))
 VN = timezone(timedelta(hours=7))
 SLOT_HOURS = (6, 12, 21)          # giờ gửi bản tin (giờ Việt Nam)
+CUTOFF_LEAD = timedelta(minutes=10)  # mốc cắt tin sớm hơn giờ gửi 10 phút (khớp lịch chạy 5h50, 11h50, 20h50)
 UA = "Mozilla/5.0 (compatible; NewsDigestBot/1.0)"
 TG_LIMIT = 3800                   # Telegram giới hạn ~4096 ký tự mỗi tin nhắn
 PER_FEED_CAP = 25                 # tối đa số bài lấy từ mỗi nguồn
@@ -108,14 +109,19 @@ def save_prefs(enabled_ids):
 # Khung giờ
 # ----------------------------------------------------------------------------
 def pick_slot(now):
-    """Trả về (bắt đầu, kết thúc) của khung giờ gần nhất đã tới (21h→6h, 6h→12h, 12h→21h)."""
+    """Trả về (bắt đầu, kết thúc) của khung tin gần nhất đã tới.
+
+    Các mốc cắt là 20h50, 5h50, 11h50 (sớm hơn giờ gửi 10 phút). Hai khung liền nhau
+    dùng chung một mốc nên không bao giờ hở hay trùng tin, dù GitHub chạy trễ bao lâu.
+    Giờ gửi danh nghĩa của bản tin = mốc kết thúc + 10 phút (6h, 12h, 21h).
+    """
     cands = []
     for dd in (-2, -1, 0, 1):
         day = (now + timedelta(days=dd)).date()
         for h in SLOT_HOURS:
-            cands.append(datetime(day.year, day.month, day.day, h, tzinfo=VN))
+            cands.append(datetime(day.year, day.month, day.day, h, tzinfo=VN) - CUTOFF_LEAD)
     cands.sort()
-    end = max(c for c in cands if c <= now + timedelta(minutes=30))
+    end = max(c for c in cands if c <= now + timedelta(minutes=2))
     start = max(c for c in cands if c < end)
     return start, end
 
@@ -461,14 +467,16 @@ def cmd_digest(args):
     now = datetime.now(VN)
     if args.hours:
         end, start = now, now - timedelta(hours=args.hours)
+        label = now
     else:
         start, end = pick_slot(now)
+        label = end + CUTOFF_LEAD  # giờ gửi danh nghĩa: 6h, 12h hoặc 21h
     log(f"Khung giờ: {start:%d/%m %H:%M} → {end:%d/%m %H:%M}; chủ đề bật: {', '.join(enabled) or '(không có)'}")
 
     # Giữ lịch chạy của GitHub luôn "sống": ghi file keepalive mỗi thứ Hai khi chạy bản tin 6h
-    if not args.hours and end.hour == 6 and end.weekday() == 0:
+    if not args.hours and label.hour == 6 and label.weekday() == 0:
         with open(os.path.join(ROOT, "keepalive.txt"), "w", encoding="utf-8") as f:
-            f.write(f"Cập nhật lần cuối: {end:%d/%m/%Y}\nFile này giúp GitHub không tự tắt lịch chạy khi kho lưu trữ lâu không có hoạt động.\n")
+            f.write(f"Cập nhật lần cuối: {label:%d/%m/%Y}\nFile này giúp GitHub không tự tắt lịch chạy khi kho lưu trữ lâu không có hoạt động.\n")
 
     if not DRY:
         try:
@@ -513,7 +521,7 @@ def cmd_digest(args):
         topic_msgs.extend(render_topic(t, entries, arts, ai_ok))
 
     names = " · ".join(f"{t['emoji']} {t['name']}" for t in topics) or "chưa bật chủ đề nào (gõ /chude)"
-    header = (f"🗞 <b>Bản tin {end:%H:%M} · {end:%d/%m}</b>\n"
+    header = (f"🗞 <b>Bản tin {label:%H:%M} · {label:%d/%m}</b>\n"
               f"<i>Tin từ {start:%H:%M %d/%m} đến {end:%H:%M %d/%m}</i>\n{esc(names)}")
     send_message(token, chat, header)
     for m in topic_msgs:
