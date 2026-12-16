@@ -5,7 +5,6 @@ Chỉ dùng thư viện chuẩn của Python, không cần pip install.
 
 Lệnh:
   python3 digest.py digest [--hours N] [--dry-run]   tạo và gửi bản tin
-  python3 digest.py poll                             xử lý nút bấm / lệnh trong Telegram
   python3 digest.py feeds [--dry-run]                kiểm tra các nguồn RSS còn sống không
 
 Biến môi trường:
@@ -28,8 +27,8 @@ from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 VN = timezone(timedelta(hours=7))
-SLOT_HOURS = (6, 12, 21)          # giờ gửi bản tin (giờ Việt Nam)
-CUTOFF_LEAD = timedelta(minutes=10)  # mốc cắt tin sớm hơn giờ gửi 10 phút (khớp lịch chạy 5h50, 11h50, 20h50)
+SLOT_HOURS = (6, 12, 18, 21)         # giờ gửi bản tin (giờ Việt Nam)
+CUTOFF_LEAD = timedelta(minutes=10)  # mốc cắt tin sớm hơn giờ gửi 10 phút (khớp lịch chạy 5h50, 11h50, 17h50, 20h50)
 UA = "Mozilla/5.0 (compatible; NewsDigestBot/1.0)"
 TG_LIMIT = 3800                   # Telegram giới hạn ~4096 ký tự mỗi tin nhắn
 PER_FEED_CAP = 25                 # tối đa số bài lấy từ mỗi nguồn
@@ -94,27 +93,15 @@ def load_topics():
     return load_json("topics.json", [])
 
 
-def load_prefs(topics):
-    ids = [t["id"] for t in topics]
-    p = load_json("prefs.json", None)
-    if not isinstance(p, dict) or "enabled" not in p:
-        return ids  # mặc định bật hết
-    return [i for i in ids if i in p["enabled"]]
-
-
-def save_prefs(enabled_ids):
-    save_json("prefs.json", {"enabled": list(enabled_ids)})
-
-
 # ----------------------------------------------------------------------------
 # Khung giờ
 # ----------------------------------------------------------------------------
 def pick_slot(now):
     """Trả về (bắt đầu, kết thúc) của khung tin gần nhất đã tới.
 
-    Các mốc cắt là 20h50, 5h50, 11h50 (sớm hơn giờ gửi 10 phút). Hai khung liền nhau
+    Các mốc cắt là 20h50, 5h50, 11h50, 17h50 (sớm hơn giờ gửi 10 phút). Hai khung liền nhau
     dùng chung một mốc nên không bao giờ hở hay trùng tin, dù GitHub chạy trễ bao lâu.
-    Giờ gửi danh nghĩa của bản tin = mốc kết thúc + 10 phút (6h, 12h, 21h).
+    Giờ gửi danh nghĩa của bản tin = mốc kết thúc + 10 phút (6h, 12h, 18h, 21h).
     """
     cands = []
     for dd in (-2, -1, 0, 1):
@@ -565,9 +552,7 @@ def render_topic(topic, entries, arts, ai_ok):
 # Lệnh: digest
 # ----------------------------------------------------------------------------
 def cmd_digest(args):
-    topics_all = load_topics()
-    enabled = load_prefs(topics_all)
-    topics = [t for t in topics_all if t["id"] in enabled]
+    topics = load_topics()
     token, chat = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHAT_ID")
     api_key = env("GEMINI_API_KEY")
     if not DRY and not (token and chat):
@@ -580,8 +565,8 @@ def cmd_digest(args):
         label = now
     else:
         start, end = pick_slot(now)
-        label = end + CUTOFF_LEAD  # giờ gửi danh nghĩa: 6h, 12h hoặc 21h
-    log(f"Khung giờ: {start:%d/%m %H:%M} → {end:%d/%m %H:%M}; chủ đề bật: {', '.join(enabled) or '(không có)'}")
+        label = end + CUTOFF_LEAD  # giờ gửi danh nghĩa: 6h, 12h, 18h hoặc 21h
+    log(f"Khung giờ: {start:%d/%m %H:%M} → {end:%d/%m %H:%M}; chủ đề: {', '.join(t['id'] for t in topics) or '(không có)'}")
 
     # Giữ lịch chạy của GitHub luôn "sống": ghi file keepalive mỗi thứ Hai khi chạy bản tin 6h
     if not args.hours and label.hour == 6 and label.weekday() == 0:
@@ -589,13 +574,10 @@ def cmd_digest(args):
             f.write(f"Cập nhật lần cuối: {label:%d/%m/%Y}\nFile này giúp GitHub không tự tắt lịch chạy khi kho lưu trữ lâu không có hoạt động.\n")
 
     if not DRY:
-        try:
-            tg(token, "setMyCommands", {"commands": [
-                {"command": "chude", "description": "Chọn chủ đề nhận tin"},
-                {"command": "help", "description": "Hướng dẫn"},
-            ]})
+        try:  # xóa menu lệnh cũ (/chude, /help) khỏi Telegram
+            tg(token, "deleteMyCommands", {})
         except Exception as e:  # noqa: BLE001
-            log("setMyCommands lỗi (bỏ qua):", e)
+            log("deleteMyCommands lỗi (bỏ qua):", e)
 
     fetched, unique = fetch_all(topics)
     failed = sorted({unique[u].get("name", u) + (f" ({u.split('/')[2]})" if unique[u].get("url") else "")
@@ -634,7 +616,7 @@ def cmd_digest(args):
             continue
         topic_msgs.extend(render_topic(t, entries, arts, ai_ok))
 
-    names = " · ".join(f"{t['emoji']} {t['name']}" for t in topics) or "chưa bật chủ đề nào (gõ /chude)"
+    names = " · ".join(f"{t['emoji']} {t['name']}" for t in topics) or "chưa có chủ đề nào trong topics.json"
     header = (f"🗞 <b>Bản tin {label:%H:%M} · {label:%d/%m}</b>\n"
               f"<i>Tin từ {start:%H:%M %d/%m} đến {end:%H:%M %d/%m}</i>\n{esc(names)}")
     send_message(token, chat, header)
@@ -683,100 +665,10 @@ def cmd_feeds(args):
 
 
 # ----------------------------------------------------------------------------
-# Lệnh: poll (nút chọn chủ đề)
-# ----------------------------------------------------------------------------
-def keyboard(topics, enabled):
-    rows, row = [], []
-    for t in topics:
-        mark = "✅" if t["id"] in enabled else "⬜"
-        row.append({"text": f"{mark} {t['emoji']} {t['name']}", "callback_data": "t:" + t["id"]})
-        if len(row) == 2:
-            rows.append(row)
-            row = []
-    if row:
-        rows.append(row)
-    rows.append([{"text": "Bật tất cả", "callback_data": "all"}, {"text": "Tắt tất cả", "callback_data": "none"}])
-    return {"inline_keyboard": rows}
-
-
-MENU_TEXT = ("⚙️ <b>Chọn chủ đề nhận tin</b>\nBấm để bật hoặc tắt. Bản tin gửi lúc 6h, 12h và 21h.\n"
-             "<i>Thay đổi có hiệu lực từ bản tin kế tiếp.</i>")
-HELP_TEXT = ("Mình gửi bản tin tổng hợp 3 lần mỗi ngày: 6h, 12h và 21h (giờ Việt Nam).\n\n"
-             "/chude: chọn chủ đề muốn nhận\n/help: xem lại hướng dẫn này\n\n"
-             "Các nút bấm được xử lý định kỳ nên có thể phản hồi chậm vài phút.")
-
-
-def cmd_poll(args):
-    token, chat = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHAT_ID")
-    if not token or not chat:
-        log("Chưa có TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID, bỏ qua.")
-        return 0
-    topics = load_topics()
-    ids = [t["id"] for t in topics]
-    enabled = set(load_prefs(topics))
-    before = set(enabled)
-    menu_msgs, want_menu, want_help = set(), False, False
-    offset = None
-    while True:
-        payload = {"timeout": 0, "limit": 100, "allowed_updates": ["message", "callback_query"]}
-        if offset:
-            payload["offset"] = offset
-        ups = tg(token, "getUpdates", payload).get("result", [])
-        if not ups:
-            break
-        for u in ups:
-            offset = u["update_id"] + 1
-            msg = u.get("message")
-            if msg and str(msg.get("chat", {}).get("id")) == chat:
-                words = (msg.get("text") or "").strip().split()
-                cmd = words[0].split("@")[0].lower() if words else ""
-                if cmd in ("/start", "/help"):
-                    want_help = True
-                    want_menu = want_menu or cmd == "/start"
-                elif cmd in ("/chude", "/menu", "/topics"):
-                    want_menu = True
-            cq = u.get("callback_query")
-            if cq:
-                m = cq.get("message") or {}
-                if str(m.get("chat", {}).get("id")) == chat:
-                    d = cq.get("data", "")
-                    if d.startswith("t:") and d[2:] in ids:
-                        enabled ^= {d[2:]}
-                    elif d == "all":
-                        enabled = set(ids)
-                    elif d == "none":
-                        enabled = set()
-                    if m.get("message_id"):
-                        menu_msgs.add(m["message_id"])
-                try:
-                    tg(token, "answerCallbackQuery", {"callback_query_id": cq["id"], "text": "Đã ghi nhận ✔"})
-                except Exception:  # noqa: BLE001 - nút đã quá cũ, không sao
-                    pass
-    final = [i for i in ids if i in enabled]
-    if enabled != before:
-        save_prefs(final)
-        log("Đã lưu chủ đề:", ", ".join(final) or "(trống)")
-    for mid in menu_msgs:
-        try:
-            tg(token, "editMessageReplyMarkup",
-               {"chat_id": chat, "message_id": mid, "reply_markup": keyboard(topics, set(final))})
-        except Exception as e:  # noqa: BLE001 - "message is not modified" v.v.
-            log("editMessageReplyMarkup:", e)
-    if enabled != before:
-        names = ", ".join(t["name"] for t in topics if t["id"] in enabled) or "chưa bật chủ đề nào"
-        send_message(token, chat, f"✔ Đã lưu. Chủ đề đang bật: {esc(names)}")
-    if want_help:
-        send_message(token, chat, esc(HELP_TEXT))
-    if want_menu:
-        send_message(token, chat, MENU_TEXT, keyboard(topics, set(final)))
-    return 0
-
-
-# ----------------------------------------------------------------------------
 def main(argv=None):
     global DRY
     ap = argparse.ArgumentParser(description="Bot tổng hợp tin tức gửi Telegram")
-    ap.add_argument("cmd", choices=["digest", "poll", "feeds"])
+    ap.add_argument("cmd", choices=["digest", "feeds"])
     ap.add_argument("--hours", type=float, default=None, help="chạy thử: lấy tin trong N giờ gần nhất")
     ap.add_argument("--dry-run", action="store_true", help="in ra màn hình thay vì gửi Telegram")
     args = ap.parse_args(argv)
@@ -784,7 +676,7 @@ def main(argv=None):
     if args.hours is not None and not (0 < args.hours <= 168):
         log("--hours phải nằm trong khoảng 0 đến 168")
         return 2
-    return {"digest": cmd_digest, "poll": cmd_poll, "feeds": cmd_feeds}[args.cmd](args)
+    return {"digest": cmd_digest, "feeds": cmd_feeds}[args.cmd](args)
 
 
 if __name__ == "__main__":
