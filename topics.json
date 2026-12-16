@@ -52,7 +52,7 @@
       {"name": "Eurogamer", "url": "https://www.eurogamer.net/feed"},
       {"name": "GameSpot", "url": "https://www.gamespot.com/feeds/news/"},
       {"name": "Kotaku", "url": "https://kotaku.com/rss"},
-      {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/game.rss"},
+      {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/cong-nghe/game.rss"},
       {"name": "Google News (GameK)", "gnews": "site:gamek.vn", "lang": "vi"}
     ]
   },
@@ -66,7 +66,7 @@
       {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
       {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
       {"name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/"},
-      {"name": "Hacker News", "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+Gemini&points=100"},
+      {"name": "Google News (EN)", "gnews": "\"artificial intelligence\" OR OpenAI OR Anthropic OR Gemini OR Nvidia", "lang": "en"},
       {"name": "VnExpress Số hóa", "url": "https://vnexpress.net/rss/so-hoa.rss"},
       {"name": "Google News (VI)", "gnews": "\"trí tuệ nhân tạo\" OR ChatGPT OR Gemini OR Claude", "lang": "vi"}
     ]
