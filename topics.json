@@ -9,7 +9,7 @@
       {"name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml"},
       {"name": "The Guardian", "url": "https://www.theguardian.com/football/rss"},
       {"name": "Sky Sports", "url": "https://www.skysports.com/rss/12040"},
-      {"name": "VnExpress", "url": "https://vnexpress.net/rss/bong-da.rss"},
+      {"name": "VnExpress", "url": "https://vnexpress.net/rss/the-thao.rss"},
       {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/the-thao.rss"},
       {"name": "Dân trí", "url": "https://dantri.com.vn/rss/the-thao.rss"},
       {"name": "Google News (EN)", "gnews": "Premier League OR \"Champions League\" OR \"La Liga\"", "lang": "en"},
@@ -35,7 +35,7 @@
     "max_items": 4,
     "feeds": [
       {"name": "Google News (VI)", "gnews": "\"đội tuyển Việt Nam\" OR \"tuyển Việt Nam\" bóng đá", "lang": "vi"},
-      {"name": "VnExpress", "url": "https://vnexpress.net/rss/bong-da.rss"},
+      {"name": "VnExpress", "url": "https://vnexpress.net/rss/the-thao.rss"},
       {"name": "Dân trí", "url": "https://dantri.com.vn/rss/the-thao.rss"},
       {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/the-thao.rss"}
     ]
@@ -67,7 +67,7 @@
       {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
       {"name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/"},
       {"name": "Google News (EN)", "gnews": "\"artificial intelligence\" OR OpenAI OR Anthropic OR Gemini OR Nvidia", "lang": "en"},
-      {"name": "VnExpress Số hóa", "url": "https://vnexpress.net/rss/so-hoa.rss"},
+      {"name": "VnExpress Công nghệ", "url": "https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss"},
       {"name": "Google News (VI)", "gnews": "\"trí tuệ nhân tạo\" OR ChatGPT OR Gemini OR Claude", "lang": "vi"}
     ]
   },
@@ -75,7 +75,6 @@
     "id": "suckhoe",
     "emoji": "🩺",
     "name": "Sức khỏe",
-    "note": "Chỉ mang tính tham khảo, không thay thế tư vấn của bác sĩ.",
     "hint": "Sức khỏe và y tế: dịch bệnh, cảnh báo của cơ quan y tế, nghiên cứu y học đáng tin cậy, dinh dưỡng, thuốc và vaccine mới. Bỏ mẹo chữa bệnh thiếu căn cứ và quảng cáo.",
     "max_items": 6,
     "feeds": [
@@ -83,7 +82,7 @@
       {"name": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/suc-khoe.rss"},
       {"name": "Dân trí", "url": "https://dantri.com.vn/rss/suc-khoe.rss"},
       {"name": "Thanh Niên", "url": "https://thanhnien.vn/rss/suc-khoe.rss"},
-      {"name": "WHO", "url": "https://www.who.int/rss-feeds/news-english.xml"},
+      {"name": "WHO", "gnews": "site:who.int", "lang": "en"},
       {"name": "Google News (EN)", "gnews": "\"health study\" OR \"outbreak\" OR \"FDA approves\"", "lang": "en"}
     ]
   },
@@ -105,7 +104,6 @@
     "id": "nguoinoitieng",
     "emoji": "⭐",
     "name": "Người nổi tiếng",
-    "note": "Đã lọc bớt tin đồn chưa kiểm chứng.",
     "hint": "Showbiz và người nổi tiếng trong nước và quốc tế (ca sĩ, diễn viên, người mẫu, nghệ sĩ): dự án mới, giải thưởng, sự kiện công khai. Bỏ tin đồn chưa kiểm chứng, đời tư nhạy cảm, bê bối chưa có kết luận.",
     "max_items": 6,
     "feeds": [
