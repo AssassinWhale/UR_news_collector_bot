@@ -29,7 +29,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 VN = timezone(timedelta(hours=7))
 SLOT_HOURS = (6, 12, 18, 21)         # giờ gửi bản tin (giờ Việt Nam)
 CUTOFF_LEAD = timedelta(minutes=10)  # mốc cắt tin sớm hơn giờ gửi 10 phút (khớp lịch chạy 5h50, 11h50, 17h50, 20h50)
-UA = "Mozilla/5.0 (compatible; NewsDigestBot/1.0)"
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/131.0.0.0 Safari/537.36")  # một số báo chặn trình duyệt lạ
 TG_LIMIT = 3800                   # Telegram giới hạn ~4096 ký tự mỗi tin nhắn
 PER_FEED_CAP = 25                 # tối đa số bài lấy từ mỗi nguồn
 TOPIC_CAP = 60                    # tối đa số bài đưa cho AI mỗi chủ đề
@@ -54,10 +55,13 @@ def env(name):
 # ----------------------------------------------------------------------------
 # HTTP (tách riêng để dễ kiểm thử)
 # ----------------------------------------------------------------------------
-def http_get(url, timeout=25):
+def http_get(url, timeout=25, html_page=False):
+    accept = ("text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" if html_page
+              else "application/rss+xml, application/atom+xml, application/xml, text/xml, */*")
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
-        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+        "Accept": accept,
+        "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7",
     })
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
@@ -505,12 +509,23 @@ def extract_text(page):
     return " ".join(p for p in paras if len(p) >= 60)
 
 
-def fetch_article_text(url):
+def fetch_article(url):
+    """Trả về (thân bài, lý do lỗi nếu có)."""
     try:
-        return extract_text(http_get(url, timeout=20).decode("utf-8", "ignore"))
+        page = http_get(url, timeout=20, html_page=True).decode("utf-8", "ignore")
+    except urllib.error.HTTPError as e:
+        return "", f"HTTP {e.code}"
     except Exception as e:  # noqa: BLE001
-        log("  Không đọc được bài:", url[:70], type(e).__name__)
-        return ""
+        return "", type(e).__name__
+    text = extract_text(page)
+    return text, ("" if len(text) >= MIN_BODY else f"trang {len(page)//1024}KB, thân bài {len(text)} ký tự")
+
+
+def fetch_article_text(url):
+    text, why = fetch_article(url)
+    if why:
+        log("  Không đọc được bài:", url[:70], why)
+    return text
 
 
 def read_story(arts, ids):
@@ -742,8 +757,13 @@ def cmd_feeds(args):
     def readable(u):
         items = fetched[u][0]
         links = [a["link"] for a in sorted(items, key=lambda a: a["dt"] or datetime.min.replace(tzinfo=timezone.utc),
-                                           reverse=True) if "news.google.com" not in a["link"]][:2]
-        return u, any(len(fetch_article_text(l)) >= MIN_BODY for l in links) if links else False
+                                           reverse=True) if "news.google.com" not in a["link"]][:3]
+        why = "không có link bài"
+        for l in links:
+            _, why = fetch_article(l)
+            if not why:
+                return u, ""
+        return u, why
     with ThreadPoolExecutor(max_workers=8) as ex:
         read_ok = dict(ex.map(readable, [u for u, (items, err) in fetched.items() if not err and items]))
     now = datetime.now(timezone.utc)
@@ -754,8 +774,8 @@ def cmd_feeds(args):
         log(f"{'LỖI' if err else 'ok '} {len(items):3d} bài, mới nhất {newest}  {name}  {u[:70]}  {err or ''}")
         if err:
             bad.append(f"{name}: {err[:60]}")
-        elif u in read_ok and not read_ok[u]:
-            unreadable.append(f"{name} ({u.split('/')[2]})")
+        elif read_ok.get(u):
+            unreadable.append(f"{name} ({u.split('/')[2]}): {read_ok[u]}")
         elif not items or (dated and now - max(dated) > timedelta(days=3)):
             empty.append(name)
     msg = f"🔎 <b>Kiểm tra nguồn tin</b>\nHoạt động: {len(fetched) - len(bad)}/{len(fetched)}"
