@@ -1,4 +1,309 @@
 {
-  "slots": [],
-  "items": []
+  "slots": [
+    "2026-12-16T17:50:00+07:00"
+  ],
+  "items": [
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "CA TP.HCM tiếp đón Kuching City lúc 18h ngày 16/12 với mục tiêu giành trọn 3 điểm để củng cố vị trí.",
+      "links": [
+        "https://vietnamnet.vn/truc-tiep-bong-da-ca-tphcm-vs-kuching-city-18h-ngay-16-12-2585728.html",
+        "https://thanhnien.vn/nhan-dinh-clb-ca-tphcm-dau-kuching-city-co-hoi-vang-de-gianh-ve-di-tiep-olaha-manh-duc-bung-no-185261216122015304.htm"
+      ],
+      "titles": [
+        "trực tiếp bóng đá ca tphcm vs kuching city 4 tuyển thủ việt nam đá chính",
+        "nhận định clb ca tp hcm đấu kuching city cơ hội vàng để giành vé đi tiếp olaha mạnh đức bù"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "Lamine Yamal chạm mốc 250 triệu euro trên Transfermarkt, trở thành cầu thủ đắt giá nhất lịch sử.",
+      "links": [
+        "https://dantri.com.vn/the-thao/lamine-yamal-lap-ky-luc-tro-thanh-cau-thu-dat-gia-nhat-lich-su-20261216153155948.htm",
+        "https://vnexpress.net/noi-lo-qua-tai-o-tuoi-19-cua-lamine-yamal-5155539.html"
+      ],
+      "titles": [
+        "lamine yamal lập kỷ lục trở thành cầu thủ đắt giá nhất lịch sử",
+        "nỗi lo quá tải ở tuổi 19 của lamine yamal"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "Jurrien Timber gia hạn hợp đồng với Arsenal đến năm 2031.",
+      "links": [
+        "https://www.skysports.com/football/news/12040/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners"
+      ],
+      "titles": [
+        "timber signs new arsenal contract"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "Trọng tài Howard Webb thừa nhận Man City đáng lẽ được hưởng phạt đền trong trận gặp Arsenal.",
+      "links": [
+        "https://vnexpress.net/cong-bo-doan-hoi-thoai-var-gay-tranh-cai-o-tran-arsenal-man-city-5156817.html"
+      ],
+      "titles": [
+        "công bố đoạn hội thoại var gây tranh cãi ở trận arsenal man city"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "PSG gặp Mamelodi Sundowns trong trận chung kết Cup Liên lục địa 2026 lúc 23h ngày 16/12.",
+      "links": [
+        "https://vnexpress.net/dac-quyen-gay-tranh-cai-cua-chau-au-o-cup-lien-luc-dia-5156861.html"
+      ],
+      "titles": [
+        "đặc quyền gây tranh cãi của châu âu ở cup liên lục địa"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "Buriram United sử dụng HLV thứ 3 tại Shopee Cup 2026-2027 và vẫn chưa ghi bàn nào.",
+      "links": [
+        "https://tuoitre.vn/clb-duong-kim-vo-dich-dong-nam-a-co-hlv-thu-3-chi-sau-hai-tran-o-shopee-cup-100261216152119246.htm"
+      ],
+      "titles": [
+        "clb đương kim vô địch đông nam á có hlv thứ 3 chỉ sau hai trận ở shopee cup"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "Ipswich tụt xuống nhóm xuống hạng ở Ngoại hạng Anh sau chuỗi 9 trận không thắng.",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "no win in nine can o neil save big spending ipswich"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "bongda",
+      "h": "Thép Xanh Nam Định tiếp đón Bắc Ninh lúc 18h ngày 16/12 trong khuôn khổ vòng 12 V-League 2026/27.",
+      "links": [
+        "https://vietnamnet.vn/truc-tiep-bong-da-nam-dinh-vs-bac-ninh-18h-ngay-16-12-2585756.html"
+      ],
+      "titles": [
+        "trực tiếp bóng đá nam định vs bắc ninh xuân son chưa tái xuất"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "game",
+      "h": "Armored Core 6 tăng gấp bốn lần lượng người chơi trên Steam sau khi Armored Core Prisoner's Vigil được công bố",
+      "links": [
+        "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal"
+      ],
+      "titles": [
+        "armored core 6 fires of rubicon quadruples its player numbers on steam following the revea"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "game",
+      "h": "Wave 2 bản mở rộng Fire Emblem: Fortune's Weave chính thức ra mắt với các vị thần không thể thăng cấp",
+      "links": [
+        "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions"
+      ],
+      "titles": [
+        "fire emblem fortunes weave s second expansion pass update is live now and lets you enlist "
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "game",
+      "h": "Mobile Legends: Bang Bang chính thức xưng vương làng Esports thế giới năm 2026 với lượng người xem khổng lồ",
+      "links": [
+        "https://gamek.vn/im-hoi-lang-tieng-the-nhung-den-cuoi-cung-tua-game-nay-lai-da-bay-cac-ong-lon-tro-thanh-game-esports-thanh-cong-nhat-178261216134937469.chn"
+      ],
+      "titles": [
+        "im hơi lặng tiếng thế nhưng đến cuối cùng tựa game này lại đá bay các ông lớn trở thành ga"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "game",
+      "h": "Final Fantasy VII Revelation trên PC gây tranh cãi khi yêu cầu dung lượng cài đặt lên tới 250 GB",
+      "links": [
+        "https://gamek.vn/them-mot-bom-tan-dinh-dam-duoc-cong-bo-game-thu-chan-nan-lac-dau-truoc-cau-hinh-phan-cung-an-dut-ca-gta-6-17826121414591785.chn"
+      ],
+      "titles": [
+        "thêm một bom tấn đình đám được công bố game thủ chán nản lắc đầu trước cấu hình phần cứng "
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "game",
+      "h": "Steam bổ sung 8 tựa game miễn phí đáng chú ý thuộc nhiều thể loại tính tới ngày 14/12",
+      "links": [
+        "https://gamek.vn/game-thu-steam-lai-co-the-tai-mien-phi-8-tua-game-moi-so-huu-vinh-vien-ngay-tu-bay-gio-co-ca-game-ve-pickeball-17826121509534736.chn"
+      ],
+      "titles": [
+        "game thủ steam lại có thể tải miễn phí 8 tựa game mới sở hữu vĩnh viễn ngay từ bây giờ có "
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "ai",
+      "h": "Viettel ra mắt mô hình AI VAI-1.3 huấn luyện với hơn 80 tỷ token tiếng Việt",
+      "links": [
+        "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html"
+      ],
+      "titles": [
+        "viettel làm mô hình ai hiểu sâu tiếng việt"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "ai",
+      "h": "FPT đạt giải thưởng công nghệ tại Hàn Quốc nhờ nền tảng AI toàn diện FleziPT",
+      "links": [
+        "https://genk.vn/nen-tang-ai-cua-fpt-gianh-giai-cong-nghe-tai-han-quoc-165261216144656631.chn"
+      ],
+      "titles": [
+        "nền tảng ai của fpt giành giải công nghệ tại hàn quốc"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "ai",
+      "h": "Nhiều người gặp tai nạn, phải gọi cứu hộ do tin tưởng chatbot AI chỉ đường",
+      "links": [
+        "https://genk.vn/google-maps-co-doi-thu-chi-duong-lac-tin-chatgpt-nguoi-leo-nui-roi-khoi-vach-da-16526121614224879.chn"
+      ],
+      "titles": [
+        "google maps có đối thủ chỉ đường lạc tin chatgpt người leo núi rơi khỏi vách đá"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Phó Thủ tướng Phạm Thị Thanh Trà đề xuất điều chỉnh trợ cấp người có công từ ngày 1-7-2027",
+      "links": [
+        "https://tuoitre.vn/hoan-thien-chinh-sach-nguoi-co-cong-de-xuat-dieu-chinh-tro-cap-nguoi-co-cong-tu-1-7-2027-100261216122639309.htm",
+        "https://dantri.com.vn/thoi-su/ra-soat-tong-the-chinh-sach-nguoi-co-cong-20261216120611351.htm"
+      ],
+      "titles": [
+        "hoàn thiện chính sách người có công đề xuất điều chỉnh trợ cấp người có công từ 1 7 2027",
+        "rà soát tổng thể chính sách người có công"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Từ ngày 1-1-2027, mức đóng bảo hiểm xã hội tự nguyện thấp nhất là 484.000 đồng/tháng",
+      "links": [
+        "https://tuoitre.vn/muc-dong-bao-hiem-xa-hoi-tu-nguyen-moi-tu-1-1-2027-100261215170501311.htm"
+      ],
+      "titles": [
+        "mức đóng bảo hiểm xã hội tự nguyện mới từ 1 1 2027"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Bắc Bộ và Thanh Hóa rét đậm diện rộng, vùng núi có nơi dưới 11 độ và khả năng có băng giá",
+      "links": [
+        "https://vietnamnet.vn/khong-khi-lanh-manh-tac-dong-16-tinh-thanh-duoc-de-nghi-san-sang-ung-pho-2585795.html"
+      ],
+      "titles": [
+        "không khí lạnh mạnh tác động 16 tỉnh thành được đề nghị sẵn sàng ứng phó"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Lùi thời gian tăng phí 11-12% tại 3 tuyến cao tốc Cam Lâm - Vĩnh Hảo, Hà Nội - Hải Phòng, Pháp Vân - Cầu Giẽ",
+      "links": [
+        "https://tuoitre.vn/lui-thoi-gian-tang-phi-loat-tuyen-cao-toc-quyet-dinh-kip-thoi-hop-long-dan-100261216115043677.htm"
+      ],
+      "titles": [
+        "lùi thời gian tăng phí loạt tuyến cao tốc quyết định kịp thời hợp lòng dân"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Bom tấn Avengers: Ngày tận thế đạt mốc doanh thu 35 tỷ đồng vé đặt trước tại Việt Nam",
+      "links": [
+        "https://vietnamnet.vn/avengers-ngay-tan-the-pha-ky-luc-doanh-thu-ve-dat-truoc-tai-viet-nam-2585701.html",
+        "https://tuoitre.vn/avengers-doomsday-bi-che-tham-te-marvel-loay-hoay-tim-lai-hao-quang-endgame-100261216131910153.htm",
+        "https://thanhnien.vn/avengers-doomsday-gay-chia-re-gioi-phe-binh-nhan-nhieu-danh-gia-trai-chieu-185261216110833846.htm",
+        "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "apos avengers ngày tận thế apos phá kỷ lục doanh thu vé đặt trước tại việt nam",
+        "avengers doomsday bị chê thậm tệ marvel loay hoay tìm lại hào quang endgame",
+        "avengers doomsday gây chia rẽ giới phê bình nhận nhiều đánh giá trái chiều",
+        "avengers doomsday reviews pan marvel s hyped reunion"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Hoài Lâm thông báo khép lại cuộc hôn nhân với vợ kém 9 tuổi sau 2 tháng cưới",
+      "links": [
+        "https://vietnamnet.vn/hoai-lam-gay-xon-xao-voi-thong-bao-ket-thuc-hon-nhan-voi-vo-kem-9-tuoi-2585670.html",
+        "https://vietnamnet.vn/vo-kem-9-tuoi-len-tieng-ve-thong-bao-la-cua-ca-si-hoai-lam-2585785.html",
+        "https://tuoitre.vn/sao-viet-chia-tay-ban-doi-khong-hoat-dong-showbiz-ganh-ap-luc-soi-moi-100261216111056324.htm"
+      ],
+      "titles": [
+        "ca sĩ hoài lâm gây xôn xao với thông báo kết thúc hôn nhân với vợ kém 9 tuổi",
+        "vợ kém 9 tuổi lên tiếng về thông báo apos lạ apos của ca sĩ hoài lâm",
+        "sao việt chia tay bạn đời không hoạt động showbiz gánh áp lực soi mói"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Robert Downey Jr. được vinh danh ngôi sao thứ 2.866 trên Đại lộ Danh vọng Hollywood",
+      "links": [
+        "https://thanhnien.vn/robert-downey-jr-nhan-sao-tren-dai-lo-danh-vong-giua-con-sot-avengers-doomsday-185261216132808631.htm"
+      ],
+      "titles": [
+        "robert downey jr nhận sao trên đại lộ danh vọng giữa cơn sốt avengers doomsday"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Làn Sóng Xanh 2026 bổ sung giải thưởng Chương trình của năm cho concert từ 5.000 khán giả",
+      "links": [
+        "https://vnexpress.net/lan-song-xanh-2026-lan-dau-co-giai-chuong-trinh-cua-nam-5156726.html"
+      ],
+      "titles": [
+        "làn sóng xanh 2026 lần đầu có giải chương trình của năm"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Hoa hậu Thùy Lâm tái xuất showbiz ở tuổi 39 khi làm nàng thơ cho bộ sưu tập áo dài",
+      "links": [
+        "https://thanhnien.vn/nhan-sac-hoa-hau-thuy-lam-o-tuoi-39-185261216171339688.htm"
+      ],
+      "titles": [
+        "nhan sắc hoa hậu thùy lâm ở tuổi 39"
+      ]
+    },
+    {
+      "t": "2026-12-16T17:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Huyền Trang ra mắt MV Về miền ký ức mang hình ảnh đẹp về Hà Nội",
+      "links": [
+        "https://vietnamnet.vn/mot-ha-noi-day-hoai-niem-qua-tieng-hat-sao-mai-huyen-trang-2585840.html"
+      ],
+      "titles": [
+        "hà nội đầy hoài niệm qua mv của ca sĩ vừa được vinh danh apos hiền tài nước việt apos"
+      ]
+    }
+  ]
 }
