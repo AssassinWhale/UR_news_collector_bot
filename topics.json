@@ -37,10 +37,6 @@
       {
         "name": "Thanh Niên",
         "url": "https://thanhnien.vn/rss/the-thao.rss"
-      },
-      {
-        "name": "ESPN",
-        "url": "https://www.espn.com/espn/rss/soccer/news"
       }
     ],
     "style": "brief"
@@ -52,10 +48,6 @@
     "hint": "Chỉ tin thực sự về Cristiano Ronaldo: thi đấu cho CLB, tuyển Bồ Đào Nha, kỷ lục, phát biểu, hợp đồng. Bỏ bài chỉ nhắc tên anh ấy qua loa.",
     "max_items": 4,
     "feeds": [
-      {
-        "name": "ESPN",
-        "url": "https://www.espn.com/espn/rss/soccer/news"
-      },
       {
         "name": "VietNamNet",
         "url": "https://vietnamnet.vn/rss/the-thao.rss"
@@ -101,14 +93,6 @@
       {
         "name": "Eurogamer",
         "url": "https://www.eurogamer.net/feed"
-      },
-      {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/feeds/news/"
-      },
-      {
-        "name": "Kotaku",
-        "url": "https://kotaku.com/rss"
       },
       {
         "name": "Thanh Niên",
@@ -193,10 +177,6 @@
     "max_items": 6,
     "feeds": [
       {
-        "name": "Báo Chính phủ",
-        "url": "https://baochinhphu.vn/home.rss"
-      },
-      {
         "name": "VnExpress",
         "url": "https://vnexpress.net/rss/thoi-su.rss"
       },
@@ -211,6 +191,10 @@
       {
         "name": "VietNamNet",
         "url": "https://vietnamnet.vn/thoi-su.rss"
+      },
+      {
+        "name": "Dân trí",
+        "url": "https://dantri.com.vn/rss/thoi-su.rss"
       }
     ],
     "style": "detail"
