@@ -9,7 +9,7 @@ Mỗi ngày bot gửi cho bạn 4 bản tin vào **6h, 12h, 18h và 21h** (giờ
 | 18h | 12h đến 18h |
 | 21h | 18h đến 21h |
 
-Chủ đề có sẵn: Bóng đá (Ngoại hạng Anh, Champions League, La Liga), CR7, Đội tuyển Việt Nam, Game, AI, Sức khỏe, Thông tin Chính phủ, Người nổi tiếng. Muốn bớt hoặc thêm chủ đề, sửa file `topics.json` (xem phần Tuỳ chỉnh).
+Chủ đề có sẵn: Bóng đá (Ngoại hạng Anh, Champions League, La Liga và các đội tuyển Việt Nam), CR7, Game, AI, Sức khỏe, Thông tin Chính phủ, Người nổi tiếng. Muốn bớt hoặc thêm chủ đề, sửa file `topics.json` (xem phần Tuỳ chỉnh).
 
 Mọi thứ chạy miễn phí trên GitHub. Bạn không cần thuê máy chủ và không cần cài gì lên máy tính.
 
@@ -74,6 +74,7 @@ Mọi thứ nằm trong file **`topics.json`** (sửa trực tiếp trên GitHub
 - **Theo dõi một từ khóa bất kỳ** bằng Google News, ví dụ: `{"name": "Google News", "gnews": "\"Messi\"", "lang": "en"}` (`lang` là `vi` hoặc `en`).
 - **Thêm chủ đề mới**: sao chép một khối chủ đề, đổi `id`, `emoji`, `name`, `hint` (mô tả để AI biết lọc tin gì) và danh sách `feeds`. Muốn bỏ một chủ đề thì xóa cả khối của chủ đề đó.
 - **Số tin tối đa mỗi chủ đề**: sửa `max_items`.
+- **Kiểu trình bày**: `"style": "brief"` chỉ gửi tiêu đề; `"style": "detail"` thêm phần nội dung khi có thông tin cụ thể (hiện dùng cho CR7 và Thông tin Chính phủ).
 
 **Đổi model Gemini**: mặc định bot dùng `gemini-flash-latest` và tự thử các model dự phòng nếu model đó lỗi. Muốn chọn model khác, vào **Settings → Secrets and variables → Actions → tab Variables → New repository variable**, đặt tên `GEMINI_MODEL`, giá trị là tên model (xem danh sách tại https://ai.google.dev/gemini-api/docs/models).
 
@@ -91,6 +92,7 @@ Mọi thứ nằm trong file **`topics.json`** (sửa trực tiếp trên GitHub
 
 ## Lưu ý khi dùng
 
+- Bot nhớ các tin đã gửi trong 2 ngày gần nhất (file `sent.json`) để không gửi lại tin cũ. Mỗi khung giờ chỉ gửi một lần, nên nếu lịch gọi bot hai lần thì lần sau tự bỏ qua. Chạy thử với ô `hours` thì không bị chặn và không ghi nhớ.
 - AI có thể tóm tắt chưa chính xác. Mỗi mục đều có link bài gốc, hãy mở bài gốc khi cần chắc chắn, đặc biệt với chủ đề sức khỏe và chính sách.
 - Mục Sức khỏe chỉ mang tính tham khảo, không thay thế lời khuyên của bác sĩ.
 
