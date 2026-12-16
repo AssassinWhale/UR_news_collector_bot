@@ -31,21 +31,6 @@
         "url": "https://dantri.com.vn/rss/the-thao.rss"
       },
       {
-        "name": "Google News (EN)",
-        "gnews": "Premier League OR \"Champions League\" OR \"La Liga\"",
-        "lang": "en"
-      },
-      {
-        "name": "Google News (VI)",
-        "gnews": "\"Ngoại hạng Anh\" OR \"Champions League\" OR \"La Liga\"",
-        "lang": "vi"
-      },
-      {
-        "name": "Google News (Tuyển VN)",
-        "gnews": "\"đội tuyển Việt Nam\" OR \"tuyển Việt Nam\" bóng đá",
-        "lang": "vi"
-      },
-      {
         "name": "VietNamNet",
         "url": "https://vietnamnet.vn/rss/the-thao.rss"
       },
@@ -68,16 +53,6 @@
     "max_items": 4,
     "feeds": [
       {
-        "name": "Google News (EN)",
-        "gnews": "\"Cristiano Ronaldo\"",
-        "lang": "en"
-      },
-      {
-        "name": "Google News (VI)",
-        "gnews": "\"Cristiano Ronaldo\" OR \"Ronaldo\" OR \"CR7\"",
-        "lang": "vi"
-      },
-      {
         "name": "ESPN",
         "url": "https://www.espn.com/espn/rss/soccer/news"
       },
@@ -88,6 +63,18 @@
       {
         "name": "VnExpress",
         "url": "https://vnexpress.net/rss/the-thao.rss"
+      },
+      {
+        "name": "Tuổi Trẻ",
+        "url": "https://tuoitre.vn/rss/the-thao.rss"
+      },
+      {
+        "name": "Dân trí",
+        "url": "https://dantri.com.vn/rss/the-thao.rss"
+      },
+      {
+        "name": "Thanh Niên",
+        "url": "https://thanhnien.vn/rss/the-thao.rss"
       }
     ],
     "style": "detail",
@@ -154,18 +141,8 @@
         "url": "https://arstechnica.com/ai/feed/"
       },
       {
-        "name": "Google News (EN)",
-        "gnews": "\"artificial intelligence\" OR OpenAI OR Anthropic OR Gemini OR Nvidia",
-        "lang": "en"
-      },
-      {
         "name": "VnExpress Công nghệ",
         "url": "https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss"
-      },
-      {
-        "name": "Google News (VI)",
-        "gnews": "\"trí tuệ nhân tạo\" OR ChatGPT OR Gemini OR Claude",
-        "lang": "vi"
       },
       {
         "name": "Genk AI",
@@ -198,16 +175,6 @@
         "url": "https://thanhnien.vn/rss/suc-khoe.rss"
       },
       {
-        "name": "WHO",
-        "gnews": "site:who.int",
-        "lang": "en"
-      },
-      {
-        "name": "Google News (EN)",
-        "gnews": "\"health study\" OR \"outbreak\" OR \"FDA approves\"",
-        "lang": "en"
-      },
-      {
         "name": "VietNamNet",
         "url": "https://vietnamnet.vn/suc-khoe.rss"
       },
@@ -230,22 +197,12 @@
         "url": "https://baochinhphu.vn/home.rss"
       },
       {
-        "name": "Cổng TTĐT Chính phủ",
-        "gnews": "site:chinhphu.vn",
-        "lang": "vi"
-      },
-      {
         "name": "VnExpress",
         "url": "https://vnexpress.net/rss/thoi-su.rss"
       },
       {
         "name": "Tuổi Trẻ",
         "url": "https://tuoitre.vn/rss/thoi-su.rss"
-      },
-      {
-        "name": "Google News (VI)",
-        "gnews": "\"Thủ tướng\" OR \"Chính phủ\" OR \"nghị định\" OR \"Quốc hội\"",
-        "lang": "vi"
       },
       {
         "name": "Thanh Niên Chính trị",
