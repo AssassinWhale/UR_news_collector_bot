@@ -27,8 +27,8 @@ from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 VN = timezone(timedelta(hours=7))
-SLOT_HOURS = (6, 12, 18, 21)         # giờ gửi bản tin (giờ Việt Nam)
-CUTOFF_LEAD = timedelta(minutes=10)  # mốc cắt tin sớm hơn giờ gửi 10 phút (khớp lịch chạy 5h50, 11h50, 17h50, 20h50)
+SLOT_HOURS = (7, 12, 18, 21)         # giờ gửi bản tin (giờ Việt Nam)
+CUTOFF_LEAD = timedelta(minutes=10)  # mốc cắt tin sớm hơn giờ gửi 10 phút (khớp lịch chạy 6h50, 11h50, 17h50, 20h50)
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0.0.0 Safari/537.36")  # một số báo chặn trình duyệt lạ
 TG_LIMIT = 3800                   # Telegram giới hạn ~4096 ký tự mỗi tin nhắn
@@ -125,9 +125,9 @@ def save_history(hist):
 def pick_slot(now):
     """Trả về (bắt đầu, kết thúc) của khung tin gần nhất đã tới.
 
-    Các mốc cắt là 20h50, 5h50, 11h50, 17h50 (sớm hơn giờ gửi 10 phút). Hai khung liền nhau
+    Các mốc cắt là 20h50, 6h50, 11h50, 17h50 (sớm hơn giờ gửi 10 phút). Hai khung liền nhau
     dùng chung một mốc nên không bao giờ hở hay trùng tin, dù GitHub chạy trễ bao lâu.
-    Giờ gửi danh nghĩa của bản tin = mốc kết thúc + 10 phút (6h, 12h, 18h, 21h).
+    Giờ gửi danh nghĩa của bản tin = mốc kết thúc + 10 phút (7h, 12h, 18h, 21h).
     """
     cands = []
     for dd in (-2, -1, 0, 1):
@@ -660,19 +660,25 @@ def cmd_digest(args):
         label = now
     else:
         start, end = pick_slot(now)
-        label = end + CUTOFF_LEAD  # giờ gửi danh nghĩa: 6h, 12h, 18h hoặc 21h
+        label = end + CUTOFF_LEAD  # giờ gửi danh nghĩa: 7h, 12h, 18h hoặc 21h
     hist = load_history(now)
     slot_key = end.isoformat()
     if not args.hours and slot_key in hist["slots"]:
         log(f"Bản tin khung {label:%H:%M %d/%m} đã gửi rồi, bỏ qua để không gửi trùng.")
         return 0
+    # Nối tiếp từ bản tin đã gửi gần nhất, để không hở tin khi lỡ một lần chạy hoặc khi đổi giờ gửi
+    if not args.hours:
+        prior = [datetime.fromisoformat(x) for x in hist["slots"]]
+        prior = [p for p in prior if end - timedelta(hours=24) <= p < start]
+        if prior:
+            start = max(prior)
     sent_links = {l for x in hist["items"] for l in x.get("links", [])}
     sent_titles = {n for x in hist["items"] for n in x.get("titles", [])}
     new_items = []
     log(f"Khung giờ: {start:%d/%m %H:%M} → {end:%d/%m %H:%M}; chủ đề: {', '.join(t['id'] for t in topics) or '(không có)'}")
 
-    # Giữ lịch chạy của GitHub luôn "sống": ghi file keepalive mỗi thứ Hai khi chạy bản tin 6h
-    if not args.hours and label.hour == 6 and label.weekday() == 0:
+    # Giữ lịch chạy của GitHub luôn "sống": ghi file keepalive mỗi thứ Hai khi chạy bản tin 7h
+    if not args.hours and label.hour == 7 and label.weekday() == 0:
         with open(os.path.join(ROOT, "keepalive.txt"), "w", encoding="utf-8") as f:
             f.write(f"Cập nhật lần cuối: {label:%d/%m/%Y}\nFile này giúp GitHub không tự tắt lịch chạy khi kho lưu trữ lâu không có hoạt động.\n")
 

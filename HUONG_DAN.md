@@ -1,11 +1,11 @@
 # Bot tổng hợp tin tức gửi Telegram
 
-Mỗi ngày bot gửi cho bạn 4 bản tin vào **6h, 12h, 18h và 21h** (giờ Việt Nam):
+Mỗi ngày bot gửi cho bạn 4 bản tin vào **7h, 12h, 18h và 21h** (giờ Việt Nam):
 
 | Giờ nhận | Tin trong khoảng |
 |---|---|
-| 6h | 21h hôm trước đến 6h |
-| 12h | 6h đến 12h |
+| 7h | 21h hôm trước đến 7h |
+| 12h | 7h đến 12h |
 | 18h | 12h đến 18h |
 | 21h | 18h đến 21h |
 
@@ -62,7 +62,7 @@ Trong kho, vào **Settings → Secrets and variables → Actions → New reposit
 2. Chọn **Bản tin 6h-12h-18h-21h** ở cột trái, bấm **Run workflow**, ô `mode` chọn `feeds` rồi chạy. Sau khoảng 1 phút bot gửi vào Telegram danh sách nguồn nào còn hoạt động. Nguồn nào lỗi thì có thể bỏ qua, bot vẫn chạy bình thường với các nguồn còn lại (xem phần Tuỳ chỉnh để sửa).
 3. Chạy lại lần nữa, lần này `mode` chọn `digest` và ô `hours` điền `12`. Sau khoảng 2 phút bạn nhận một bản tin thử gồm tin 12 giờ gần nhất.
 
-Xong. Từ giờ bot tự gửi vào 6h, 12h, 18h, 21h mỗi ngày.
+Xong. Từ giờ bot tự gửi vào 7h, 12h, 18h, 21h mỗi ngày.
 
 ---
 
