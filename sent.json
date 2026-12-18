@@ -1,370 +1,15 @@
 {
   "slots": [
-    "2026-12-17T05:50:00+07:00",
     "2026-12-17T11:50:00+07:00",
     "2026-12-17T17:50:00+07:00",
     "2026-12-17T20:50:00+07:00",
     "2026-12-18T06:50:00+07:00",
     "2026-12-18T11:50:00+07:00",
     "2026-12-18T17:50:00+07:00",
-    "2026-12-18T20:50:00+07:00"
+    "2026-12-18T20:50:00+07:00",
+    "2026-12-19T06:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "PSG đánh bại Mamelodi Sundowns 2-0 để vô địch Cúp Liên lục địa 2026",
-      "links": [
-        "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html",
-        "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns"
-      ],
-      "titles": [
-        "psg lần thứ hai liên tiếp vô địch liên lục địa",
-        "intercontinental cup masks real game played by football s powerbrokers in doha"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "Liverpool thắng đậm Bournemouth 5-3 để vào bán kết Cúp Liên đoàn Anh",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-        "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050"
-      ],
-      "titles": [
-        "muñoz at the double as liverpool sweep aside bournemouth to reach carabao cup semis",
-        "munoz scores twice to help liverpool into carabao cup semi finals"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "Crystal Palace thắng Sunderland 1-0 để vào bán kết Cúp Liên đoàn",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-        "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048"
-      ],
-      "titles": [
-        "crystal palace s quinten timber fells sunderland to book carabao cup semi final",
-        "timber stunner sends palace past sunderland into carabao cup semis"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "Man City thắng Austria Vienna 3-1 nhưng lỡ top 4 Champions League",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-        "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280"
-      ],
-      "titles": [
-        "shaw helps see off austria vienna but manchester city must settle for wcl playoffs",
-        "man city drop into wcl play offs despite austria wien victory"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "Chelsea đè bẹp OH Leuven 4-0 để vào tứ kết Champions League nữ",
-      "links": [
-        "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281"
-      ],
-      "titles": [
-        "chelsea emphatically secure wcl quarters spot with big win in belgium"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "Arsenal hạ Inter Milan 6-1 với hat-trick của Russo tại Champions League",
-      "links": [
-        "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279"
-      ],
-      "titles": [
-        "russo nets hat trick as arsenal secure spot in wcl knockout play offs"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "Arsenal chịu 102 ca chấn thương trong mùa giải vô địch Ngoại hạng Anh",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
-        "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "arsenal won premier league in 2025 26 despite heading top tier injury table",
-        "arsenal won title despite most injuries in europe"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "FIFA giữ nguyên thể thức 48 đội cho World Cup 2030 và phân bổ 46 suất",
-      "links": [
-        "https://vnexpress.net/world-cup-2030-se-co-48-doi-5156978.html",
-        "https://tuoitre.vn/viet-nam-nhan-tin-khong-vui-khi-fifa-ra-quyet-dinh-ve-so-doi-du-world-cup-2030-100261216223854513.htm"
-      ],
-      "titles": [
-        "world cup 2030 sẽ có 48 đội",
-        "việt nam nhận tin không vui khi fifa ra quyết định về số đội dự world cup 2030"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "bongda",
-      "h": "HLV Kim Sang-sik gia hạn hợp đồng 2 năm với VFF đến đầu năm 2029",
-      "links": [
-        "https://thanhnien.vn/giao-nhiem-vu-gi-cho-hlv-kim-sang-sik-trong-hop-dong-moi-185261216204135023.htm",
-        "https://thanhnien.vn/hlv-kim-sang-sik-o-lai-vff-nhan-tin-vui-ve-nhan-su-u23-viet-nam-185261208160849147.htm"
-      ],
-      "titles": [
-        "giao nhiệm vụ gì cho hlv kim sang sik trong hợp đồng mới",
-        "hlv kim sang sik ở lại vff nhận tin vui về nhân sự u 23 việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "game",
-      "h": "Quỹ Đầu tư Công Saudi Arabia thâu tóm EA với giá 55 tỷ USD để lập tổ chức Savvy Entertainment",
-      "links": [
-        "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
-        "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
-        "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment"
-      ],
-      "titles": [
-        "ea is merging with saudi arabia s savvy games group to create savvy entertainment",
-        "saudi arabia s public investment fund confirms ea merger with savvy games group",
-        "ea merges with pokémon go owner savvy games group to form saudi arabia public investment f"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "game",
-      "h": "Tựa game khoa học viễn tưởng Squadron 42 chính thức phát hành vào ngày 30 tháng 6 năm 2027",
-      "links": [
-        "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-        "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
-      ],
-      "titles": [
-        "11 years later star citizen spin off squadron 42 gets a release date but it s struggling t",
-        "squadron 42 star citizen s singleplayer campaign is finally set to launch in june 2027 15 "
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "game",
-      "h": "Capcom công bố tựa game Mega Man: Dual Override sẽ chính thức ra mắt vào ngày 23 tháng 4 năm 2027",
-      "links": [
-        "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date"
-      ],
-      "titles": [
-        "mega man dual override gets april 23 2027 release date"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "game",
-      "h": "Tựa game nhập vai thế giới mở DokeV của Pearl Abyss chính thức ấn định phát hành vào năm 2028",
-      "links": [
-        "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window"
-      ],
-      "titles": [
-        "dokev gets new gameplay trailer with soccer baseball and water gun combat coming 2028"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "game",
-      "h": "Trưởng nhóm Pierre Hintze rời Halo Studios sau nhiều cáo buộc liên quan đến quản lý và lạm dụng",
-      "links": [
-        "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
-        "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-        "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games"
-      ],
-      "titles": [
-        "halo studios boss pierre hintze exits developer amidst franchise shake ups",
-        "activision s new halo studio brings back an old halo veteran to help shape the next halo g",
-        "ex bungie creative lead returns to halo under activision s methodical games"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "game",
-      "h": "Bungie công bố phiên bản Free Starter Edition của tựa game Marathon sẽ ra mắt vào tháng 3 năm 2027",
-      "links": [
-        "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-        "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-        "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/"
-      ],
-      "titles": [
-        "marathon is getting a free starter edition in early 2027",
-        "marathon s free starter edition launches next year and gives players an easy entry point b",
-        "marathon s fantastic symbiosis update sets the stage for a true bungie comeback"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "ai",
-      "h": "Google bồi thường 1 tỷ USD cho FTC và loại bỏ tính năng AI khỏi các sản phẩm dành cho trường học",
-      "links": [
-        "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-        "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-      ],
-      "titles": [
-        "google scraps plan to force schools to allow ai summaries to use search",
-        "google s hard stance on ai search in schools just cost it 1 billion",
-        "google will let schools switch off ai in search after 1b ftc settlement"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "ai",
-      "h": "Adobe bổ sung tính năng cho phép người dùng tắt hoàn toàn các công cụ AI tạo sinh trong Creative Cloud",
-      "links": [
-        "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-        "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-      ],
-      "titles": [
-        "photoshop and lightroom will let you disable generative ai",
-        "adobe will let photoshop and lightroom users turn off generative ai"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "ai",
-      "h": "Meta triển khai bản beta trợ lý AI Muse trên kính thông minh Meta glasses cho người dùng tại Mỹ",
-      "links": [
-        "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-        "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-      ],
-      "titles": [
-        "muse arrives on meta ai glasses in the us",
-        "you can talk to muse on meta s ai smart glasses now"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "ai",
-      "h": "Google ra mắt Titanium, mô hình AI chuyên dụng về an ninh mạng giúp phát hiện hơn 100 lỗ hổng zero-day",
-      "links": [
-        "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-      ],
-      "titles": [
-        "google launches titanium its first dedicated frontier cyber model"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "ai",
-      "h": "Công ty phát triển AI coding agent Devin là Cognition đã mua lại startup bảo mật Zellic",
-      "links": [
-        "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
-      ],
-      "titles": [
-        "cognition acquires zellic its second cyber acquisition in as many months"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế hướng dẫn sắp xếp đơn vị sự nghiệp y tế và chuyển chức năng phòng bệnh về trạm y tế xã",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/bo-y-te-yeu-cau-sap-xep-lai-he-thong-y-te-co-so-trong-thang-12027-20261216214320097.htm"
-      ],
-      "titles": [
-        "bộ y tế yêu cầu sắp xếp lại hệ thống y tế cơ sở trong tháng 1 2027"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "suckhoe",
-      "h": "5 thói quen hằng ngày giúp hạn chế tích mỡ và phòng ngừa béo phì bền vững",
-      "links": [
-        "https://vnexpress.net/chuyen-gia-chi-nhung-thoi-quen-don-gian-han-che-tich-mo-tang-can-5155777.html"
-      ],
-      "titles": [
-        "chuyên gia chỉ những thói quen đơn giản hạn chế tích mỡ tăng cân"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "suckhoe",
-      "h": "Uống nước ngọt mỗi ngày làm tăng nguy cơ gan nhiễm mỡ do tích tụ chất béo dư thừa",
-      "links": [
-        "https://vnexpress.net/dieu-gi-xay-ra-voi-gan-khi-uong-nuoc-ngot-moi-ngay-5154385.html"
-      ],
-      "titles": [
-        "điều gì xảy ra với gan khi uống nước ngọt mỗi ngày"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ luật Hình sự 2026 có hiệu lực từ 1-3-2027 bổ sung thêm 5 trường hợp được miễn trách nhiệm hình sự",
-      "links": [
-        "https://tuoitre.vn/truong-hop-nao-duoc-mien-va-co-the-duoc-mien-trach-nhiem-hinh-su-tu-1-3-2027-100261216144722637.htm"
-      ],
-      "titles": [
-        "trường hợp nào được miễn và có thể được miễn trách nhiệm hình sự từ 1 3 2027"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Sân bay quốc tế Gia Bình sẽ kết nối với 5 địa phương qua 7 tuyến cao tốc tổng vốn hơn 332.000 tỷ đồng",
-      "links": [
-        "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html"
-      ],
-      "titles": [
-        "7 tuyến cao tốc kết nối sân bay gia bình"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Hồ Ngọc Hà, Tóc Tiên, Thanh Hằng và Văn Mai Hương có phong cách thời trang nổi bật trong nhóm sao Việt năm 2026",
-      "links": [
-        "https://vnexpress.net/6-my-nhan-viet-mac-dep-nam-2026-5156173.html"
-      ],
-      "titles": [
-        "6 mỹ nhân việt mặc đẹp năm 2026"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Chương trình The New Gene 2026 khép lại vòng tuyển chọn với 40 thí sinh bước vào vòng Fusion Stage",
-      "links": [
-        "https://thanhnien.vn/the-new-gene-2026-cuoc-dua-top-25-co-nhieu-bat-ngo-185261216204307876.htm"
-      ],
-      "titles": [
-        "the new gene 2026 cuộc đua top 25 có nhiều bất ngờ"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "nguoinoitieng",
-      "h": "MC Huyền Trang và cầu thủ Phạm Đức Huy chào đón con đầu lòng tên Mica nặng 43,5 kg sau 9 tháng cưới",
-      "links": [
-        "https://vietnamnet.vn/mc-huyen-trang-bao-tin-vui-tien-ve-pham-duc-huy-bay-to-hanh-phuc-ngap-tran-2585964.html"
-      ],
-      "titles": [
-        "mc huyền trang báo tin vui cầu thủ phạm đức huy bày tỏ hạnh phúc ngập tràn"
-      ]
-    },
-    {
-      "t": "2026-12-17T05:50:19+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Anh Thơ làm mẹ đơn thân nuôi 4 con và chuẩn bị tổ chức live concert Lửa tuổi 20",
-      "links": [
-        "https://vietnamnet.vn/anh-tho-khong-yeu-lam-sao-song-duoc-chang-cuoi-xin-gi-nua-2583126.html"
-      ],
-      "titles": [
-        "ca sĩ anh thơ apos không yêu sao sống được nhưng chẳng cưới xin gì nữa apos"
-      ]
-    },
     {
       "t": "2026-12-17T11:50:18+07:00",
       "topic": "bongda",
@@ -2676,6 +2321,383 @@
       ],
       "titles": [
         "vicky nhung và chu thúy quỳnh có gì mới sau 50 năm về sau"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "bongda",
+      "h": "Bayern Munich thắng Werder Bremen 2-0 để áp sát đỉnh bảng Bundesliga",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-bayern-munich-vs-bremen-chien-thang-nhe-nhang-568787.html",
+        "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+        "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "bayern munich thắng trận apos rửa mặt apos",
+        "euro latest bayern bounce back to beat bremen lazio hit frosinone for six",
+        "diaz and upamecano earn bayern win over werder bremen"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "bongda",
+      "h": "Arsenal bổ nhiệm Nick Cushing làm HLV trưởng nữ với hợp đồng đến 2029",
+      "links": [
+        "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+        "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/news/12040/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee"
+      ],
+      "titles": [
+        "nick cushing targets trophies after being appointed arsenal women head coach",
+        "why arsenal spent 850k to make cushing head coach",
+        "arsenal women appoint cushing"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "bongda",
+      "h": "Hull City bị điều tra vi phạm quy định tài chính về việc thế chấp sân vận động",
+      "links": [
+        "https://www.skysports.com/football/news/12040/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
+        "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "hull city under investigation by independent football regulator",
+        "football regulator opens investigation into hull city"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "bongda",
+      "h": "Thomas Frank phẫn nộ vì lịch thi đấu dày đặc của Crystal Palace tại cúp quốc nội",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "irritated and angry frank s notes reveal player welfare worries",
+        "frank irritated and angry as palace face 14 matches in 45 days"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "bongda",
+      "h": "Erling Haaland hóa trang ông già Noel châm chọc phong độ bết bát của Man Utd",
+      "links": [
+        "https://vnexpress.net/ong-gia-noel-haaland-cham-choc-man-utd-5157791.html"
+      ],
+      "titles": [
+        "ông già noel haaland châm chọc man utd"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "bongda",
+      "h": "Kẻ quá khích trèo cột đèn sân tập Bayern Munich đòi gặp Kimmich và bị bắt",
+      "links": [
+        "https://vnexpress.net/nguoi-dan-ong-bi-an-khien-san-tap-bayern-nao-loan-5157740.html"
+      ],
+      "titles": [
+        "người đàn ông bí ẩn khiến sân tập bayern náo loạn"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "bongda",
+      "h": "Oscar Naasei ra mắt đội một Real Madrid trong trận thắng Avila 3-1 tại Cúp Nhà vua",
+      "links": [
+        "https://vnexpress.net/giac-mo-real-madrid-cua-cau-be-boc-vac-tu-ghana-5157786.html"
+      ],
+      "titles": [
+        "giấc mơ real madrid của cậu bé bốc vác từ ghana"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "game",
+      "h": "IO Interactive đang phát triển phần tiếp theo của tựa game 007 First Light hợp tác cùng Amazon MGM",
+      "links": [
+        "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+        "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+        "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game"
+      ],
+      "titles": [
+        "a first light sequel is in the works and io interactive is making it",
+        "007 first light sequel confirmed with developer ioi to stay on as amazon praises studio as",
+        "007 first light sequel in the works will build on original story of first game"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "game",
+      "h": "Poncle phát hành tựa game tiệc tùng Vampire Party miễn phí trên Steam đến ngày 20/12",
+      "links": [
+        "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+        "https://www.eurogamer.net/vampire-survivors-party-game-free"
+      ],
+      "titles": [
+        "vampire survivors developer poncle suddenly releases vampire party for free on steam",
+        "vampire survivors maker releases a surprise party game about throwing rocks at friends and"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "game",
+      "h": "Ace Combat 8: Wings of Theve phát hành bản chơi thử trên Steam bao gồm 4 nhiệm vụ đầu tiên",
+      "links": [
+        "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+        "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
+      ],
+      "titles": [
+        "ace combat 8 wings of theve launches a free demo on steam",
+        "after flying high this year the first four missions of ace combat 8 are free to play in a "
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "game",
+      "h": "Palworld bị gỡ khỏi Epic Games Store và hủy hợp tác Fortnite do sự cố kỹ thuật",
+      "links": [
+        "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+        "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up"
+      ],
+      "titles": [
+        "we messed something up epic says as it removes palworld from its store just 3 days after l",
+        "epic games pulls palworld from its store and cancels fortnite collab because we messed som"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "game",
+      "h": "The Witcher 4 sẽ giới thiệu quái vật hoàn toàn mới và làm mới hình ảnh các quái vật cũ",
+      "links": [
+        "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+        "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools"
+      ],
+      "titles": [
+        "cd projekt will introduce whole new monsters in the witcher 4 and is redesigning the old o",
+        "fans split as the witcher 4 doubles down on witcher schools despite book author andrzej sa"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "ai",
+      "h": "OpenAI ra mắt mô hình GPT-Live-1.2 tích hợp video và chia sẻ màn hình",
+      "links": [
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "titles": [
+        "openai adds live video chat to chatgpt"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "ai",
+      "h": "Google ra mắt mô hình AI nhẹ Gemini Helium giữ nguyên giá và thay thế Hydrogen",
+      "links": [
+        "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+      ],
+      "titles": [
+        "gemini helium is available today replacing the month old gemini 4 hydrogen"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "ai",
+      "h": "OpenAI mở rộng công cụ điều khiển máy tính Skydive lên Windows và các gói giá rẻ",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      ],
+      "titles": [
+        "chatgpt s skydive voice control is now on windows"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "ai",
+      "h": "Mẹ học sinh kiện Google vì chatbot Gemini khiến con gái bỏ nhà ra đi và nhập viện",
+      "links": [
+        "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+      ],
+      "titles": [
+        "mom sues google says gemini urged teen daughter to run away"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "ai",
+      "h": "Tạp chí Science vinh danh AI là đột phá nghiên cứu quan trọng nhất năm 2026 nhờ toán học",
+      "links": [
+        "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html"
+      ],
+      "titles": [
+        "cách mạng ai trong toán học trở thành đột phá của năm"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "ai",
+      "h": "EFF ra mắt tiện ích mở rộng Just the Links giúp người dùng tắt AI Overviews trên Google và Bing",
+      "links": [
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      ],
+      "titles": [
+        "eff calls on google to let everyone turn off ai in search launches an ai removing extensio"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "ai",
+      "h": "FTC và DOJ ra chính sách yêu cầu báo cáo các thương vụ thâu tóm ngược nhân tài và công nghệ AI",
+      "links": [
+        "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      ],
+      "titles": [
+        "ftc and doj say that reverse acquihires need to go through antitrust review"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "suckhoe",
+      "h": "Uống trà, cà phê ở nhiệt độ trên 65 độ C làm tăng nguy cơ ung thư thực quản gấp 2-3 lần",
+      "links": [
+        "https://vietnamnet.vn/bac-si-tiet-lo-nhiet-do-vang-cua-tra-ca-phe-giup-bao-ve-tim-mach-duong-ruot-2586225.html"
+      ],
+      "titles": [
+        "bác sĩ tiết lộ nhiệt độ apos vàng apos của trà cà phê giúp bảo vệ tim mạch đường ruột"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "suckhoe",
+      "h": "Uống đều đặn 2 đến 4 tách cà phê mỗi ngày giúp giảm nguy cơ mắc bệnh thận mạn tính",
+      "links": [
+        "https://vnexpress.net/uong-ca-phe-buoi-sang-anh-huong-den-than-the-nao-5157202.html"
+      ],
+      "titles": [
+        "uống cà phê buổi sáng ảnh hưởng đến thận thế nào"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "suckhoe",
+      "h": "Chế độ ăn Địa Trung Hải giàu chất xơ và chất béo tốt giúp giảm cholesterol xấu và bảo vệ mạch máu",
+      "links": [
+        "https://vnexpress.net/vi-sao-che-do-an-dia-trung-hai-co-the-kiem-soat-cholesterol-5157526.html"
+      ],
+      "titles": [
+        "vì sao chế độ ăn địa trung hải có thể kiểm soát cholesterol"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "chinhphu",
+      "h": "Ban Bí thư ban hành Chỉ thị 21 yêu cầu nghiêm cấm dùng công quỹ biếu tặng quà Tết và không tổ chức thăm chúc Tết cấp trên",
+      "links": [
+        "https://tuoitre.vn/ban-bi-thu-khong-to-chuc-tham-chuc-tet-cap-tren-va-lanh-dao-cac-cap-100261218202349925.htm"
+      ],
+      "titles": [
+        "ban bí thư không tổ chức thăm chúc tết cấp trên và lãnh đạo các cấp"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "chinhphu",
+      "h": "Bộ Nội vụ đề xuất áp dụng thống nhất danh mục 316 vị trí việc làm viên chức từ ngày 1/1 đến 31/12/2027",
+      "links": [
+        "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html"
+      ],
+      "titles": [
+        "316 vị trí việc làm viên chức dự kiến áp dụng từ 1 1 2027"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "chinhphu",
+      "h": "Ban Bí thư khai trừ ra khỏi Đảng 8 cán bộ, nguyên cán bộ vi phạm",
+      "links": [
+        "https://thanhnien.vn/khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-185261218215050392.htm",
+        "https://vnexpress.net/hai-cuu-lanh-dao-binh-phuoc-bi-khai-tru-dang-5157771.html",
+        "https://dantri.com.vn/thoi-su/ban-bi-thu-ky-luat-hang-loat-can-bo-20261218200455523.htm",
+        "https://tuoitre.vn/ban-bi-thu-khai-tru-dang-cac-ong-nguyen-tri-thuc-vu-dinh-hung-nguyen-dac-luc-va-5-can-bo-100261127144555007.htm"
+      ],
+      "titles": [
+        "khai trừ đảng nguyên thứ trưởng bộ y tế nguyễn tri thức",
+        "hai cựu lãnh đạo bình phước bị khai trừ đảng",
+        "ban bí thư kỷ luật hàng loạt cán bộ",
+        "ban bí thư khai trừ đảng các ông nguyễn tri thức vũ đình hưng nguyễn đắc lực và 5 cán bộ"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "chinhphu",
+      "h": "Cục CSGT đề xuất sửa Nghị định 168 để phạt cảnh cáo và yêu cầu kiểm tra lại kiến thức với người đi xe máy không đội mũ bảo hiểm lần đầu",
+      "links": [
+        "https://dantri.com.vn/thoi-su/nguoi-di-xe-may-khong-doi-mu-bao-hiem-co-the-bi-kiem-tra-kien-thuc-giao-thong-20261218201950858.htm"
+      ],
+      "titles": [
+        "người đi xe máy không đội mũ bảo hiểm có thể bị kiểm tra kiến thức giao thông"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "chinhphu",
+      "h": "Miền Bắc chuyển rét đậm, rét hại diện rộng với nhiệt độ thấp nhất dưới 6 độ từ đêm 18/12",
+      "links": [
+        "https://vietnamnet.vn/khong-khi-lanh-manh-tang-cuong-khi-nao-ha-noi-xuong-9-do-2582483.html",
+        "https://tuoitre.vn/ha-noi-co-the-xuong-9-do-c-gio-mua-tang-cuong-mien-bac-ret-dam-ret-hai-100261218173548018.htm"
+      ],
+      "titles": [
+        "không khí lạnh mạnh tăng cường khi nào hà nội xuống 9 độ",
+        "hà nội có thể xuống 9 độ c gió mùa tăng cường miền bắc rét đậm rét hại"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "chinhphu",
+      "h": "Bộ Xây dựng đề xuất lùi thời điểm khai thác thương mại sân bay Long Thành sang tháng 10-2027",
+      "links": [
+        "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm",
+        "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html"
+      ],
+      "titles": [
+        "lý do đề xuất lùi khai thác sân bay long thành đến tháng 10 năm sau",
+        "đề xuất khai thác sân bay long thành từ tháng 10 2027"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Rihanna kể lại vụ nổ súng kinh hoàng tại biệt thự, nghi phạm đối mặt án tù chung thân",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+        "https://thanhnien.vn/loi-khai-cua-rihanna-ve-vu-no-sung-tai-nha-rieng-185261218185550197.htm"
+      ],
+      "titles": [
+        "rihanna says her spirit just fell out of my body during shooting at her house",
+        "lời khai của rihanna về vụ nổ súng tại nhà riêng"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Jisoo BLACKPINK, anh trai Jaysonlei và Ánh Sáng AZA góp mặt trong bom tấn hoạt hình Angry Birds 3",
+      "links": [
+        "https://vietnamnet.vn/vai-dien-dac-biet-cua-jisoo-blackpink-trong-phim-angry-birds-3-2586470.html"
+      ],
+      "titles": [
+        "bộ phim quy tụ jisoo nhóm blackpink anh trai jaysonlei và em xinh ánh sáng aza"
+      ]
+    },
+    {
+      "t": "2026-12-19T06:50:19+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Justin Timberlake lần đầu tiết lộ việc từng bị lạm dụng khi còn là một đứa trẻ mới biết đi",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "justin timberlake tells documentary he was abused as a toddler"
       ]
     }
   ]
