@@ -1,13 +1,13 @@
 {
   "slots": [
-    "2026-12-18T06:50:00+07:00",
     "2026-12-18T11:50:00+07:00",
     "2026-12-18T17:50:00+07:00",
     "2026-12-18T20:50:00+07:00",
     "2026-12-19T06:50:00+07:00",
     "2026-12-19T11:50:00+07:00",
     "2026-12-19T17:50:00+07:00",
-    "2026-12-19T20:50:00+07:00"
+    "2026-12-19T20:50:00+07:00",
+    "2026-12-20T06:50:00+07:00"
   ],
   "items": [
     {
@@ -2477,6 +2477,255 @@
       ],
       "titles": [
         "võ hạ trâm treo cao người hát giữa phố đi bộ"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Cody Gakpo ghi cú đúp giúp Liverpool đánh bại Tottenham 2-1 để củng cố vị trí thứ ba Ngoại hạng Anh",
+      "links": [
+        "https://dantri.com.vn/the-thao/liverpool-danh-bai-tottenham-ap-sat-ngoi-dau-ngoai-hang-anh-20261220060637904.htm",
+        "https://tuoitre.vn/cody-gakpo-lap-cu-dup-dua-liverpool-len-vi-tri-thu-ba-100261220050235939.htm",
+        "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+        "https://vnexpress.net/gakpo-giup-liverpool-ha-tottenham-o-ngoai-hang-anh-5158061.html"
+      ],
+      "titles": [
+        "liverpool đánh bại tottenham áp sát ngôi đầu ngoại hạng anh",
+        "cody gakpo lập cú đúp đưa liverpool lên vị trí thứ ba",
+        "two goal gakpo offers liverpool timely reminder of quality",
+        "gakpo giúp liverpool hạ tottenham ở ngoại hạng anh"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Erling Haaland ghi hai bàn giúp Man City thắng Hull City 2-1 dù thủ môn Donnarumma mắc sai lầm",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-man-city-vs-hull-vong-16-ngoai-hang-anh-2586654.html",
+        "https://vnexpress.net/haaland-lap-cu-dup-sua-sai-cho-donnarumma-5158057.html",
+        "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+        "https://tuoitre.vn/haaland-lap-cu-dup-giup-man-city-danh-bai-hull-city-100261220002634987.htm"
+      ],
+      "titles": [
+        "haaland lập cú đúp man city dập tắt hiện tượng hull",
+        "haaland lập cú đúp sửa sai cho donnarumma",
+        "haaland scores twice as man city beat hull to keep pressure on arsenal",
+        "haaland lập cú đúp giúp man city đánh bại hull city"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Barca đè bẹp Real Sociedad 3-0 với cú đúp của Raphinha dù chơi thiếu người từ phút 38",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-barca-vs-sociedad-tuyet-dinh-raphinha-2586268.html",
+        "https://tuoitre.vn/raphinha-lap-2-ky-luc-dua-barca-bo-xa-real-madrid-11-diem-100261220053052317.htm"
+      ],
+      "titles": [
+        "raphinha ghi cú đúp lịch sử barca nhận quà giáng sinh sớm",
+        "raphinha lập 2 kỷ lục đưa barca bỏ xa real madrid 11 điểm"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Juventus thắng đậm AS Roma 3-0 trên sân khách còn AC Milan bị Como cầm hòa 1-1 ở Serie A",
+      "links": [
+        "https://vietnamnet.vn/juventus-dai-thang-roma-truyen-nhan-messi-khien-ac-milan-om-han-2078871.html"
+      ],
+      "titles": [
+        "juventus đại thắng roma truyền nhân messi khiến ac milan ôm hận"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "PSG đè bẹp Brest 6-0 tại Cúp Quốc gia Pháp với cú đúp của Maghnes Akliouche",
+      "links": [
+        "https://vietnamnet.vn/psg-thang-kieu-tennis-di-tiep-o-cup-quoc-gia-phap-2099310.html"
+      ],
+      "titles": [
+        "psg thắng kiểu tennis đi tiếp ở cúp quốc gia pháp"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "game",
+      "h": "Bản làm lại BioShock đạt mốc 1 triệu lượt thêm vào danh sách mong muốn sau chưa đầy một tuần ra mắt thông tin",
+      "links": [
+        "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+      ],
+      "titles": [
+        "bioshock remake passes 1 million wishlists less than a week after its game awards reveal"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "game",
+      "h": "Trưởng nhóm Ryu Ga Gotoku Masayoshi Yokoyama xin lỗi sau phát ngôn gây tranh cãi về cộng đồng game thủ nữ",
+      "links": [
+        "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+        "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
+      ],
+      "titles": [
+        "yakuza studio head responds after stirring controversy by saying he wouldn t mind if femal",
+        "rgg studio boss says it would be fine if like a dragon s growing female fanbase disappeare"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "game",
+      "h": "Bản sửa lỗi MGSM2Fix 4.0 cho phép Metal Gear Solid 1 chạy mượt mà ở tốc độ 60 khung hình mỗi giây",
+      "links": [
+        "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/"
+      ],
+      "titles": [
+        "metal gear solid 1 gets 60fps rendering as heroic fans hit a new mod milestone"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "game",
+      "h": "YouTuber DaniDev chính thức thừa nhận là nhà phát triển đứng sau tựa game indie đình đám Megabonk",
+      "links": [
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ],
+      "titles": [
+        "megabonk developer s secret identity revealed to be youtuber danidev"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "game",
+      "h": "Firesprite đảm nhận vai trò phát triển tựa game kinh dị Until Dawn 2 với cốt truyện xoay quanh đội săn ma giả mạo",
+      "links": [
+        "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview"
+      ],
+      "titles": [
+        "until dawn 2 first impressions of sony s choice driven horror game sequel ign preview"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "ai",
+      "h": "Nhân viên FAA tố việc tích hợp vội vã hệ thống AI SMART gây bối rối, tăng thêm việc cho kiểm soát viên và làm tăng rủi ro bay",
+      "links": [
+        "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      ],
+      "titles": [
+        "faa whistleblower says ai rollout is leaving air traffic controllers confused and frustrat"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "ai",
+      "h": "Levent Alpöge xin lỗi vì bài viết khó hiểu, thừa nhận lỗi của bản thân và AI Claude khi chứng minh Giả thuyết Riemann",
+      "links": [
+        "https://vnexpress.net/tai-nang-toan-hoc-cua-anthropic-xin-loi-vi-hanh-vi-bat-thuong-5158013.html"
+      ],
+      "titles": [
+        "tài năng toán học của anthropic xin lỗi vì hành vi bất thường"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Chỉ khoảng 12,5% người tăng huyết áp được chẩn đoán, điều trị và kiểm soát hiệu quả",
+      "links": [
+        "https://vnexpress.net/cu-8-nguoi-tang-huyet-ap-chi-mot-kiem-soat-duoc-5158000.html"
+      ],
+      "titles": [
+        "cứ 8 người tăng huyết áp chỉ một kiểm soát được"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Nữ Youtuber Hậu Hoàng qua đời ở tuổi 31 sau chưa đầy 1 tháng phát hiện ung thư máu",
+      "links": [
+        "https://vietnamnet.vn/7-dau-hieu-nghi-ngo-ung-thu-mau-can-di-kham-ngay-2586394.html"
+      ],
+      "titles": [
+        "7 dấu hiệu nghi ngờ ung thư máu cần đi khám ngay"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Khu đô thị Ladera Ranch ở Mỹ ghi nhận số ca mắc ung thư xương hiếm gặp cao gấp 7 lần mức dự báo",
+      "links": [
+        "https://tuoitre.vn/phat-hien-cum-ca-ung-thu-xuong-hiem-gap-o-california-100261219222220895.htm"
+      ],
+      "titles": [
+        "phát hiện cụm ca ung thư xương hiếm gặp ở california"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Khoảng 10-20% phụ nữ gặp các vấn đề về sức khỏe tinh thần sau khi sinh con",
+      "links": [
+        "https://vnexpress.net/nhieu-phu-nu-am-tham-chiu-ap-luc-tam-ly-sau-sinh-5157979.html"
+      ],
+      "titles": [
+        "nhiều phụ nữ âm thầm chịu áp lực tâm lý sau sinh"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Bác sĩ khuyến nghị 4 bước đơn giản giúp bảo vệ thận và làm chậm tiến triển bệnh mạn tính",
+      "links": [
+        "https://thanhnien.vn/than-yeu-4-buoc-giup-lam-cham-tien-trien-benh-185261219212753337.htm"
+      ],
+      "titles": [
+        "thận yếu 4 bước giúp làm chậm tiến triển bệnh"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Sữa ít béo, quả mọng và rau xanh hỗ trợ kiểm soát acid uric và giảm nguy cơ bệnh gout",
+      "links": [
+        "https://vnexpress.net/5-thuc-pham-nen-an-khi-acid-uric-tang-5157632.html"
+      ],
+      "titles": [
+        "5 thực phẩm nên ăn khi acid uric tăng"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Hương Nguyên và Thư Thor đồng quán quân The Face Vietnam 2026",
+      "links": [
+        "https://vietnamnet.vn/co-gai-cao-1-48m-bat-khoc-thanh-quan-quan-the-face-vietnam-2026-2586787.html",
+        "https://vnexpress.net/the-face-vietnam-2026-trao-hai-giai-quan-quan-5158039.html"
+      ],
+      "titles": [
+        "cô gái cao 1 48m bật khóc nức nở khi trở thành quán quân the face vietnam 2026",
+        "the face vietnam 2026 trao hai giải quán quân"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Na Nhiên và doanh nhân Hoắc Khải Sơn tổ chức hôn lễ tại Hong Kong",
+      "links": [
+        "https://dantri.com.vn/giai-tri/my-nhan-lai-dong-dat-ky-gay-sot-tro-thanh-con-dau-gia-toc-ty-phu-hong-kong-20261219141543768.htm"
+      ],
+      "titles": [
+        "mỹ nhân lai đóng đát kỷ gây sốt trở thành con dâu gia tộc tỷ phú hong kong"
+      ]
+    },
+    {
+      "t": "2026-12-20T06:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Á hậu Lâm Bích Tuyền chạm ngõ điện ảnh với phim Trên con đường mới",
+      "links": [
+        "https://vietnamnet.vn/nha-a-hau-lam-bich-tuyen-tren-con-duong-moi-co-26-cong-dat-cho-thue-2584414.html"
+      ],
+      "titles": [
+        "nhà á hậu đóng apos trên con đường mới apos có 26 công đất cho thuê"
       ]
     }
   ]
