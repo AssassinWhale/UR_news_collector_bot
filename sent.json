@@ -1,349 +1,15 @@
 {
   "slots": [
-    "2026-12-17T17:50:00+07:00",
     "2026-12-17T20:50:00+07:00",
     "2026-12-18T06:50:00+07:00",
     "2026-12-18T11:50:00+07:00",
     "2026-12-18T17:50:00+07:00",
     "2026-12-18T20:50:00+07:00",
     "2026-12-19T06:50:00+07:00",
-    "2026-12-19T11:50:00+07:00"
+    "2026-12-19T11:50:00+07:00",
+    "2026-12-19T17:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "bongda",
-      "h": "MU đàm phán mượn Mohamed Simakan từ Al-Nassr với giá 45 triệu bảng",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
-        "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk"
-      ],
-      "titles": [
-        "manchester united target al nassr s 45m centre back mohamed simakan",
-        "papers man utd make dortmund defender prime january target"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "bongda",
-      "h": "Ronaldo bị nhặt bóng tố xúc phạm ngoại hình nhỏ con và béo trước trận Al Fayha",
-      "links": [
-        "https://tuoitre.vn/ronaldo-bi-to-miet-thi-ngoai-hinh-nhan-vien-nhat-bong-100261217121759258.htm",
-        "https://vnexpress.net/ronaldo-bi-to-miet-thi-ngoai-hinh-nhan-vien-giai-saudi-pro-league-5157044.html"
-      ],
-      "titles": [
-        "ronaldo bị tố miệt thị ngoại hình nhân viên nhặt bóng",
-        "ronaldo bị tố miệt thị ngoại hình nhân viên giải saudi pro league"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "bongda",
-      "h": "Scott McTominay nhận thẻ đỏ đầu tiên trong sự nghiệp sau màn ẩu đả với Viery",
-      "links": [
-        "https://dantri.com.vn/the-thao/cuu-ngoi-sao-man-utd-danh-nhau-nhu-vo-si-do-mau-roi-san-vi-the-do-20261217120050003.htm",
-        "https://tuoitre.vn/cuu-sao-man-united-au-da-den-chay-mau-ngay-tren-san-100261217103015305.htm"
-      ],
-      "titles": [
-        "cựu ngôi sao man utd đánh nhau như võ sĩ đổ máu rời sân vì thẻ đỏ",
-        "cựu sao man united ẩu đả đến chảy máu ngay trên sân"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "bongda",
-      "h": "Nguyễn Văn Toàn là cầu thủ thứ 22 trong lứa U23 châu Á 2018 lập gia đình",
-      "links": [
-        "https://vnexpress.net/nhung-dam-cuoi-dinh-dam-cua-lua-u23-thuong-chau-5157189.html",
-        "https://dantri.com.vn/the-thao/tien-dao-van-toan-lam-le-an-hoi-khach-moi-co-tien-linh-20261217122911588.htm",
-        "https://tuoitre.vn/tien-dao-nguyen-van-toan-an-hoi-tien-linh-va-hoa-minzy-den-du-100261217103408697.htm"
-      ],
-      "titles": [
-        "những đám cưới đình đám của lứa u23 thường châu",
-        "tiền đạo văn toàn làm lễ ăn hỏi khách mời có tiến linh",
-        "tiền đạo nguyễn văn toàn ăn hỏi tiến linh và hòa minzy đến dự"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "cr7",
-      "h": "Ronaldo bị nhặt bóng Muhannad tố chế giễu ngoại hình béo và nhỏ con",
-      "links": [
-        "https://tuoitre.vn/ronaldo-bi-to-miet-thi-ngoai-hinh-nhan-vien-nhat-bong-100261217121759258.htm",
-        "https://vnexpress.net/ronaldo-bi-to-miet-thi-ngoai-hinh-nhan-vien-giai-saudi-pro-league-5157044.html"
-      ],
-      "titles": [
-        "ronaldo bị tố miệt thị ngoại hình nhân viên nhặt bóng",
-        "ronaldo bị tố miệt thị ngoại hình nhân viên giải saudi pro league"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "game",
-      "h": "Vampire Survivors ra mắt bản mở rộng Final Update vào tháng 2 với hơn 80 vũ khí và 30 nhân vật Terraria",
-      "links": [
-        "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details"
-      ],
-      "titles": [
-        "vampire survivors announces final update that s not actually its final update because it s"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "game",
-      "h": "Viên Công Kiếm ra mắt cơ chế chiến đấu theo thượng trung hạ đoạn và tính năng vũ khí gãy gây chí mạng",
-      "links": [
-        "https://gamek.vn/lai-xuat-hien-them-mot-tua-game-hanh-dong-trung-quoc-moi-day-chat-luong-co-che-chien-dau-qua-doc-dao-kha-nang-lai-tro-thanh-hit-178261214194212062.chn"
-      ],
-      "titles": [
-        "lại xuất hiện thêm một tựa game hành động trung quốc mới đầy chất lượng cơ chế chiến đấu q"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "ai",
-      "h": "Blacklight Science dùng AI phát hiện 500 bài báo khoa học có dữ liệu nghi bị làm giả từ chuỗi số ngẫu nhiên",
-      "links": [
-        "https://vnexpress.net/ai-phat-hien-dau-hieu-sai-sot-trong-hang-tram-bai-bao-khoa-hoc-5157252.html"
-      ],
-      "titles": [
-        "ai phát hiện dấu hiệu sai sót trong hàng trăm bài báo khoa học"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "ai",
-      "h": "Công ty Tracebit dùng trò chơi điện tử như Tetris và Pong để đánh lạc hướng và ngăn chặn các tác nhân AI tấn công mạng",
-      "links": [
-        "https://genk.vn/cac-nha-nghien-cuu-ngan-ai-hack-may-tinh-bang-cach-du-chung-choi-game-165261217135913983.chn"
-      ],
-      "titles": [
-        "các nhà nghiên cứu ngăn ai hack máy tính bằng cách dụ chúng chơi game"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "ai",
-      "h": "Người dùng dùng mô hình AI của OpenAI khôi phục nguyên vẹn 4 tài liệu bị hủy bằng máy hủy giấy loại cắt ngang P-4",
-      "links": [
-        "https://genk.vn/tai-lieu-bi-xe-vun-duoc-gpt-63-aster-ghep-lai-chi-trong-20-phut-may-huy-giay-con-an-toan-165261216161910004.chn"
-      ],
-      "titles": [
-        "tài liệu bị xé vụn được gpt 6 3 astra ghép lại chỉ trong 20 phút máy hủy giấy còn an toàn"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế cảnh báo 3 thách thức lớn về dân số gồm mức sinh giảm, mất cân bằng giới tính và già hóa nhanh",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/viet-nam-co-muc-sinh-thap-nhat-tu-truoc-toi-nay-20261217143709552.htm",
-        "https://thanhnien.vn/muc-sinh-tiep-tuc-giam-duoi-muc-sinh-thay-the-185261217140011371.htm",
-        "https://vietnamnet.vn/muc-sinh-nguoi-viet-nam-2026-xuong-thap-nhat-trong-66-nam-2586078.html",
-        "https://vnexpress.net/viet-nam-ghi-nhan-muc-sinh-thap-nhat-lich-su-5157144.html"
-      ],
-      "titles": [
-        "việt nam có mức sinh thấp nhất từ trước tới nay",
-        "mức sinh tiếp tục giảm dưới mức sinh thay thế",
-        "mức sinh người việt năm 2026 thấp nhất trong 65 năm",
-        "việt nam ghi nhận mức sinh thấp nhất lịch sử"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "suckhoe",
-      "h": "Thiếu niên 15 tuổi ở Thanh Hóa mắc hội chứng ấu trùng di chuyển ở da do tiếp xúc với chó mèo",
-      "links": [
-        "https://vietnamnet.vn/nam-sinh-noi-van-ven-tren-da-nguyen-nhan-tu-cho-meo-2586185.html",
-        "https://vnexpress.net/thieu-nien-15-tuoi-noi-duong-ngoan-ngoeo-duoi-da-do-ky-sinh-trung-5157224.html",
-        "https://vnexpress.net/be-trai-nhiem-au-trung-giun-dua-tu-cho-5157050.html"
-      ],
-      "titles": [
-        "nam sinh nổi apos vằn vện apos trên da nguyên nhân từ chó mèo",
-        "thiếu niên 15 tuổi nổi đường ngoằn ngoèo dưới da do ký sinh trùng",
-        "bé trai nhiễm ấu trùng giun đũa từ chó"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "suckhoe",
-      "h": "Khu vực Nam bộ ghi nhận 35 ca mắc sốt rét trong năm 2026, 100% là các trường hợp ngoại lai",
-      "links": [
-        "https://thanhnien.vn/sot-ret-tai-nam-bo-ghi-nhan-35-ca-ngoai-lai-1-truong-hop-tu-vong-185261217152859879.htm",
-        "https://vnexpress.net/6-ly-do-khong-nen-chu-quan-voi-sot-xuat-huyet-5157201.html",
-        "https://dantri.com.vn/suc-khoe/sot-xuat-huyet-cuoi-nam-dien-bien-phuc-tap-bac-si-luu-y-dau-hieu-o-tre-20261216132559489.htm"
-      ],
-      "titles": [
-        "sốt rét tại nam bộ ghi nhận 35 ca ngoại lai 1 trường hợp tử vong",
-        "6 lý do không nên chủ quan với sốt xuất huyết",
-        "sốt xuất huyết cuối năm diễn biến phức tạp bác sĩ lưu ý dấu hiệu ở trẻ"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "suckhoe",
-      "h": "Bác sĩ Bệnh viện Tâm Anh TPHCM vi phẫu thành công giúp nam giới vô tinh do tắc đường dẫn tinh có lại tinh trùng",
-      "links": [
-        "https://vnexpress.net/tai-thong-ong-dan-tinh-cho-nguoi-dan-ong-vo-sinh-5157062.html",
-        "https://vnexpress.net/va-cham-khi-choi-bong-ro-chang-trai-dut-hai-day-chang-va-rach-sun-chem-5157067.html"
-      ],
-      "titles": [
-        "tái thông ống dẫn tinh cho người đàn ông vô sinh",
-        "va chạm khi chơi bóng rổ chàng trai đứt hai dây chằng và rách sụn chêm"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "suckhoe",
-      "h": "Nam thanh niên 20 tuổi bị u túi noãn hoàng nguyên phát ở trung thất kích thước lớn đã được phẫu thuật cắt bỏ",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/chang-trai-20-tuoi-phat-hien-u-ac-tinh-hiem-gap-sau-nhieu-ngay-dau-nguc-20261217105118633.htm"
-      ],
-      "titles": [
-        "chàng trai 20 tuổi phát hiện u ác tính hiếm gặp sau nhiều ngày đau ngực"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Nhi Trung ương nối thành công ngón tay đứt rời cho bé trai 3 tuổi bị tai nạn giao thông",
-      "links": [
-        "https://vietnamnet.vn/ngon-tay-con-dut-roi-vi-thoi-quen-nhieu-bo-me-lam-khi-di-xe-may-2586065.html"
-      ],
-      "titles": [
-        "con đi cấp cứu với ngón tay đứt rời vì thói quen nhiều bố mẹ làm khi đi xe máy"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "chinhphu",
-      "h": "Thủ tướng Lê Minh Hưng yêu cầu ngành tư pháp chặn lợi ích nhóm trong xây dựng thể chế năm 2027",
-      "links": [
-        "https://thanhnien.vn/thu-tuong-tuyet-doi-khong-de-cai-cam-loi-ich-nhom-trong-cac-van-ban-chinh-sach-185261217144254449.htm",
-        "https://dantri.com.vn/thoi-su/thu-tuong-tuyet-doi-khong-de-cai-cam-loi-ich-nhom-vao-van-ban-chinh-sach-20261217132916804.htm"
-      ],
-      "titles": [
-        "thủ tướng tuyệt đối không để cài cắm lợi ích nhóm trong các văn bản chính sách",
-        "thủ tướng tuyệt đối không để cài cắm lợi ích nhóm vào văn bản chính sách"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "chinhphu",
-      "h": "Phó Thủ tướng giao nghiên cứu tạm dừng tạm hoãn xuất cảnh vì nợ thuế đến hết tháng 6-2028",
-      "links": [
-        "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-viec-tam-dung-ap-dung-bien-phap-tam-hoan-xuat-canh-100261217140214469.htm"
-      ],
-      "titles": [
-        "phó thủ tướng nghiên cứu việc tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "chinhphu",
-      "h": "Công đoàn Việt Nam đề xuất mức sàn suất ăn ca từ 25.000 đến 35.000 đồng theo vùng lương tối thiểu",
-      "links": [
-        "https://vnexpress.net/de-xuat-tien-an-ca-cao-nhat-35-000-dong-theo-vung-luong-toi-thieu-5157185.html"
-      ],
-      "titles": [
-        "đề xuất tiền ăn ca cao nhất 35 000 đồng theo vùng lương tối thiểu"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ Xây dựng đề xuất lùi thời điểm khai thác sân bay Long Thành sang tháng 10-2027",
-      "links": [
-        "https://dantri.com.vn/thoi-su/bo-xay-dung-neu-loi-ich-khi-lui-moc-khai-thac-san-bay-long-thanh-sang-2027-20261217150910851.htm"
-      ],
-      "titles": [
-        "bộ xây dựng nêu lợi ích khi lùi mốc khai thác sân bay long thành sang 2027"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "chinhphu",
-      "h": "Chuyên gia đề xuất nghiên cứu xây cống ngăn triều trên sông Sài Gòn để chống ngập cho TP HCM",
-      "links": [
-        "https://vnexpress.net/de-xuat-xay-cong-ngan-trieu-tren-song-sai-gon-5157229.html"
-      ],
-      "titles": [
-        "đề xuất xây cống ngăn triều trên sông sài gòn"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Tăng Duy Tân và Bích Phương lần đầu sánh đôi tại dạ tiệc sau màn cầu hôn",
-      "links": [
-        "https://vietnamnet.vn/tang-duy-tan-tang-hoa-bich-phuong-sau-man-cau-hon-o-tay-tang-2585981.html",
-        "https://vnexpress.net/tang-duy-tan-bich-phuong-lan-dau-du-su-kien-sau-cau-hon-5155025.html",
-        "https://dantri.com.vn/giai-tri/tang-duy-tan-len-san-khau-tang-hoa-bich-phuong-sau-man-cau-hon-gay-chu-y-20261217115600245.htm",
-        "https://thanhnien.vn/tang-duy-tan-bich-phuong-sau-man-cau-hon-gay-sot-185261217115414755.htm"
-      ],
-      "titles": [
-        "tăng duy tân tặng hoa bích phương ở tiệc vợ chi bảo sau màn cầu hôn",
-        "tăng duy tân bích phương lần đầu dự sự kiện sau cầu hôn",
-        "tăng duy tân lên sân khấu tặng hoa bích phương sau màn cầu hôn gây chú ý",
-        "tăng duy tân bích phương sau màn cầu hôn gây sốt"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Cựu Thủ tướng Canada Justin Trudeau lần đầu kể chuyện tình yêu với Katy Perry",
-      "links": [
-        "https://thanhnien.vn/cuu-thu-tuong-canada-he-lo-co-duyen-gap-go-hen-ho-katy-perry-185261217145806525.htm",
-        "https://vnexpress.net/cuu-thu-tuong-canada-toi-va-katy-perry-tam-dau-y-hop-5157033.html",
-        "https://tuoitre.vn/justin-trudeau-goi-tinh-yeu-voi-katy-perry-la-tu-do-va-duoc-cong-nhan-100261217122334281.htm",
-        "https://vietnamnet.vn/cuu-thu-tuong-canada-lan-dau-tiet-lo-chuyen-hen-ho-voi-nu-ca-si-kem-13-tuoi-2585977.html"
-      ],
-      "titles": [
-        "cựu thủ tướng canada hé lộ cơ duyên gặp gỡ hẹn hò katy perry",
-        "cựu thủ tướng canada tôi và katy perry tâm đầu ý hợp",
-        "justin trudeau gọi tình yêu với katy perry là tự do và được công nhận",
-        "cựu thủ tướng canada lần đầu tiết lộ chuyện hẹn hò với nữ ca sĩ kém 13 tuổi"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Cầu thủ Nguyễn Văn Toàn và bạn gái Khánh Linh tổ chức lễ ăn hỏi tại Tây Ninh",
-      "links": [
-        "https://dantri.com.vn/giai-tri/hoa-minzy-xuc-dong-trong-le-an-hoi-tien-dao-van-toan-va-vo-hot-girl-20261217125028584.htm",
-        "https://vnexpress.net/hoa-minzy-va-ban-be-du-le-an-hoi-cua-cau-thu-van-toan-5157116.html",
-        "https://dantri.com.vn/giai-tri/vo-hot-girl-cua-tien-dao-van-toan-nhan-sac-nong-bong-song-kin-tieng-20261217094958604.htm"
-      ],
-      "titles": [
-        "hòa minzy xúc động trong lễ ăn hỏi tiền đạo văn toàn và vợ hot girl",
-        "hòa minzy và bạn bè dự lễ ăn hỏi của cầu thủ văn toàn",
-        "vợ hot girl của tiền đạo văn toàn nhan sắc nóng bỏng sống kín tiếng"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Đạo diễn Denis Villeneuve hé lộ Robert Pattinson sẽ mang hình tượng rock 'n' roll trong James Bond",
-      "links": [
-        "https://tuoitre.vn/robert-pattinson-se-la-james-bond-noi-loan-100261217110359618.htm",
-        "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "robert pattinson sẽ là james bond nổi loạn",
-        "robert pattinson will be a rock star james bond director says"
-      ]
-    },
-    {
-      "t": "2026-12-17T17:50:18+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên Thảo Tâm tổ chức lễ vu quy cùng ông xã Huy Bùi sau hai năm hẹn hò",
-      "links": [
-        "https://vnexpress.net/le-vu-quy-cua-thao-tam-mat-biec-5157210.html"
-      ],
-      "titles": [
-        "lễ vu quy của thảo tâm mắt biếc"
-      ]
-    },
     {
       "t": "2026-12-17T20:50:17+07:00",
       "topic": "bongda",
@@ -2624,6 +2290,248 @@
       ],
       "titles": [
         "cuộc đời sóng gió của nàng tình nhi hoàn châu cách cách"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Real Madrid trả Man Utd hàng triệu bảng và cài điều khoản % phí chuyển nhượng vụ JJ Gabriel",
+      "links": [
+        "https://dantri.com.vn/the-thao/real-madrid-chi-hang-trieu-bang-chieu-mo-than-dong-cua-man-utd-20261219154654734.htm"
+      ],
+      "titles": [
+        "real madrid chi hàng triệu bảng chiêu mộ thần đồng của man utd"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Arsenal tiếp đón Man Utd tại vòng 16 Ngoại hạng Anh trong bối cảnh Quỷ đỏ đứng áp chót BXH",
+      "links": [
+        "https://dantri.com.vn/the-thao/hlv-arteta-khang-dinh-man-utd-se-khong-xuong-hang-20261219153015931.htm",
+        "https://vnexpress.net/shearer-man-utd-dang-choi-te-hon-duoi-thoi-pochettino-5157818.html"
+      ],
+      "titles": [
+        "hlv arteta khẳng định man utd sẽ không xuống hạng",
+        "shearer man utd đang chơi tệ hơn dưới thời pochettino"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Man Utd bổ nhiệm nữ tiến sĩ Sílvia Tuya Vinas làm chuyên gia thể lực và phòng ngừa chấn thương",
+      "links": [
+        "https://dantri.com.vn/the-thao/hlv-pochettino-lam-dieu-chua-tung-co-trong-lich-su-man-utd-20261219113823935.htm",
+        "https://tuoitre.vn/nu-tien-si-xinh-dep-tai-gioi-duoc-ky-vong-se-vuc-day-man-united-100261219102704139.htm"
+      ],
+      "titles": [
+        "hlv pochettino làm điều chưa từng có trong lịch sử man utd",
+        "nữ tiến sĩ xinh đẹp tài giỏi được kỳ vọng sẽ vực dậy man united"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Liên đoàn Bóng đá Sudan gửi đơn xin FIFA suất đặc cách dự World Cup 2030 vì lý do nhân đạo",
+      "links": [
+        "https://dantri.com.vn/the-thao/mot-doi-tuyen-bat-ngo-xin-fifa-dac-cach-tham-du-world-cup-2030-20261219121313105.htm",
+        "https://tuoitre.vn/sudan-xin-fifa-tang-suat-dac-cach-du-world-cup-2030-vi-ly-do-nhan-dao-100261219092527054.htm"
+      ],
+      "titles": [
+        "một đội tuyển bất ngờ xin fifa đặc cách tham dự world cup 2030",
+        "sudan xin fifa tặng suất đặc cách dự world cup 2030 vì lý do nhân đạo"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Man City tiếp đón hiện tượng Hull City trên sân Etihad tại vòng đấu Ngoại hạng Anh",
+      "links": [
+        "https://vietnamnet.vn/nhan-dinh-bong-da-man-city-vs-hull-22h-ngay-19-12-2586578.html"
+      ],
+      "titles": [
+        "nhận định man city vs hull coi chừng apos ngựa ô apos ngoại hạng anh"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Liverpool tiếp đón Tottenham trên sân nhà Anfield tại vòng 16 Ngoại hạng Anh 2026-2027",
+      "links": [
+        "https://vietnamnet.vn/nhan-dinh-bong-da-liverpool-vs-tottenham-0h30-ngay-20-12-2586574.html",
+        "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-tottenham-gay-bat-ngo-truoc-liverpool-100261218151225669.htm"
+      ],
+      "titles": [
+        "nhận định liverpool vs tottenham lời nguyền 15 năm ở anfield",
+        "dự đoán tỉ số ngoại hạng anh tottenham gây bất ngờ trước liverpool"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "cr7",
+      "h": "Ronaldo đạt 991 bàn thắng chính thức, dẫn đầu danh sách của IFFHS nhưng Guinness công nhận Pele",
+      "links": [
+        "https://tuoitre.vn/ronaldo-sap-can-moc-1000-ban-bung-no-tranh-cai-ve-ky-luc-guinness-cua-pele-100261219100413566.htm"
+      ],
+      "titles": [
+        "ronaldo sắp cán mốc 1 000 bàn bùng nổ tranh cãi về kỷ lục guinness của pele"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "ai",
+      "h": "DeepSeek phát hành mô hình AI DeepSeek-V4.1-Flash-1214 763 tỷ tham số được huấn luyện bằng chip Huawei Ascend 950DT",
+      "links": [
+        "https://genk.vn/deepseek-tung-mo-hinh-ai-moi-nhu-do-de-cua-ca-huawei-va-nvidia-biet-tu-lap-trinh-toi-uu-chip-165261219163235317.chn"
+      ],
+      "titles": [
+        "deepseek tung mô hình ai mới như đồ đệ của cả huawei và nvidia biết tự lập trình tối ưu ch"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Trung Quốc ghi nhận 3 ca mắc hội chứng hô hấp MERS sau 11 năm, một cụ bà tử vong",
+      "links": [
+        "https://vnexpress.net/trung-quoc-ghi-nhan-3-ca-mac-mers-dau-tien-sau-11-nam-mot-cu-ba-tu-vong-5157940.html",
+        "https://tuoitre.vn/trung-quoc-phat-hien-3-ca-nhiem-mers-1-ca-tu-vong-100261219113127283.htm"
+      ],
+      "titles": [
+        "trung quốc ghi nhận 3 ca mắc mers đầu tiên sau 11 năm một cụ bà tử vong",
+        "trung quốc phát hiện 3 ca nhiễm mers 1 ca tử vong"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Bác sĩ khẳng định chưa có đủ bằng chứng khoa học cho thấy thức khuya hay uống trà sữa gây ung thư máu",
+      "links": [
+        "https://vnexpress.net/khi-nao-vet-bam-tim-tren-da-canh-bao-ung-thu-mau-5157827.html",
+        "https://vietnamnet.vn/thuc-khuya-uong-tra-sua-tam-dem-co-thuc-su-gay-ung-thu-mau-2586380.html",
+        "https://tuoitre.vn/nguoi-benh-ung-thu-mau-co-the-song-hang-thap-ky-nho-nhung-phuong-phap-nao-100261219091958771.htm",
+        "https://dantri.com.vn/suc-khoe/vi-sao-co-benh-nhan-ung-thu-mau-hom-truoc-tinh-tao-hom-sau-da-nguy-kich-20261219084122660.htm"
+      ],
+      "titles": [
+        "khi nào vết bầm tím trên da cảnh báo ung thư máu",
+        "thói quen thức khuya uống trà sữa tắm đêm có gây ung thư máu không",
+        "người bệnh ung thư máu có thể sống hàng thập kỷ nhờ những phương pháp nào",
+        "vì sao có bệnh nhân ung thư máu hôm trước tỉnh táo hôm sau đã nguy kịch"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Nhi đồng Thành phố cứu sống bé gái 15 ngày tuổi ngưng liên tiếp do nhiễm virus RSV",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/tre-so-sinh-nguy-kich-vi-rsv-bac-si-canh-bao-benh-nang-20261218170210734.htm"
+      ],
+      "titles": [
+        "trẻ sơ sinh nguy kịch vì rsv bác sĩ cảnh báo bệnh nặng"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Hợp chất thử nghiệm mới giúp tiêu diệt tế bào ung thư bằng cách rối loạn quá trình chuyển hóa",
+      "links": [
+        "https://thanhnien.vn/ep-te-bao-ung-thu-tieu-thu-duong-mo-ra-huong-nghien-cuu-dieu-tri-moi-185261215141317291.htm"
+      ],
+      "titles": [
+        "ép tế bào ung thư tiêu thụ đường mở ra hướng nghiên cứu điều trị mới"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Ninh Bình chi trả mức hỗ trợ thu hút bác sĩ nội trú lên tới 400 triệu đồng giai đoạn 2026-2030",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/ninh-binh-chi-400-trieu-dong-cho-moi-bac-si-noi-tru-duoc-tuyen-dung-20261219090629883.htm"
+      ],
+      "titles": [
+        "ninh bình chi 400 triệu đồng cho mỗi bác sĩ nội trú được tuyển dụng"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "chinhphu",
+      "h": "Cục CSGT đề xuất giảm độ tuổi cấp bằng lái xe hạng C xuống 20 tuổi và nâng tuổi lái xe khách tối đa theo luật lao động",
+      "links": [
+        "https://dantri.com.vn/thoi-su/cuc-csgt-de-xuat-giam-do-tuoi-cap-giay-phep-lai-xe-20261219151612955.htm",
+        "https://vietnamnet.vn/cuc-csgt-de-xuat-giam-tuoi-cap-giay-phep-lai-xe-2586691.html",
+        "https://vnexpress.net/de-xuat-giam-tuoi-cap-giay-phep-lai-xe-chuyen-nghiep-5157922.html"
+      ],
+      "titles": [
+        "cục csgt đề xuất giảm độ tuổi cấp giấy phép lái xe",
+        "cục csgt đề xuất giảm tuổi cấp giấy phép lái xe",
+        "đề xuất giảm tuổi cấp giấy phép lái xe chuyên nghiệp"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "chinhphu",
+      "h": "Đà Nẵng thành lập 7 tổ hỗ trợ liên xã với 56 cán bộ trực tiếp hướng dẫn thủ tục hành chính cho cơ sở",
+      "links": [
+        "https://tuoitre.vn/da-nang-lap-7-to-cong-tac-ve-70-xa-phuong-ho-tro-xu-ly-thu-tuc-hanh-chinh-100261219121016665.htm"
+      ],
+      "titles": [
+        "đà nẵng lập 7 tổ công tác về 70 xã phường hỗ trợ xử lý thủ tục hành chính"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "chinhphu",
+      "h": "Nút giao Tân Hiệp thuộc cao tốc Biên Hòa - Vũng Tàu dự kiến thông xe trong tháng 12 để phục vụ Tết Dương lịch 2027",
+      "links": [
+        "https://dantri.com.vn/thoi-su/mo-nut-giao-tan-hiep-tren-cao-toc-bien-hoa-vung-tau-trong-thang-12-20261219111539881.htm"
+      ],
+      "titles": [
+        "mở nút giao tân hiệp trên cao tốc biên hòa vũng tàu trong tháng 12"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Đông đảo nghệ sĩ và khán giả ra Hà Nội viếng, tiễn đưa YouTuber Hậu Hoàng",
+      "links": [
+        "https://dantri.com.vn/giai-tri/nghe-si-ban-be-tien-dua-hau-hoang-ve-noi-an-nghi-20261219162037580.htm",
+        "https://vnexpress.net/hau-hoang-trong-ky-uc-nguoi-o-lai-5157796.html"
+      ],
+      "titles": [
+        "nghệ sĩ bạn bè tiễn đưa hậu hoàng về nơi an nghỉ",
+        "hậu hoàng trong ký ức người ở lại"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Lưu Đức Hoa lần đầu công khai ảnh cưới, quỳ gối cảm ơn vợ tại liveshow",
+      "links": [
+        "https://vnexpress.net/luu-duc-hoa-quy-goi-to-tinh-voi-vo-5157961.html"
+      ],
+      "titles": [
+        "lưu đức hoa quỳ gối tỏ tình với vợ"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Hàng chục bạn trẻ xếp hàng chờ xem Sơn Tùng M-TP tại đại nhạc hội ở Đà Nẵng",
+      "links": [
+        "https://dantri.com.vn/giai-tri/gioi-tre-da-nang-thuc-xuyen-dem-cho-xem-son-tung-co-ban-tranh-thu-on-thi-20261219104320777.htm"
+      ],
+      "titles": [
+        "giới trẻ đà nẵng thức xuyên đêm chờ xem sơn tùng có bạn tranh thủ ôn thi"
+      ]
+    },
+    {
+      "t": "2026-12-19T17:50:32+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Hoài Lâm ra mắt 3 MV mới mang phong cách rap và pop R&B sau biến cố hôn nhân",
+      "links": [
+        "https://tuoitre.vn/hoai-lam-lien-tuc-ra-nhac-sau-thong-bao-ket-thuc-voi-ngoc-trinh-10026121910563758.htm"
+      ],
+      "titles": [
+        "hoài lâm liên tục ra nhạc sau thông báo kết thúc với ngọc trinh"
       ]
     }
   ]
