@@ -1,292 +1,15 @@
 {
   "slots": [
-    "2026-12-18T17:50:00+07:00",
     "2026-12-18T20:50:00+07:00",
     "2026-12-19T06:50:00+07:00",
     "2026-12-19T11:50:00+07:00",
     "2026-12-19T17:50:00+07:00",
     "2026-12-19T20:50:00+07:00",
     "2026-12-20T06:50:00+07:00",
-    "2026-12-20T11:50:00+07:00"
+    "2026-12-20T11:50:00+07:00",
+    "2026-12-20T17:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Thể Công Viettel đối đầu HAGL lúc 19h15 ngày 18/12 tại vòng 12 V-League 2026/27",
-      "links": [
-        "https://vietnamnet.vn/truc-tiep-bong-da-the-cong-vs-hagl-vong-12-v-league-2586301.html"
-      ],
-      "titles": [
-        "trực tiếp bóng đá thể công vs hagl vòng 12 v league"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Endrick muốn rời Real Madrid trong kỳ chuyển nhượng tháng 12 để có thêm thời gian thi đấu",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-        "https://dantri.com.vn/the-thao/ngoi-sao-real-madrid-cong-khai-chong-lai-hlv-mourinho-muon-roi-bernabeu-20261218140320119.htm",
-        "https://tuoitre.vn/ngoi-sao-tre-real-madrid-cong-khai-doi-roi-clb-100261218093238518.htm"
-      ],
-      "titles": [
-        "brazil striker endrick wants to leave real madrid",
-        "ngôi sao real madrid công khai chống lại hlv mourinho muốn rời bernabeu",
-        "ngôi sao trẻ real madrid công khai đòi rời clb"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Vòng loại World Cup 2030 khu vực châu Á dự kiến chia làm 3 giai đoạn với 8,5 suất tham dự",
-      "links": [
-        "https://dantri.com.vn/the-thao/afc-muon-thay-doi-the-thuc-vong-loai-world-cup-tuyen-viet-nam-bi-anh-huong-20261218130057391.htm",
-        "https://thanhnien.vn/afc-thay-doi-the-thuc-vong-loai-world-cup-2030-anh-huong-doi-tuyen-viet-nam-185261218083745019.htm"
-      ],
-      "titles": [
-        "afc muốn thay đổi thể thức vòng loại world cup tuyển việt nam bị ảnh hưởng",
-        "afc thay đổi thể thức vòng loại world cup 2030 ảnh hưởng đội tuyển việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Đội tuyển Việt Nam đối mặt bài toán khan hiếm tiền vệ trung tâm đẳng cấp dù U23 có nhiều nhân tố trẻ",
-      "links": [
-        "https://thanhnien.vn/doi-tuyen-viet-nam-tim-nhan-tai-tuyen-giua-mo-vang-ngay-canh-thay-kim-185261218101921915.htm"
-      ],
-      "titles": [
-        "đội tuyển việt nam tìm nhân tài tuyến giữa mỏ vàng ngay cạnh thầy kim"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "cr7",
-      "h": "Ronaldo dự kiến chạm cột mốc 1.000 bàn thắng vào cuối tháng 1-2027",
-      "links": [
-        "https://tuoitre.vn/du-bao-thoi-diem-ronaldo-cham-moc-1000-ban-thang-100261218092602782.htm"
-      ],
-      "titles": [
-        "dự báo thời điểm ronaldo chạm mốc 1 000 bàn thắng"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "game",
-      "h": "Game thủ GTA 6 phát hiện lỗi cho phép đăng ký và lưu giữ xe tăng quân sự trong garage",
-      "links": [
-        "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit"
-      ],
-      "titles": [
-        "gta 6 exploit lets you permanently register a tank or any other restricted vehicle of your"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "game",
-      "h": "ArenaNet công bố Vahti là chủng tộc chơi được thứ tư khi Guild Wars 3 ra mắt",
-      "links": [
-        "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti"
-      ],
-      "titles": [
-        "guild wars 3 s fourth and final playable species has been revealed and it s an entirely ne"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "game",
-      "h": "CrossFire: Tiềm Phục thuộc thương hiệu Đột Kích xác nhận phát hành năm 2027",
-      "links": [
-        "https://gamek.vn/huyen-thoai-dot-kich-chinh-thuc-buoc-vao-cuoc-dua-game-aaa-nhin-gameplay-moi-ma-kho-tin-day-la-thuong-hieu-tung-gan-lien-voi-quan-game-viet-17826121508470261.chn"
-      ],
-      "titles": [
-        "huyền thoại đột kích chính thức bước vào cuộc đua game aaa nhìn gameplay mới mà khó tin đâ"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "ai",
-      "h": "Apple đưa Apple Intelligence đến Trung Quốc nhờ tích hợp mô hình Qwen của Alibaba",
-      "links": [
-        "https://genk.vn/apple-intelligence-chinh-thuc-mo-cua-tai-trung-quoc-nho-bat-tay-alibaba-nhung-nguoi-dung-bi-cat-bot-tinh-nang-moi-165261218171511653.chn"
-      ],
-      "titles": [
-        "apple intelligence chính thức mở cửa tại trung quốc nhờ bắt tay alibaba nhưng người dùng b"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "ai",
-      "h": "Cơ quan quản lý Louisiana phê duyệt 7 nhà máy điện khí để cung cấp năng lượng cho trung tâm dữ liệu Meta",
-      "links": [
-        "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-      ],
-      "titles": [
-        "meta s massive ai data center is putting congress new permitting law to the test"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "ai",
-      "h": "Khảo sát Anthropic hé lộ 215.038 người dùng lo ngại tình trạng phụ thuộc và suy giảm khả năng tư duy vì AI",
-      "links": [
-        "https://genk.vn/khao-sat-gan-nua-trieu-nguoi-dung-ai-hoa-ra-noi-so-lon-nhat-lai-la-chuyen-khong-ai-ngo-toi-165261218080620596.chn"
-      ],
-      "titles": [
-        "khảo sát gần nửa triệu người dùng ai hóa ra nỗi sợ lớn nhất lại là chuyện không ai ngờ tới"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Cục Quản lý Dược thu hồi 51 mỹ phẩm nhập khẩu chưa có số tiếp nhận",
-      "links": [
-        "https://vietnamnet.vn/thu-hoi-51-loai-dau-goi-sua-tam-kem-chong-nang-nhap-khau-do-vi-pham-2586499.html"
-      ],
-      "titles": [
-        "thu hồi 51 loại dầu gội sữa tắm kem chống nắng nhập khẩu do vi phạm"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Việt - Hàn Đà Nẵng cứu sản phụ 42 tuổi bị nhau cài răng lược mất 3 lít máu",
-      "links": [
-        "https://vietnamnet.vn/san-phu-42-tuoi-mat-3-lit-mau-trong-ca-mo-lay-thai-keo-dai-gan-6-gio-2586530.html"
-      ],
-      "titles": [
-        "sản phụ 42 tuổi mất 3 lít máu trong ca mổ lấy thai kéo dài gần 6 giờ"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Nữ sinh 13 tuổi ở Hà Nội bị tiêu cơ vân cấp do giáo viên phạt squat 250 lần",
-      "links": [
-        "https://thanhnien.vn/nu-sinh-13-tuoi-bi-tieu-co-van-cap-sau-khi-bi-phat-squat-250-lan-185261218135825524.htm"
-      ],
-      "titles": [
-        "nữ sinh 13 tuổi bị tiêu cơ vân cấp sau khi bị phạt squat 250 lần"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Nam bệnh nhân 36 tuổi suy đa tạng nguy kịch do nhiễm liên cầu lợn sau bữa lẩu",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/an-lau-long-lon-nguoi-dan-ong-bac-ninh-nguy-kich-da-chi-chit-van-tim-20261218143604770.htm"
-      ],
-      "titles": [
-        "ăn lẩu lòng lợn người đàn ông bắc ninh nguy kịch da chi chít vân tím"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện 108 mổ cấp cứu nam bệnh nhân 39 tuổi bị vỡ tinh hoàn ẩn trong ổ bụng",
-      "links": [
-        "https://tuoitre.vn/benh-vien-108-cap-cuu-truong-hop-tinh-hoan-an-trong-o-bung-rat-hiem-gap-100261218084228427.htm"
-      ],
-      "titles": [
-        "bệnh viện 108 cấp cứu trường hợp tinh hoàn ẩn trong ổ bụng rất hiếm gặp"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Đại học Quốc gia TP.HCM dự kiến khởi công năm 2027 với 300-500 giường",
-      "links": [
-        "https://tuoitre.vn/dai-hoc-quoc-gia-tphcm-chuan-bi-xay-benh-vien-huong-den-quy-mo-1000-giuong-100261218114534598.htm"
-      ],
-      "titles": [
-        "đại học quốc gia tp hcm chuẩn bị xây bệnh viện hướng đến quy mô 1 000 giường"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Khởi công dự án Bến cảng sông Chanh 3 vốn đầu tư 3.800 tỷ đồng tại Quảng Ninh",
-      "links": [
-        "https://dantri.com.vn/thoi-su/quang-ninh-khoi-cong-ben-cang-3800-ty-dong-cong-suat-12-trieu-tannam-20261218125357200.htm",
-        "https://tuoitre.vn/quang-ninh-xay-cang-song-chanh-3-quy-mo-gan-4000-ti-dong-100261218104639228.htm"
-      ],
-      "titles": [
-        "quảng ninh khởi công bến cảng 3 800 tỷ đồng công suất 12 triệu tấn năm",
-        "quảng ninh xây cảng sông chanh 3 quy mô gần 4 000 tỉ đồng"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "TP.HCM dự kiến chi 3.810 tỷ đồng hỗ trợ tiền thuê nhà và chủ nhà trọ an toàn giai đoạn 2027-2031",
-      "links": [
-        "https://tuoitre.vn/tphcm-du-kien-ho-tro-tien-cho-mot-so-nhom-nguoi-dang-thue-nha-va-chu-nha-tro-100261218125231062.htm",
-        "https://dantri.com.vn/thoi-su/tphcm-xem-xet-ho-tro-tien-thue-nha-doi-voi-sinh-vien-thuoc-4-truong-hop-20261218122631946.htm"
-      ],
-      "titles": [
-        "tp hcm dự kiến hỗ trợ tiền cho một số nhóm người đang thuê nhà và chủ nhà trọ",
-        "tphcm xem xét hỗ trợ tiền thuê nhà đối với sinh viên thuộc 4 trường hợp"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "YouTuber Hậu Hoàng qua đời ở tuổi 31 sau thời gian ngắn điều trị ung thư máu",
-      "links": [
-        "https://vnexpress.net/dau-an-hau-hoang-tai-cac-chuong-trinh-5157603.html",
-        "https://vietnamnet.vn/3-tuan-chien-dau-voi-ung-thu-va-dong-chia-se-cuoi-cung-cua-hau-hoang-2585996.html",
-        "https://vietnamnet.vn/hau-hoang-dieu-tri-ung-thu-mau-bo-ngu-ngoai-hanh-lang-me-guc-ben-giuong-benh-2580905.html",
-        "https://vietnamnet.vn/hau-hoang-qua-doi-nu-cuoi-o-lai-trong-loat-video-nhac-che-tram-trieu-luot-xem-2586347.html"
-      ],
-      "titles": [
-        "dấu ấn hậu hoàng tại các chương trình",
-        "3 tuần chiến đấu với ung thư và dòng chia sẻ cuối cùng của hậu hoàng",
-        "hậu hoàng điều trị ung thư bố khâu đồ cho con gái mẹ gục bên giường bệnh",
-        "hậu hoàng qua đời nụ cười ở lại trong loạt video nhạc chế trăm triệu lượt xem"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Á vương Trịnh Xuân Nhản và Nam vương Giả Thanh Vũ bị khởi tố, bắt tạm giam",
-      "links": [
-        "https://vietnamnet.vn/nam-vuong-a-vuong-bi-bat-cung-hua-minh-dat-quach-ngoc-tuyen-2586416.html",
-        "https://vnexpress.net/chang-duong-dien-xuat-cua-quach-ngoc-tuyen-truoc-khi-bi-bat-5153402.html",
-        "https://dantri.com.vn/giai-tri/quach-ngoc-tuyen-hieu-hien-hua-minh-dat-truoc-khi-bi-bat-20261218091458043.htm",
-        "https://thanhnien.vn/dien-vien-hieu-hien-truoc-khi-bi-bat-18526121808424415.htm"
-      ],
-      "titles": [
-        "nam vương và á vương vừa bị bắt cùng hứa minh đạt quách ngọc tuyên là ai",
-        "chặng đường diễn xuất của quách ngọc tuyên trước khi bị bắt",
-        "quách ngọc tuyên hiếu hiền hứa minh đạt trước khi bị bắt",
-        "diễn viên hiếu hiền trước khi bị bắt"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "HBO đầu tư 200 triệu USD cho mùa một phim truyền hình Harry Potter phát sóng 25/12",
-      "links": [
-        "https://tuoitre.vn/harry-potter-canh-bac-200-trieu-usd-cua-hbo-10026121711372259.htm",
-        "https://vnexpress.net/tap-dau-harry-potter-nhan-phan-hoi-tich-cuc-5157433.html"
-      ],
-      "titles": [
-        "harry potter canh bạc 200 triệu usd của hbo",
-        "tập đầu harry potter nhận phản hồi tích cực"
-      ]
-    },
-    {
-      "t": "2026-12-18T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên 20 tuổi Vinh Tử Sam bị bắt giam hình sự vì cáo buộc cưỡng hiếp",
-      "links": [
-        "https://vnexpress.net/tai-tu-20-tuoi-bi-bat-sau-cao-buoc-cuong-dam-5157443.html"
-      ],
-      "titles": [
-        "tài tử 20 tuổi bị bắt sau cáo buộc cưỡng dâm"
-      ]
-    },
     {
       "t": "2026-12-18T20:50:22+07:00",
       "topic": "bongda",
@@ -2235,6 +1958,148 @@
       ],
       "titles": [
         "justin timberlake phản bác hồi ký britney spears"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Viện Công tố Sao Paulo truy tố Antony hai tội gây thương tích và một tội bạo hành tinh thần bạn gái cũ",
+      "links": [
+        "https://vnexpress.net/antony-bi-truy-to-vi-da-can-va-huc-dau-ban-gai-o-manchester-5158059.html",
+        "https://dantri.com.vn/the-thao/cuu-ngoi-sao-man-utd-bi-buoc-toi-hanh-hung-va-huc-dau-vao-ban-gai-20261220120234827.htm"
+      ],
+      "titles": [
+        "antony bị truy tố vì đá cắn và húc đầu bạn gái ở manchester",
+        "cựu ngôi sao man utd bị buộc tội hành hung và húc đầu vào bạn gái"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "bongda",
+      "h": "Đồng Nai tiếp đón SLNA trên sân Bình Phước tại vòng 13 V-League 2026-2027",
+      "links": [
+        "https://vietnamnet.vn/truc-tiep-bong-da-dong-nai-vs-slna-18h-ngay-20-12-2586839.html"
+      ],
+      "titles": [
+        "trực tiếp bóng đá đồng nai vs slna thủ môn u23 việt nam bắt chính"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "game",
+      "h": "Màn hình AOC U27G4F ra mắt với độ phân giải 4K 200Hz và Full HD 400Hz",
+      "links": [
+        "https://gamek.vn/aoc-gaming-u27g4f-buoc-dot-pha-dual-refresh-rate-linh-hoat-chuyen-doi-giua-4k-200hz-va-fhd-400hz-178261220145245934.chn"
+      ],
+      "titles": [
+        "aoc gaming u27g4f bước đột phá dual refresh rate linh hoạt chuyển đổi giữa 4k 200hz và fhd"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "ai",
+      "h": "Viettel AI ra mắt VAI-1.3 với 120 tỷ tham số, đạt 85,47 điểm tiếng Việt và vượt DeepSeek ở bài kiểm tra luật",
+      "links": [
+        "https://genk.vn/viettel-ra-ai-hieu-tieng-viet-thang-deepseek-trong-bai-thi-luat-165261219184224274.chn"
+      ],
+      "titles": [
+        "viettel ra ai hiểu tiếng việt thắng deepseek trong bài thi luật"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Bác sĩ Bệnh viện 19-8 khẳng định đo huyết áp tay trái gần tim hơn là không có cơ sở",
+      "links": [
+        "https://vietnamnet.vn/bac-si-tim-mach-ly-giai-nen-tu-do-huyet-ap-tay-trai-hay-phai-2586890.html"
+      ],
+      "titles": [
+        "bác sĩ tim mạch lý giải nên tự đo huyết áp tay trái hay phải"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Hà Nội rét 9-12 độ C, bác sĩ khuyên người cao tuổi không bật dậy ngay khi vừa thức giấc",
+      "links": [
+        "https://vietnamnet.vn/5-luu-y-bao-ve-tim-mach-trong-nhung-ngay-ret-dam-2586865.html"
+      ],
+      "titles": [
+        "5 lưu ý bảo vệ tim mạch trong những ngày rét đậm"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "suckhoe",
+      "h": "Hiện tượng ruồi bay trước mắt có thể là dấu hiệu cảnh báo tổn thương võng mạc nguy hiểm",
+      "links": [
+        "https://tuoitre.vn/thuong-xuyen-nhin-thay-nhung-dom-den-bay-truoc-mat-co-nguy-hiem-10026120910274664.htm"
+      ],
+      "titles": [
+        "thường xuyên nhìn thấy những đốm đen bay trước mắt có nguy hiểm"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "chinhphu",
+      "h": "Khởi công cao tốc Bắc Kạn - Cao Bằng và mở rộng đường Hồ Chí Minh tổng vốn gần 31.000 tỷ đồng",
+      "links": [
+        "https://vietnamnet.vn/khoi-cong-du-an-cao-toc-bac-kan-cao-bang-hon-27-000-ty-2586835.html",
+        "https://tuoitre.vn/khoi-cong-cao-toc-hon-29000-ti-dong-mo-duong-ket-noi-vung-dong-bac-100261220124655441.htm",
+        "https://dantri.com.vn/thoi-su/khoi-cong-cao-toc-bac-kan-cao-bang-khoang-29300-ty-dong-20261220125222812.htm",
+        "https://vnexpress.net/khoi-cong-cao-toc-bac-kan-cao-bang-5158125.html"
+      ],
+      "titles": [
+        "khởi công dự án cao tốc bắc kạn cao bằng hơn 27 000 tỷ",
+        "khởi công cao tốc hơn 29 000 tỉ đồng mở đường kết nối vùng đông bắc",
+        "khởi công cao tốc bắc kạn cao bằng khoảng 29 300 tỷ đồng",
+        "khởi công cao tốc bắc kạn cao bằng"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "chinhphu",
+      "h": "Quảng Ninh miễn phí tham quan vịnh Hạ Long và Bảo tàng vào các ngày 23/11 và 24/11",
+      "links": [
+        "https://dantri.com.vn/thoi-su/quang-ninh-mien-phi-tham-quan-vinh-ha-long-hai-ngay-moi-nam-20261220084311857.htm"
+      ],
+      "titles": [
+        "quảng ninh miễn phí tham quan vịnh hạ long hai ngày mỗi năm"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Tùng Dương lần đầu đưa live-concert Bay về phía mặt trời ra sân vận động Mỹ Đình phục vụ 40.000 khán giả",
+      "links": [
+        "https://vietnamnet.vn/tung-duong-hat-bac-bling-tiet-lo-nguoi-dung-sau-san-khau-1-500m2-2586826.html"
+      ],
+      "titles": [
+        "tùng dương hát apos bắc bling apos tiết lộ người đứng sau sân khấu 1 500m2 ở mỹ đình"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Song Hye Kyo bất ngờ nhận giải Tân binh tại lễ trao giải Pinggyego lần thứ 4 sau 30 năm hoạt động",
+      "links": [
+        "https://vietnamnet.vn/dien-vien-song-hye-kyo-don-tin-vui-o-tuoi-44-2586883.html",
+        "https://vietnamnet.vn/de-nhat-my-nhan-dai-loan-gay-choang-voi-voc-dang-o-tuoi-58-2586867.html"
+      ],
+      "titles": [
+        "diễn viên song hye kyo đón tin vui ở tuổi 44",
+        "apos đệ nhất mỹ nhân đài loan apos gây choáng với vóc dáng ở tuổi 58"
+      ]
+    },
+    {
+      "t": "2026-12-20T17:50:32+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Võ Hoàng Yến tái xuất bàn DJ, kết hợp Minh Hằng biểu diễn tại chung kết The Face Vietnam 2026",
+      "links": [
+        "https://vnexpress.net/vo-hoang-yen-tai-xuat-lam-dj-5158123.html"
+      ],
+      "titles": [
+        "võ hoàng yến tái xuất làm dj"
       ]
     }
   ]
