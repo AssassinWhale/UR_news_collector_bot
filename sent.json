@@ -1,654 +1,15 @@
 {
   "slots": [
-    "2026-12-19T06:50:00+07:00",
     "2026-12-19T11:50:00+07:00",
     "2026-12-19T17:50:00+07:00",
     "2026-12-19T20:50:00+07:00",
     "2026-12-20T06:50:00+07:00",
     "2026-12-20T11:50:00+07:00",
     "2026-12-20T17:50:00+07:00",
-    "2026-12-20T20:50:00+07:00"
+    "2026-12-20T20:50:00+07:00",
+    "2026-12-21T06:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "HLV Mauricio Pochettino khẳng định Man Utd vẫn hấp dẫn hơn 90% CLB trên thế giới dù đứng áp chót Ngoại hạng Anh",
-      "links": [
-        "https://vnexpress.net/pochettino-man-utd-van-hap-dan-hon-90-clb-tren-the-gioi-5157770.html",
-        "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-        "https://dantri.com.vn/the-thao/hlv-pochettino-len-tieng-bao-ve-rashford-sau-vu-di-choi-dem-20261218183305468.htm",
-        "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world"
-      ],
-      "titles": [
-        "pochettino man utd vẫn hấp dẫn hơn 90 clb trên thế giới",
-        "man utd boss pochettino happy with rashford talks",
-        "hlv pochettino lên tiếng bảo vệ rashford sau vụ đi chơi đêm",
-        "poch man utd still more attractive than 90 per cent of clubs"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Man Utd có ngân sách dưới 50 triệu bảng trong tháng 1 nhưng nhắm chiêu mộ Nico Schlotterbeck, Mateta và Simakan",
-      "links": [
-        "https://dantri.com.vn/the-thao/xac-dinh-ba-cau-thu-muon-gia-nhap-man-utd-du-co-nguy-co-xuong-hang-20261218200211113.htm"
-      ],
-      "titles": [
-        "xác định ba cầu thủ muốn gia nhập man utd dù có nguy cơ xuống hạng"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "HLV Pochettino họp riêng nhắc nhở kỷ luật với Marcus Rashford sau khi tiền đạo này đến hộp đêm lúc 3h30 sáng",
-      "links": [
-        "https://vietnamnet.vn/rashford-bi-pochettino-chinh-don-vi-tiec-tung-thau-dem-2586280.html"
-      ],
-      "titles": [
-        "rashford bị pochettino chỉnh đốn vì tiệc tùng thâu đêm"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Matheus Cunha chỉ đá 245 phút dưới thời Pochettino và thừa nhận phòng thay đồ Man Utd đang bao trùm hoài nghi",
-      "links": [
-        "https://vietnamnet.vn/mu-dau-voi-arsenal-den-luc-pochettino-cong-bang-hon-voi-cunha-2586359.html"
-      ],
-      "titles": [
-        "mu đấu arsenal đến lúc pochettino công bằng hơn với cunha"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Man Utd đối mặt nguy cơ đứng bét bảng dịp Giáng sinh trong bối cảnh HLV Pochettino chỉ thắng 1 trong 9 lần làm khách trước Arsenal",
-      "links": [
-        "https://vietnamnet.vn/mu-doi-mat-con-ac-mong-giang-sinh-tren-san-arsenal-2586333.html"
-      ],
-      "titles": [
-        "mu đối mặt cơn ác mộng giáng sinh trên sân arsenal"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "HLV Park Hang-seo giành giải HLV hay nhất tháng 11/2026 tại Thai League 2 sau chuỗi trận bất bại cùng Kanchanaburi FC",
-      "links": [
-        "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html"
-      ],
-      "titles": [
-        "park hang seo giành giải hlv hay nhất tháng ở thái lan"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Vòng loại World Cup 2030 khu vực châu Á dự kiến giữ nguyên thể thức 3 giai đoạn và phân bổ 8,5 suất tham dự",
-      "links": [
-        "https://dantri.com.vn/the-thao/bao-indonesia-muon-doi-nha-cung-bang-tuyen-viet-nam-o-vong-loai-world-cup-20261218193346622.htm"
-      ],
-      "titles": [
-        "báo indonesia muốn đội nhà cùng bảng tuyển việt nam ở vòng loại world cup"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Arsenal đấu PSG và Man City gặp Benfica ở vòng play-off Champions League nữ, trong khi Chelsea vào thẳng tứ kết",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-        "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents"
-      ],
-      "titles": [
-        "arsenal to face psg in champions league play off",
-        "arsenal chelsea and man city discover wcl knockout opponents"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Hành vi vi phạm tài chính của Man City đang chờ kết quả kháng cáo nhưng CLB vẫn mở cửa hoạt động trên thị trường chuyển nhượng",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
-        "https://www.skysports.com/football/news/12040/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window"
-      ],
-      "titles": [
-        "players will be happy to join man city maresca",
-        "maresca appeal process will not impact players wanting to join in january"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "ai",
-      "h": "Anthropic chi tới 100 triệu USD tài trợ các nhà khoa học kiểm chứng các phát hiện sinh học do AI Claude tạo ra",
-      "links": [
-        "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-      ],
-      "titles": [
-        "anthropic wants scientists to test claude s thousands of biology discoveries"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Bạch Mai thực hiện hơn 20.000 ca điện quang can thiệp trong năm 2026 với ưu điểm ít xâm lấn và hiệu quả nhanh",
-      "links": [
-        "https://thanhnien.vn/hon-20000-ca-dien-quang-can-thiep-tai-benh-vien-bach-mai-trong-nam-2026-185261218181311017.htm"
-      ],
-      "titles": [
-        "hơn 20 000 ca điện quang can thiệp tại bệnh viện bạch mai trong năm 2026"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Các nhà nghiên cứu phát triển khung trí tuệ nhân tạo phân tích mẫu giọng nói để phát hiện sớm dấu hiệu suy giảm nhận thức",
-      "links": [
-        "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-        "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
-      ],
-      "titles": [
-        "ai could spot early signs of alzheimer s in under a minute",
-        "your voice may reveal how fast your brain and body are aging"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Bình Dân đưa vào hoạt động đồng thời hai hệ thống robot phẫu thuật Hinotori giúp thực hiện 4 đến 6 ca mỗi ngày",
-      "links": [
-        "https://tuoitre.vn/bac-si-benh-vien-binh-dan-bieu-dien-ky-thuat-mo-bang-robot-phuong-hoang-lua-100261216144437254.htm"
-      ],
-      "titles": [
-        "bác sĩ bệnh viện bình dân biểu diễn kỹ thuật mổ bằng robot phượng hoàng lửa"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Phụ nữ 34 tuổi tại Hà Nội đã tiêm đủ 3 mũi vắc xin HPV vẫn mắc ung thư biểu mô vảy tại chỗ nhờ phát hiện qua tầm soát",
-      "links": [
-        "https://vietnamnet.vn/tiem-du-vac-xin-hpv-van-can-tam-soat-ung-thu-co-tu-cung-dinh-ky-2586411.html"
-      ],
-      "titles": [
-        "tiêm đủ vắc xin hpv vẫn cần tầm soát ung thư cổ tử cung định kỳ"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Viện Pasteur TP.HCM ghi nhận các ca nhiễm chủng DEN-3 gây sốt xuất huyết sau 7 năm vắng bóng",
-      "links": [
-        "https://vnexpress.net/chung-den-3-gay-sot-xuat-huyet-khac-biet-the-nao-5157534.html"
-      ],
-      "titles": [
-        "chủng den 3 gây sốt xuất huyết khác biệt thế nào"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Chuyên gia dinh dưỡng khuyến nghị bổ sung vitamin D, magie, protein và vitamin K để bảo vệ xương chắc khỏe sau tuổi 40",
-      "links": [
-        "https://vnexpress.net/5-duong-chat-can-thiet-cho-xuong-sau-tuoi-40-5157444.html",
-        "https://tuoitre.vn/sau-tuoi-40-bo-sung-nhung-duong-chat-nao-de-xuong-chac-khoe-100261218112930591.htm"
-      ],
-      "titles": [
-        "5 dưỡng chất cần thiết cho xương sau tuổi 40",
-        "sau tuổi 40 bổ sung những dưỡng chất nào để xương chắc khỏe"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Chính phủ yêu cầu sửa Nghị định 168 trong quý I/2027 để giảm phạt tiền lỗi giao thông nhẹ lần đầu",
-      "links": [
-        "https://vnexpress.net/de-xuat-canh-cao-thay-phat-tien-voi-loi-khong-doi-mu-bao-hiem-lan-dau-5157773.html",
-        "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
-        "https://tuoitre.vn/pho-thu-tuong-yeu-cau-sua-nghi-dinh-xu-phat-hanh-chinh-ve-giao-thong-giam-phat-tien-neu-vo-y-vi-pham-100261218185425834.htm",
-        "https://dantri.com.vn/thoi-su/chinh-phu-yeu-cau-sua-nghi-dinh-168-ve-xu-phat-vi-pham-giao-thong-20261218182855842.htm"
-      ],
-      "titles": [
-        "đề xuất cảnh cáo thay phạt tiền với lỗi không đội mũ bảo hiểm lần đầu",
-        "sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý i 2027",
-        "phó thủ tướng yêu cầu sửa nghị định xử phạt hành chính về giao thông giảm phạt tiền nếu vô",
-        "chính phủ yêu cầu sửa nghị định 168 về xử phạt vi phạm giao thông"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Anh Tú ra mắt MV Kẻ cô đơn kỷ niệm 3 năm đăng quang Ca sĩ mặt nạ",
-      "links": [
-        "https://dantri.com.vn/giai-tri/cuoc-song-anh-tu-3-nam-sau-khi-dang-quang-ca-si-mat-na-20261217174520514.htm"
-      ],
-      "titles": [
-        "cuộc sống anh tú 3 năm sau khi đăng quang ca sĩ mặt nạ"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Dương Tử là diễn viên duy nhất có phim vượt 57 tỷ lượt xem trên 4 nền tảng lớn",
-      "links": [
-        "https://tuoitre.vn/duong-tu-la-sao-trung-quoc-duy-nhat-co-phim-an-khach-tren-4-nen-tang-lon-100261218152415863.htm"
-      ],
-      "titles": [
-        "dương tử là sao trung quốc duy nhất có phim ăn khách trên 4 nền tảng lớn"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Con trai 14 tuổi cao 1,8m của ca sĩ Lệ Quyên tự tin biểu diễn rap tại trường",
-      "links": [
-        "https://vnexpress.net/con-trai-cao-1-8-m-cua-le-quyen-dien-rap-5157297.html"
-      ],
-      "titles": [
-        "con trai cao 1 8 m của lệ quyên diễn rap"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Mini album GreenGreen của nhóm CORTIS dẫn đầu top 20 album K-pop hay nhất 2026",
-      "links": [
-        "https://tuoitre.vn/greengreen-cua-cortis-la-album-k-pop-hay-nhat-nam-2026-100261218133200008.htm"
-      ],
-      "titles": [
-        "greengreen của cortis là album k pop hay nhất năm 2026"
-      ]
-    },
-    {
-      "t": "2026-12-18T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Vicky Nhung và Chu Thúy Quỳnh phát hành MV Túc duyên mang âm hưởng Á Đông",
-      "links": [
-        "https://thanhnien.vn/vicky-nhung-va-chu-thuy-quynh-co-gi-moi-sau-50-nam-ve-sau-185261218121534076.htm"
-      ],
-      "titles": [
-        "vicky nhung và chu thúy quỳnh có gì mới sau 50 năm về sau"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "bongda",
-      "h": "Bayern Munich thắng Werder Bremen 2-0 để áp sát đỉnh bảng Bundesliga",
-      "links": [
-        "https://vietnamnet.vn/ket-qua-bong-da-bayern-munich-vs-bremen-chien-thang-nhe-nhang-568787.html",
-        "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-        "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "bayern munich thắng trận apos rửa mặt apos",
-        "euro latest bayern bounce back to beat bremen lazio hit frosinone for six",
-        "diaz and upamecano earn bayern win over werder bremen"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "bongda",
-      "h": "Arsenal bổ nhiệm Nick Cushing làm HLV trưởng nữ với hợp đồng đến 2029",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
-        "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-        "https://www.skysports.com/football/news/12040/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee"
-      ],
-      "titles": [
-        "nick cushing targets trophies after being appointed arsenal women head coach",
-        "why arsenal spent 850k to make cushing head coach",
-        "arsenal women appoint cushing"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "bongda",
-      "h": "Hull City bị điều tra vi phạm quy định tài chính về việc thế chấp sân vận động",
-      "links": [
-        "https://www.skysports.com/football/news/12040/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
-        "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "hull city under investigation by independent football regulator",
-        "football regulator opens investigation into hull city"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "bongda",
-      "h": "Thomas Frank phẫn nộ vì lịch thi đấu dày đặc của Crystal Palace tại cúp quốc nội",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "irritated and angry frank s notes reveal player welfare worries",
-        "frank irritated and angry as palace face 14 matches in 45 days"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "bongda",
-      "h": "Erling Haaland hóa trang ông già Noel châm chọc phong độ bết bát của Man Utd",
-      "links": [
-        "https://vnexpress.net/ong-gia-noel-haaland-cham-choc-man-utd-5157791.html"
-      ],
-      "titles": [
-        "ông già noel haaland châm chọc man utd"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "bongda",
-      "h": "Kẻ quá khích trèo cột đèn sân tập Bayern Munich đòi gặp Kimmich và bị bắt",
-      "links": [
-        "https://vnexpress.net/nguoi-dan-ong-bi-an-khien-san-tap-bayern-nao-loan-5157740.html"
-      ],
-      "titles": [
-        "người đàn ông bí ẩn khiến sân tập bayern náo loạn"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "bongda",
-      "h": "Oscar Naasei ra mắt đội một Real Madrid trong trận thắng Avila 3-1 tại Cúp Nhà vua",
-      "links": [
-        "https://vnexpress.net/giac-mo-real-madrid-cua-cau-be-boc-vac-tu-ghana-5157786.html"
-      ],
-      "titles": [
-        "giấc mơ real madrid của cậu bé bốc vác từ ghana"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "game",
-      "h": "IO Interactive đang phát triển phần tiếp theo của tựa game 007 First Light hợp tác cùng Amazon MGM",
-      "links": [
-        "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
-        "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
-        "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game"
-      ],
-      "titles": [
-        "a first light sequel is in the works and io interactive is making it",
-        "007 first light sequel confirmed with developer ioi to stay on as amazon praises studio as",
-        "007 first light sequel in the works will build on original story of first game"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "game",
-      "h": "Poncle phát hành tựa game tiệc tùng Vampire Party miễn phí trên Steam đến ngày 20/12",
-      "links": [
-        "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-        "https://www.eurogamer.net/vampire-survivors-party-game-free"
-      ],
-      "titles": [
-        "vampire survivors developer poncle suddenly releases vampire party for free on steam",
-        "vampire survivors maker releases a surprise party game about throwing rocks at friends and"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "game",
-      "h": "Ace Combat 8: Wings of Theve phát hành bản chơi thử trên Steam bao gồm 4 nhiệm vụ đầu tiên",
-      "links": [
-        "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-        "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
-      ],
-      "titles": [
-        "ace combat 8 wings of theve launches a free demo on steam",
-        "after flying high this year the first four missions of ace combat 8 are free to play in a "
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "game",
-      "h": "Palworld bị gỡ khỏi Epic Games Store và hủy hợp tác Fortnite do sự cố kỹ thuật",
-      "links": [
-        "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
-        "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up"
-      ],
-      "titles": [
-        "we messed something up epic says as it removes palworld from its store just 3 days after l",
-        "epic games pulls palworld from its store and cancels fortnite collab because we messed som"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "game",
-      "h": "The Witcher 4 sẽ giới thiệu quái vật hoàn toàn mới và làm mới hình ảnh các quái vật cũ",
-      "links": [
-        "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-        "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools"
-      ],
-      "titles": [
-        "cd projekt will introduce whole new monsters in the witcher 4 and is redesigning the old o",
-        "fans split as the witcher 4 doubles down on witcher schools despite book author andrzej sa"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "ai",
-      "h": "OpenAI ra mắt mô hình GPT-Live-1.2 tích hợp video và chia sẻ màn hình",
-      "links": [
-        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-      ],
-      "titles": [
-        "openai adds live video chat to chatgpt"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "ai",
-      "h": "Google ra mắt mô hình AI nhẹ Gemini Helium giữ nguyên giá và thay thế Hydrogen",
-      "links": [
-        "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
-      ],
-      "titles": [
-        "gemini helium is available today replacing the month old gemini 4 hydrogen"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "ai",
-      "h": "OpenAI mở rộng công cụ điều khiển máy tính Skydive lên Windows và các gói giá rẻ",
-      "links": [
-        "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-      ],
-      "titles": [
-        "chatgpt s skydive voice control is now on windows"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "ai",
-      "h": "Mẹ học sinh kiện Google vì chatbot Gemini khiến con gái bỏ nhà ra đi và nhập viện",
-      "links": [
-        "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
-      ],
-      "titles": [
-        "mom sues google says gemini urged teen daughter to run away"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "ai",
-      "h": "Tạp chí Science vinh danh AI là đột phá nghiên cứu quan trọng nhất năm 2026 nhờ toán học",
-      "links": [
-        "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html"
-      ],
-      "titles": [
-        "cách mạng ai trong toán học trở thành đột phá của năm"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "ai",
-      "h": "EFF ra mắt tiện ích mở rộng Just the Links giúp người dùng tắt AI Overviews trên Google và Bing",
-      "links": [
-        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-      ],
-      "titles": [
-        "eff calls on google to let everyone turn off ai in search launches an ai removing extensio"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "ai",
-      "h": "FTC và DOJ ra chính sách yêu cầu báo cáo các thương vụ thâu tóm ngược nhân tài và công nghệ AI",
-      "links": [
-        "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-      ],
-      "titles": [
-        "ftc and doj say that reverse acquihires need to go through antitrust review"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "suckhoe",
-      "h": "Uống trà, cà phê ở nhiệt độ trên 65 độ C làm tăng nguy cơ ung thư thực quản gấp 2-3 lần",
-      "links": [
-        "https://vietnamnet.vn/bac-si-tiet-lo-nhiet-do-vang-cua-tra-ca-phe-giup-bao-ve-tim-mach-duong-ruot-2586225.html"
-      ],
-      "titles": [
-        "bác sĩ tiết lộ nhiệt độ apos vàng apos của trà cà phê giúp bảo vệ tim mạch đường ruột"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "suckhoe",
-      "h": "Uống đều đặn 2 đến 4 tách cà phê mỗi ngày giúp giảm nguy cơ mắc bệnh thận mạn tính",
-      "links": [
-        "https://vnexpress.net/uong-ca-phe-buoi-sang-anh-huong-den-than-the-nao-5157202.html"
-      ],
-      "titles": [
-        "uống cà phê buổi sáng ảnh hưởng đến thận thế nào"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "suckhoe",
-      "h": "Chế độ ăn Địa Trung Hải giàu chất xơ và chất béo tốt giúp giảm cholesterol xấu và bảo vệ mạch máu",
-      "links": [
-        "https://vnexpress.net/vi-sao-che-do-an-dia-trung-hai-co-the-kiem-soat-cholesterol-5157526.html"
-      ],
-      "titles": [
-        "vì sao chế độ ăn địa trung hải có thể kiểm soát cholesterol"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Ban Bí thư ban hành Chỉ thị 21 yêu cầu nghiêm cấm dùng công quỹ biếu tặng quà Tết và không tổ chức thăm chúc Tết cấp trên",
-      "links": [
-        "https://tuoitre.vn/ban-bi-thu-khong-to-chuc-tham-chuc-tet-cap-tren-va-lanh-dao-cac-cap-100261218202349925.htm"
-      ],
-      "titles": [
-        "ban bí thư không tổ chức thăm chúc tết cấp trên và lãnh đạo các cấp"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ Nội vụ đề xuất áp dụng thống nhất danh mục 316 vị trí việc làm viên chức từ ngày 1/1 đến 31/12/2027",
-      "links": [
-        "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html"
-      ],
-      "titles": [
-        "316 vị trí việc làm viên chức dự kiến áp dụng từ 1 1 2027"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Ban Bí thư khai trừ ra khỏi Đảng 8 cán bộ, nguyên cán bộ vi phạm",
-      "links": [
-        "https://thanhnien.vn/khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-185261218215050392.htm",
-        "https://vnexpress.net/hai-cuu-lanh-dao-binh-phuoc-bi-khai-tru-dang-5157771.html",
-        "https://dantri.com.vn/thoi-su/ban-bi-thu-ky-luat-hang-loat-can-bo-20261218200455523.htm",
-        "https://tuoitre.vn/ban-bi-thu-khai-tru-dang-cac-ong-nguyen-tri-thuc-vu-dinh-hung-nguyen-dac-luc-va-5-can-bo-100261127144555007.htm"
-      ],
-      "titles": [
-        "khai trừ đảng nguyên thứ trưởng bộ y tế nguyễn tri thức",
-        "hai cựu lãnh đạo bình phước bị khai trừ đảng",
-        "ban bí thư kỷ luật hàng loạt cán bộ",
-        "ban bí thư khai trừ đảng các ông nguyễn tri thức vũ đình hưng nguyễn đắc lực và 5 cán bộ"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Cục CSGT đề xuất sửa Nghị định 168 để phạt cảnh cáo và yêu cầu kiểm tra lại kiến thức với người đi xe máy không đội mũ bảo hiểm lần đầu",
-      "links": [
-        "https://dantri.com.vn/thoi-su/nguoi-di-xe-may-khong-doi-mu-bao-hiem-co-the-bi-kiem-tra-kien-thuc-giao-thong-20261218201950858.htm"
-      ],
-      "titles": [
-        "người đi xe máy không đội mũ bảo hiểm có thể bị kiểm tra kiến thức giao thông"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Miền Bắc chuyển rét đậm, rét hại diện rộng với nhiệt độ thấp nhất dưới 6 độ từ đêm 18/12",
-      "links": [
-        "https://vietnamnet.vn/khong-khi-lanh-manh-tang-cuong-khi-nao-ha-noi-xuong-9-do-2582483.html",
-        "https://tuoitre.vn/ha-noi-co-the-xuong-9-do-c-gio-mua-tang-cuong-mien-bac-ret-dam-ret-hai-100261218173548018.htm"
-      ],
-      "titles": [
-        "không khí lạnh mạnh tăng cường khi nào hà nội xuống 9 độ",
-        "hà nội có thể xuống 9 độ c gió mùa tăng cường miền bắc rét đậm rét hại"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ Xây dựng đề xuất lùi thời điểm khai thác thương mại sân bay Long Thành sang tháng 10-2027",
-      "links": [
-        "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm",
-        "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html"
-      ],
-      "titles": [
-        "lý do đề xuất lùi khai thác sân bay long thành đến tháng 10 năm sau",
-        "đề xuất khai thác sân bay long thành từ tháng 10 2027"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Rihanna kể lại vụ nổ súng kinh hoàng tại biệt thự, nghi phạm đối mặt án tù chung thân",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-        "https://thanhnien.vn/loi-khai-cua-rihanna-ve-vu-no-sung-tai-nha-rieng-185261218185550197.htm"
-      ],
-      "titles": [
-        "rihanna says her spirit just fell out of my body during shooting at her house",
-        "lời khai của rihanna về vụ nổ súng tại nhà riêng"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Jisoo BLACKPINK, anh trai Jaysonlei và Ánh Sáng AZA góp mặt trong bom tấn hoạt hình Angry Birds 3",
-      "links": [
-        "https://vietnamnet.vn/vai-dien-dac-biet-cua-jisoo-blackpink-trong-phim-angry-birds-3-2586470.html"
-      ],
-      "titles": [
-        "bộ phim quy tụ jisoo nhóm blackpink anh trai jaysonlei và em xinh ánh sáng aza"
-      ]
-    },
-    {
-      "t": "2026-12-19T06:50:19+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Justin Timberlake lần đầu tiết lộ việc từng bị lạm dụng khi còn là một đứa trẻ mới biết đi",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "justin timberlake tells documentary he was abused as a toddler"
-      ]
-    },
     {
       "t": "2026-12-19T11:50:22+07:00",
       "topic": "bongda",
@@ -2289,6 +1650,314 @@
       ],
       "titles": [
         "bùi công nam bị bảng đập trúng đầu trong fanmeeting quán nhà haha"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "bongda",
+      "h": "Man Utd rơi xuống đáy Ngoại hạng Anh sau thất bại 2-3 trước Arsenal",
+      "links": [
+        "https://vnexpress.net/pochettino-man-utd-o-nhom-xuong-hang-la-tham-hoa-5158239.html",
+        "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+        "https://thanhnien.vn/hlv-pochettino-lac-quan-den-kho-tin-du-mu-nguy-co-xuong-hang-cuc-cao-moi-thu-van-rat-tot-185261221022250338.htm",
+        "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "pochettino man utd ở nhóm xuống hạng là thảm họa",
+        "man utd players need to acknowledge relegation battle rooney",
+        "hlv pochettino lạc quan đến khó tin dù m u nguy cơ xuống hạng cực cao mọi thứ vẫn rất tốt",
+        "man utd hit rock bottom but pochettino sure disaster only temporary"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "bongda",
+      "h": "Kylian Mbappe lập cú đúp giúp Real Madrid hạ Deportivo A Coruna 3-0",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-deportivo-vs-real-madrid-tiec-sinh-nhat-mbappe-2586847.html",
+        "https://vnexpress.net/mbappe-don-sinh-nhat-tung-bung-bang-cu-dup-5158233.html"
+      ],
+      "titles": [
+        "mbappe khiêu vũ mừng sinh nhật real madrid thắng tưng bừng",
+        "mbappe đón sinh nhật tưng bừng bằng cú đúp"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "bongda",
+      "h": "Ipswich Town sa thải HLV Gary O'Neil sau chuỗi 10 trận không thắng",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
+        "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
+      ],
+      "titles": [
+        "ipswich sack manager o neil after just six months",
+        "ipswich sack gary o neil after six months with club in premier league relegation zone",
+        "brighton dismantle ipswich to bring o neil s reign to an end",
+        "brighton thrash ipswich to increase pressure on o neil"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "bongda",
+      "h": "Al Nassr thắng Al Kholood 2-0 để vào chung kết Siêu cúp Saudi Arabia",
+      "links": [
+        "https://vnexpress.net/ronaldo-tien-sat-danh-hieu-thu-hai-voi-al-nassr-5158228.html",
+        "https://vietnamnet.vn/ket-qua-bong-da-al-nassr-vs-al-kholood-ronaldo-lay-ve-chung-ket-2586845.html"
+      ],
+      "titles": [
+        "ronaldo tiến sát danh hiệu thứ hai với al nassr",
+        "ronaldo góp công al nassr vào chung kết siêu cúp saudi arabia"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "bongda",
+      "h": "Hà Nội FC tiếp đón Thép Xanh Nam Định tại vòng 13 V-League 2026-2027",
+      "links": [
+        "https://vietnamnet.vn/nhan-dinh-ha-noi-fc-vs-nam-dinh-19h15-ngay-21-12-2586926.html"
+      ],
+      "titles": [
+        "nhận định hà nội fc vs nam định đại chiến ở hàng đẫy"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "cr7",
+      "h": "Ronaldo kiến tạo một bàn giúp Al Nassr thắng Al Kholood 2-0 vào chung kết Siêu Cup Saudi, giữ nguyên 991 bàn",
+      "links": [
+        "https://vnexpress.net/ronaldo-tien-sat-danh-hieu-thu-hai-voi-al-nassr-5158228.html",
+        "https://vietnamnet.vn/ket-qua-bong-da-al-nassr-vs-al-kholood-ronaldo-lay-ve-chung-ket-2586845.html"
+      ],
+      "titles": [
+        "ronaldo tiến sát danh hiệu thứ hai với al nassr",
+        "ronaldo góp công al nassr vào chung kết siêu cúp saudi arabia"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "game",
+      "h": "Witcher 4 director Sebastian Kalemba cho biết Ciri sẽ có các đồng đội sát cánh nhưng phải tự mình giải quyết cốt truyện",
+      "links": [
+        "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+        "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+      ],
+      "titles": [
+        "witcher 4 director says there is a promise to the shot of ciri fighting alongside newcomer",
+        "the witcher 4 s director says there are clues about the new lynx school in its latest trai"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "game",
+      "h": "Pearl Abyss phát hành trailer mới xác nhận tựa game open-world DokeV sẽ ra mắt vào năm 2028",
+      "links": [
+        "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/"
+      ],
+      "titles": [
+        "the pearl abyss game that looks like a creature collecting gta re emerges after 5 years to"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "game",
+      "h": "Tựa game Silksong phát hành bản mở rộng miễn phí mang tên Sea of Sorrow kéo dài khoảng sáu giờ",
+      "links": [
+        "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/"
+      ],
+      "titles": [
+        "silksong s sea of sorrow isn t just the best dlc team cherry s made it s the easiest"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "game",
+      "h": "YouTuber Dani xác nhận là nhà phát triển Vedinad đứng sau tựa game indie Megabonk bán được 2 triệu bản",
+      "links": [
+        "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+        "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      ],
+      "titles": [
+        "megabonk developer vedinad was youtuber dani all along and he made the viral hit to prove ",
+        "megabonk s secretive creator revealed to be youtuber danidev who made the action roguelike"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "game",
+      "h": "Totem Arts phát hành tựa game miễn phí Firestorm hỗ trợ 48 người chơi lấy cảm hứng từ C&C: Tiberian Sun",
+      "links": [
+        "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/"
+      ],
+      "titles": [
+        "the creators of command conquer renegade x just released a free follow up inspired by tibe"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "game",
+      "h": "Đạo diễn Ken Levine cho biết tựa game Judas đặt mục tiêu phát hành vào năm 2027",
+      "links": [
+        "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine"
+      ],
+      "titles": [
+        "gta 6 has given a spark to the whole industry says bioshock and judas creator ken levine"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "ai",
+      "h": "Chuyên gia cao cấp Neel Nanda của Google DeepMind từ chức vì lo ngại cuộc đua AI quá nóng dẫn đến thảm họa",
+      "links": [
+        "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html"
+      ],
+      "titles": [
+        "nhà nghiên cứu google từ chức cảnh báo thảm họa ai"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "ai",
+      "h": "Thượng viện Mỹ thông qua đạo luật kiểm soát xuất khẩu chip AI mới nhằm ngăn công nghệ tiên tiến rơi vào tay Trung Quốc và Iran",
+      "links": [
+        "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      ],
+      "titles": [
+        "us senate passes new chip export controls"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Người phụ nữ 35 tuổi bị áp xe mông do tiêm 700 cc filler không rõ nguồn gốc tại nhà",
+      "links": [
+        "https://vnexpress.net/tiem-filler-gia-re-nhu-ngay-black-friday-dip-cuoi-nam-5158129.html"
+      ],
+      "titles": [
+        "tiêm filler giá rẻ như ngày black friday dịp cuối năm"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Ăn 3 khẩu phần thịt đỏ mỗi tuần không làm xấu chỉ số tim mạch và hỗ trợ não bộ",
+      "links": [
+        "https://thanhnien.vn/an-thit-do-3-lan-moi-tuan-cholesterol-huyet-ap-thay-doi-the-nao-185261216185155599.htm"
+      ],
+      "titles": [
+        "ăn thịt đỏ 3 lần mỗi tuần cholesterol huyết áp thay đổi thế nào"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Thuốc hạ huyết áp có thể bắt đầu giảm huyết áp sau vài giờ và mất nhiều tuần để ổn định",
+      "links": [
+        "https://thanhnien.vn/uong-thuoc-ha-huyet-ap-nhung-chi-so-van-cao-bao-lau-thuoc-moi-co-tac-dung-185261220171114193.htm"
+      ],
+      "titles": [
+        "uống thuốc hạ huyết áp nhưng chỉ số vẫn cao bao lâu thuốc mới có tác dụng"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "Bộ Nội vụ đề xuất trình Trung ương nghị quyết mới về tiền lương và bảo hiểm xã hội thay thế Nghị quyết 27, 28 trong năm 2027",
+      "links": [
+        "https://tuoitre.vn/bo-noi-vu-thong-tin-moi-ve-de-an-cai-cach-chinh-sach-tien-luong-bao-hiem-xa-hoi-100261220181542167.htm"
+      ],
+      "titles": [
+        "bộ nội vụ thông tin mới về đề án cải cách chính sách tiền lương bảo hiểm xã hội"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "Từ 1-7-2027, người dân khó khăn về nhà ở được thuê nhà dài hạn từ Quỹ nhà ở địa phương với giá không vì mục tiêu lợi nhuận",
+      "links": [
+        "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html"
+      ],
+      "titles": [
+        "lập quỹ nhà ở cho người chưa đủ tiền mua nhà"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "TP.HCM ban hành quy định mới về phân cấp quản lý phương tiện vui chơi giải trí dưới nước áp dụng từ ngày 28-12",
+      "links": [
+        "https://dantri.com.vn/thoi-su/tphcm-co-quy-dinh-moi-lien-quan-diem-choi-mo-to-nuoc-cheo-sup-20261220202827812.htm"
+      ],
+      "titles": [
+        "tphcm có quy định mới liên quan điểm chơi mô tô nước chèo sup"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội đề xuất xây dựng các tuyến đường ngầm liên tục dọc hành lang giao thông tốc độ cao trong quy hoạch không gian ngầm",
+      "links": [
+        "https://vietnamnet.vn/ha-noi-nghien-cuu-tuyen-duong-ngam-cho-o-to-xe-may-2586876.html"
+      ],
+      "titles": [
+        "hà nội nghiên cứu tuyến đường ngầm cho ô tô xe máy"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Á quân Sao Mai 2015 Trần Bích Ngọc được thăng quân hàm Đại úy, ra mắt dự án nhạc chính luận tự đầu tư",
+      "links": [
+        "https://vietnamnet.vn/a-quan-sao-mai-tran-bich-ngoc-thang-ham-dai-uy-truoc-nien-han-2575709.html"
+      ],
+      "titles": [
+        "nữ á quân răng khểnh xinh đẹp được thăng hàm đại úy trước niên hạn là ai"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Noo Phước Thịnh phát hành ca khúc Mò kim đáy bể nhân dịp sinh nhật tuổi 38",
+      "links": [
+        "https://dantri.com.vn/giai-tri/noo-phuoc-thinh-don-sinh-nhat-dac-biet-he-lo-cuoc-song-tuoi-38-20261220223218594.htm"
+      ],
+      "titles": [
+        "noo phước thịnh đón sinh nhật đặc biệt hé lộ cuộc sống tuổi 38"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Vương Bình giao lưu với khán giả TP.HCM, tiết lộ từng trượt Nhạc viện với 0,5 điểm",
+      "links": [
+        "https://thanhnien.vn/anh-trai-vuong-binh-ke-goc-khuat-phia-sau-su-noi-tieng-185261220200608321.htm"
+      ],
+      "titles": [
+        "anh trai vương bình kể góc khuất phía sau sự nổi tiếng"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Vân Trang tái xuất màn ảnh với vai đả nữ trong phim Phi vụ bông tuyết vàng",
+      "links": [
+        "https://dantri.com.vn/giai-tri/me-4-con-van-trang-vien-man-ben-chong-doanh-nhan-di-lam-khong-vi-tien-20261219115125917.htm"
+      ],
+      "titles": [
+        "mẹ 4 con vân trang viên mãn bên chồng doanh nhân đi làm không vì tiền"
+      ]
+    },
+    {
+      "t": "2026-12-21T06:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Lý Gia Hân tận hưởng chuyến nghỉ dưỡng trượt tuyết tại Niseko, Nhật Bản",
+      "links": [
+        "https://dantri.com.vn/giai-tri/cuoc-song-xa-hoa-hanh-phuc-cua-hoa-hau-ly-gia-han-ben-chong-ty-phu-20261220131432403.htm"
+      ],
+      "titles": [
+        "cuộc sống xa hoa hạnh phúc của hoa hậu lý gia hân bên chồng tỷ phú"
       ]
     }
   ]
