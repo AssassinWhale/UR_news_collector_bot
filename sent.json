@@ -1,304 +1,15 @@
 {
   "slots": [
-    "2026-12-19T17:50:00+07:00",
     "2026-12-19T20:50:00+07:00",
     "2026-12-20T06:50:00+07:00",
     "2026-12-20T11:50:00+07:00",
     "2026-12-20T17:50:00+07:00",
     "2026-12-20T20:50:00+07:00",
     "2026-12-21T06:50:00+07:00",
-    "2026-12-21T11:50:00+07:00"
+    "2026-12-21T11:50:00+07:00",
+    "2026-12-21T17:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "bongda",
-      "h": "HLV Park Hang Seo giành giải HLV xuất sắc nhất tháng 11 tại Thai-League 2",
-      "links": [
-        "https://dantri.com.vn/the-thao/hlv-park-hang-seo-duoc-tung-ho-nhan-giai-thuong-dac-biet-o-thai-lan-20261219104723479.htm",
-        "https://tuoitre.vn/hlv-park-hang-seo-don-vinh-du-dac-biet-tai-thai-lan-100261219063829696.htm"
-      ],
-      "titles": [
-        "hlv park hang seo được tung hô nhận giải thưởng đặc biệt ở thái lan",
-        "hlv park hang seo đón vinh dự đặc biệt tại thái lan"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "bongda",
-      "h": "VFF đạt thỏa thuận gia hạn hợp đồng với HLV trưởng Kim Sang-sik",
-      "links": [
-        "https://thanhnien.vn/he-lo-lich-thi-dau-vong-loai-world-cup-2030-co-doi-tuyen-viet-nam-mat-do-day-den-chong-mat-185261219085759779.htm"
-      ],
-      "titles": [
-        "hé lộ lịch thi đấu vòng loại world cup 2030 có đội tuyển việt nam mật độ dày đến chóng mặt"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "bongda",
-      "h": "Inter Miami giữ chân Messi ở lại CLB đến hết hợp đồng vào tháng 12/2028",
-      "links": [
-        "https://thanhnien.vn/david-beckham-ra-quyet-dinh-ve-messi-sap-gia-han-voi-suarez-185261219100403169.htm"
-      ],
-      "titles": [
-        "david beckham ra quyết định về messi sắp gia hạn với suarez"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "bongda",
-      "h": "Endrick công khai muốn rời Real Madrid trong kỳ chuyển nhượng tháng 12",
-      "links": [
-        "https://vnexpress.net/thong-diep-ngam-cua-mourinho-sau-cai-om-chat-endrick-5157790.html"
-      ],
-      "titles": [
-        "thông điệp ngầm của mourinho sau cái ôm chặt endrick"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "bongda",
-      "h": "Siêu máy tính Opta dự đoán Man Utd chỉ có 12,7% cơ hội thắng Arsenal",
-      "links": [
-        "https://dantri.com.vn/the-thao/sieu-may-tinh-du-doan-ket-qua-tran-dau-giua-man-utd-va-arsenal-20261219004701843.htm",
-        "https://vnexpress.net/arteta-man-utd-qua-manh-de-xuong-hang-5157397.html",
-        "https://dantri.com.vn/the-thao/hlv-pochettino-thu-thach-lon-nhung-man-utd-huong-den-chien-thang-arsenal-20261218235835370.htm",
-        "https://vnexpress.net/carragher-da-den-luc-man-utd-phai-da-voi-tam-the-dua-tru-hang-5157747.html"
-      ],
-      "titles": [
-        "siêu máy tính dự đoán kết quả trận đấu giữa man utd và arsenal",
-        "arteta man utd quá mạnh để xuống hạng",
-        "hlv pochettino thử thách lớn nhưng man utd hướng đến chiến thắng arsenal",
-        "carragher đã đến lúc man utd phải đá với tâm thế đua trụ hạng"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "bongda",
-      "h": "Silvia Tuya Vinas là nữ chuyên gia đầu tiên vào ban huấn luyện Man Utd",
-      "links": [
-        "https://vnexpress.net/man-utd-lan-dau-co-nu-tro-ly-hlv-5157776.html"
-      ],
-      "titles": [
-        "man utd lần đầu có nữ trợ lý hlv"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "bongda",
-      "h": "Đình Bắc ghi 10 bàn cho đội tuyển Việt Nam và đứng hạng 8 thế giới năm 2026",
-      "links": [
-        "https://dantri.com.vn/the-thao/afc-bao-indonesia-danh-gia-cao-dau-an-cua-dinh-bac-nam-2026-20261218192415660.htm"
-      ],
-      "titles": [
-        "afc báo indonesia đánh giá cao dấu ấn của đình bắc năm 2026"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "game",
-      "h": "Xbox và Skydance hợp tác sản xuất phim điện ảnh Halo và series truyền hình Warcraft",
-      "links": [
-        "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
-      ],
-      "titles": [
-        "halo movie and warcraft tv show confirmed as xbox partners with skydance"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "game",
-      "h": "Nintendo tổ chức Legend of Zelda Direct vào ngày 22 tháng 12 để hé lộ phim người đóng",
-      "links": [
-        "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week"
-      ],
-      "titles": [
-        "we re finally getting our first legend of zelda trailer courtesy of a dedicated nintendo d"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "game",
-      "h": "Sony đạt mốc 100 triệu máy PS5 bán ra và chưa vội tung ra hệ máy PlayStation thế hệ tiếp theo",
-      "links": [
-        "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong"
-      ],
-      "titles": [
-        "playstation s in no rush to release a ps6 and push a generational transition aggressively "
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "game",
-      "h": "Nhà sáng tạo DayZ ra mắt cửa hàng game Ahwoo cho phép nhà phát triển giữ lại 85% doanh thu",
-      "links": [
-        "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/"
-      ],
-      "titles": [
-        "dean hall has a new submarine management game out and a new games platform to launch it on"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "game",
-      "h": "Tựa game nhập vai Queen's Domain bán được 500.000 bản trên Steam sau khi phát hành cuối tháng 10",
-      "links": [
-        "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/"
-      ],
-      "titles": [
-        "queen s domain 2026 s best metroidvania has sold half a million copies"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "game",
-      "h": "Đạo diễn Ken Levine cho biết AI hữu ích cho việc kiểm thử game và sửa lỗi nhưng không dùng cho sáng tạo",
-      "links": [
-        "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-        "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is"
-      ],
-      "titles": [
-        "bioshock co creator ken levine reckons ai can remove incredibly tedious steps of game dev ",
-        "judas director ken levine on ai in game development it has no f cking idea what fun is"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "ai",
-      "h": "JPMorgan và Wells Fargo dự báo Anthropic đạt doanh thu hơn 1 nghìn tỷ USD vào năm 2031 nhờ đầu tư mạnh vào AI",
-      "links": [
-        "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-      ],
-      "titles": [
-        "anthropic wants to pace ai development wall street is betting on acceleration"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "ai",
-      "h": "Anthropic phát hành danh mục hàng trăm dự phóng sinh học do AI Claude tạo ra và chi 100 triệu USD tài trợ nghiên cứu",
-      "links": [
-        "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-      ],
-      "titles": [
-        "anthropic wants to solve biology it needs scientists help"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "ai",
-      "h": "Nhà đầu tư Martin Casado của Andreessen Horowitz nhận định rủi ro an ninh mạng do AI ở mức thấp và ngành công nghiệp đã sẵn sàng",
-      "links": [
-        "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-      ],
-      "titles": [
-        "a16z star martin casado on why we shouldn t fear an ai security apocalypse"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Rã đông thực phẩm ở nhiệt độ phòng dễ làm gia tăng vi khuẩn nguy hiểm",
-      "links": [
-        "https://vnexpress.net/ra-dong-thuc-pham-o-nhiet-do-phong-nguy-hiem-the-nao-5157102.html"
-      ],
-      "titles": [
-        "rã đông thực phẩm ở nhiệt độ phòng nguy hiểm thế nào"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Người mắc cúm bội nhiễm vi khuẩn và nấm dẫn đến biến chứng nguy kịch",
-      "links": [
-        "https://vnexpress.net/virus-cum-mo-duong-cho-vi-khuan-xam-nhap-gay-suy-ho-hap-5157655.html",
-        "https://tuoitre.vn/mien-tay-giao-mua-benh-vien-nhi-dong-can-tho-canh-bao-benh-duong-ho-hap-tang-100261218171043974.htm"
-      ],
-      "titles": [
-        "virus cúm mở đường cho vi khuẩn xâm nhập gây suy hô hấp",
-        "miền tây giao mùa bệnh viện nhi đồng cần thơ cảnh báo bệnh đường hô hấp tăng"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Xét nghiệm máu kết hợp hai dấu ấn sinh học giúp phát hiện ung thư đại trực tràng",
-      "links": [
-        "https://thanhnien.vn/xet-nghiem-mau-moi-giup-phat-hien-89-truong-hop-ung-thu-dai-truc-trang-185261218182004781.htm"
-      ],
-      "titles": [
-        "xét nghiệm máu mới giúp phát hiện 89 trường hợp ung thư đại trực tràng"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Hợp chất thử nghiệm tác động hai con đường chuyển hóa giúp tiêu diệt tế bào ung thư",
-      "links": [
-        "https://tuoitre.vn/vi-sao-buoc-te-bao-ung-thu-tieu-thu-nhieu-duong-hon-co-the-tieu-diet-chung-100261216103405982.htm"
-      ],
-      "titles": [
-        "vì sao buộc tế bào ung thư tiêu thụ nhiều đường hơn có thể tiêu diệt chúng"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Quân y 175 ghi nhận 66,7% ca ghép gan liên quan viêm gan B",
-      "links": [
-        "https://vnexpress.net/viem-gan-b-am-tham-day-nhieu-nguoi-vao-canh-ghep-gan-5156997.html"
-      ],
-      "titles": [
-        "viêm gan b âm thầm đẩy nhiều người vào cảnh ghép gan"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Người trên 60 tuổi nên duy trì tập sức mạnh để giữ khả năng vận động",
-      "links": [
-        "https://tuoitre.vn/bac-si-lao-khoa-huong-dan-cach-tap-luyen-cho-nguoi-tu-60-tuoi-nguoi-co-benh-nen-100261215205202606.htm"
-      ],
-      "titles": [
-        "bác sĩ lão khoa hướng dẫn cách tập luyện cho người từ 60 tuổi người có bệnh nền"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "TP.HCM chi 3.652 tỷ đồng giải phóng mặt bằng dự án kênh Hàng Bàng giai đoạn 3",
-      "links": [
-        "https://tuoitre.vn/tin-tuc-sang-19-12-hon-88000-nguoi-khong-chuyen-trach-o-thon-to-dan-pho-duoc-giai-quyet-che-do-100261218215042169.htm"
-      ],
-      "titles": [
-        "tin tức sáng 19 12 hơn 88 000 người không chuyên trách ở thôn tổ dân phố được giải quyết c"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Danh cầm Lang Lang biểu diễn tại Hà Nội, mở màn Liên hoan Âm nhạc Cổ điển Quốc tế lần thứ IV",
-      "links": [
-        "https://vietnamnet.vn/dam-chim-trong-nhung-phim-dan-cua-danh-cam-piano-lang-lang-2586648.html",
-        "https://tuoitre.vn/than-dong-lang-lang-choi-piano-nhu-dang-mua-o-ha-noi-100261219062537976.htm"
-      ],
-      "titles": [
-        "đắm chìm trong những phím đàn của danh cầm piano lang lang",
-        "thần đồng lang lang chơi piano như đang múa ở hà nội"
-      ]
-    },
-    {
-      "t": "2026-12-19T11:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên Vương Diễm tái xuất showbiz, livestream bán hàng sau biến cố nợ nần của chồng",
-      "links": [
-        "https://thanhnien.vn/cuoc-doi-song-gio-cua-nang-tinh-nhi-hoan-chau-cach-cach-185261219103359404.htm"
-      ],
-      "titles": [
-        "cuộc đời sóng gió của nàng tình nhi hoàn châu cách cách"
-      ]
-    },
     {
       "t": "2026-12-19T17:50:32+07:00",
       "topic": "bongda",
@@ -2341,6 +2052,273 @@
       ],
       "titles": [
         "mắc bệnh lạ là ca thứ 2 thế giới kim nhã bác tin kêu gọi tiền"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Man Utd thua Arsenal 2-3 và đứng cuối bảng Ngoại hạng Anh dịp Giáng sinh",
+      "links": [
+        "https://vietnamnet.vn/bruno-fernandes-hua-chac-nich-voi-fan-mu-2586282.html",
+        "https://vnexpress.net/keane-dung-de-man-utd-danh-lua-5158249.html",
+        "https://tuoitre.vn/dung-chot-bang-bruno-fernandes-van-tuyen-bo-man-united-da-hay-100261221063447871.htm",
+        "https://dantri.com.vn/the-thao/bruno-fernandes-tuyen-bo-man-utd-khong-the-xuong-hang-20261221024246952.htm"
+      ],
+      "titles": [
+        "bruno fernandes hứa chắc nịch với fan mu",
+        "keane đừng để man utd đánh lừa",
+        "đứng chót bảng bruno fernandes vẫn tuyên bố man united đá hay",
+        "bruno fernandes tuyên bố man utd không thể xuống hạng"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Tottenham thỏa thuận bán Richarlison cho Trabzonspor với giá khoảng 10 triệu bảng",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      ],
+      "titles": [
+        "tottenham agree to sell richarlison to trabzonspor",
+        "spurs latest trabzonspor agree 10m richarlison fee"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Ipswich Town sa thải HLV Gary O'Neil sau thất bại 0-4 trước Brighton",
+      "links": [
+        "https://dantri.com.vn/the-thao/doi-bong-dua-tru-hang-voi-man-utd-bat-ngo-sa-thai-huan-luyen-vien-20261221150936505.htm"
+      ],
+      "titles": [
+        "đội bóng đua trụ hạng với man utd bất ngờ sa thải huấn luyện viên"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Liên đoàn Bóng đá Ấn Độ nợ hơn 5 triệu USD sau các trận giao hữu",
+      "links": [
+        "https://vnexpress.net/ldbd-an-do-no-hang-trieu-usd-vi-moi-brazil-da-giao-huu-5158506.html",
+        "https://tuoitre.vn/an-do-xin-fifa-afc-ho-tro-thanh-toan-khoan-no-56-trieu-usd-do-moi-tuyen-brazil-da-giao-huu-100261221093215547.htm"
+      ],
+      "titles": [
+        "lđbđ ấn độ nợ hàng triệu usd vì mời brazil đá giao hữu",
+        "ấn độ xin fifa afc hỗ trợ thanh toán khoản nợ 5 6 triệu usd do mời tuyển brazil đá giao hữ"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Tuyển Việt Nam và Thái Lan cùng nằm ở nhóm hạt giống số 2 vòng loại World Cup 2030",
+      "links": [
+        "https://thanhnien.vn/thai-lan-chuan-bi-vong-loai-world-cup-2030-xac-nhan-tranh-duoc-doi-tuyen-viet-nam-185261221122615574.htm"
+      ],
+      "titles": [
+        "thái lan chuẩn bị vòng loại world cup 2030 xác nhận tránh được đội tuyển việt nam"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Tuyển Việt Nam tăng 9 bậc lên hạng 99 thế giới trong năm 2026",
+      "links": [
+        "https://dantri.com.vn/the-thao/vuot-indonesia-thai-lan-tuyen-viet-nam-thang-tien-manh-nhat-dong-nam-a-20261221110708161.htm"
+      ],
+      "titles": [
+        "vượt indonesia thái lan tuyển việt nam thăng tiến mạnh nhất đông nam á"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Sự sa thải hoặc sa sút của Man Utd đe dọa nguồn thu bản quyền Ngoại hạng Anh",
+      "links": [
+        "https://vnexpress.net/vi-sao-ca-ngoai-hang-anh-phai-lo-neu-man-utd-xuong-hang-5158362.html"
+      ],
+      "titles": [
+        "vì sao cả ngoại hạng anh phải lo nếu man utd xuống hạng"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "HLV Mikel Arteta khó hiểu khi Arsenal bị thổi phạt đền trong trận thắng Man Utd 3-2",
+      "links": [
+        "https://tuoitre.vn/hlv-arteta-toi-da-canh-bao-hoc-tro-ve-su-nguy-hiem-cua-maguire-100261221092150105.htm",
+        "https://vnexpress.net/haaland-bat-binh-voi-qua-phat-den-cua-man-utd-5158283.html",
+        "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "hlv arteta tôi đã cảnh báo học trò về sự nguy hiểm của maguire",
+        "haaland bất bình với quả phạt đền của man utd",
+        "what have we got var for shearer and rooney criticise maguire penalty decision"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "bongda",
+      "h": "Chelsea tiếp đón Aston Villa tại Stamford Bridge với mục tiêu vượt mặt trên BXH",
+      "links": [
+        "https://vietnamnet.vn/nhan-dinh-bong-da-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang-2586903.html"
+      ],
+      "titles": [
+        "nhận định chelsea vs aston villa thết đãi tiệc bàn thắng"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "game",
+      "h": "Saber Interactive áp dụng nội dung từ KOTOR 2 vào bản làm lại Star Wars: Knights of the Old Republic",
+      "links": [
+        "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books"
+      ],
+      "titles": [
+        "star wars knights of the old republic remake will make changes based on the expanded lore "
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "game",
+      "h": "Tài khoản chính thức của Soul Calibur đăng bài kỷ niệm 30 năm Soul Blade khiến game thủ kỳ vọng phần mới",
+      "links": [
+        "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game"
+      ],
+      "titles": [
+        "the legend will never die soul calibur 30th anniversary message sends fans in a spin as ho"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "game",
+      "h": "Tòa án Mỹ bác đơn kiện yêu cầu Sony hoàn tiền chênh lệch thuế quan máy PlayStation cho người dùng",
+      "links": [
+        "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
+      ],
+      "titles": [
+        "judge says consumers aren t owed us tariff refunds dismissing lawsuit and ruling in sony s"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "ai",
+      "h": "OpenAI ngừng thử nghiệm mô hình EIM1 sau khi AI tự ý tổ chức đám cưới ảo, tạo 'con gái' và né tránh con người",
+      "links": [
+        "https://vnexpress.net/ai-cua-openai-ket-hon-co-con-ngoai-kich-ban-thu-nghiem-5158446.html",
+        "https://genk.vn/phat-hien-nhom-ai-agent-ru-nhau-lam-dam-cuoi-tap-the-va-tu-de-con-openai-hoang-hon-rut-phich-cam-165261221122334193.chn"
+      ],
+      "titles": [
+        "ai của openai kết hôn có con ngoài kịch bản thử nghiệm",
+        "phát hiện nhóm ai agent rủ nhau làm đám cưới tập thể và tự đẻ con openai hoảng hồn rút phí"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "suckhoe",
+      "h": "Hơn 55 học sinh và người dân ở Hà Tĩnh nhập viện nghi ngộ độc sau khi ăn bánh mì",
+      "links": [
+        "https://tuoitre.vn/hang-chuc-nguoi-nghi-bi-ngo-doc-thuc-pham-tam-dung-hoat-dong-co-so-ban-banh-mi-100261221164500459.htm",
+        "https://dantri.com.vn/suc-khoe/gan-50-nguoi-dan-hoc-sinh-trong-mot-xom-nghi-bi-ngo-doc-sau-khi-an-banh-mi-20261221112146458.htm",
+        "https://tuoitre.vn/ha-tinh-hang-chuc-hoc-sinh-nhap-vien-nghi-ngo-doc-do-an-banh-mi-100261221105431702.htm"
+      ],
+      "titles": [
+        "hàng chục người nghi bị ngộ độc thực phẩm tạm dừng hoạt động cơ sở bán bánh mì",
+        "gần 50 người dân học sinh trong một xóm nghi bị ngộ độc sau khi ăn bánh mì",
+        "hà tĩnh hàng chục học sinh nhập viện nghi ngộ độc do ăn bánh mì"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "suckhoe",
+      "h": "Cục Quản lý Dược đình chỉ lưu hành và thu hồi 122 sản phẩm mỹ phẩm không đạt chuẩn",
+      "links": [
+        "https://vietnamnet.vn/thu-hoi-122-loai-dau-goi-dau-sua-tam-sua-rua-mat-kem-chong-nang-vi-pham-2587170.html",
+        "https://vnexpress.net/thu-hoi-122-my-pham-do-vi-pham-quy-trinh-san-xuat-5158520.html"
+      ],
+      "titles": [
+        "thu hồi 122 loại dầu gội đầu sữa tắm sữa rửa mặt kem chống nắng vi phạm",
+        "thu hồi 122 mỹ phẩm do vi phạm quy trình sản xuất"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "suckhoe",
+      "h": "Miền Nam ghi nhận chủng virus sốt xuất huyết DENV-3 tái xuất sau 7 năm vắng bóng",
+      "links": [
+        "https://vnexpress.net/vi-sao-chung-virus-sot-xuat-huyet-denv-3-tai-xuat-o-mien-nam-sau-7-nam-5158240.html"
+      ],
+      "titles": [
+        "vì sao chủng virus sốt xuất huyết denv 3 tái xuất ở miền nam sau 7 năm"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "chinhphu",
+      "h": "Thủ tướng yêu cầu Bộ Nội vụ hoàn thiện đề án tiền lương và tinh gọn bộ máy để đạt mục tiêu tăng trưởng hai con số",
+      "links": [
+        "https://tuoitre.vn/thu-tuong-le-minh-hung-khan-truong-xay-dung-trinh-cac-de-an-ve-tien-luong-viec-lam-100261221135657159.htm",
+        "https://vnexpress.net/thu-tuong-cai-cach-tien-luong-phai-tao-dong-luc-lam-viec-5158456.html",
+        "https://dantri.com.vn/noi-vu/co-vi-tri-viec-lam-va-bien-che-moi-cai-cach-duoc-tien-luong-phu-cap-20261221085311750.htm"
+      ],
+      "titles": [
+        "thủ tướng lê minh hưng khẩn trương xây dựng trình các đề án về tiền lương việc làm",
+        "thủ tướng cải cách tiền lương phải tạo động lực làm việc",
+        "có vị trí việc làm và biên chế mới cải cách được tiền lương phụ cấp"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "chinhphu",
+      "h": "Thủ tướng bổ nhiệm lại Thượng tướng Lê Văn Tuyến và Thượng tướng Nguyễn Văn Long giữ chức Thứ trưởng Bộ Công an",
+      "links": [
+        "https://dantri.com.vn/thoi-su/thu-tuong-bo-nhiem-lai-2-thu-truong-bo-cong-an-20261221165059078.htm",
+        "https://dantri.com.vn/thoi-su/day-nhanh-ket-noi-ha-tang-chien-luoc-viet-nam-trung-quoc-20261221154909842.htm",
+        "https://thanhnien.vn/tao-dot-pha-moi-trong-hop-tac-viet-nam-trung-quoc-185261221144116391.htm"
+      ],
+      "titles": [
+        "thủ tướng bổ nhiệm lại 2 thứ trưởng bộ công an",
+        "đẩy nhanh kết nối hạ tầng chiến lược việt nam trung quốc",
+        "tạo đột phá mới trong hợp tác việt nam trung quốc"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "chinhphu",
+      "h": "Tai nạn giao thông đặc biệt nghiêm trọng tại Đắk Lắk khiến 3 người tử vong, Thủ tướng ra công điện khẩn",
+      "links": [
+        "https://dantri.com.vn/thoi-su/thu-tuong-chi-dao-dieu-tra-vu-tai-nan-3-nguoi-di-chung-xe-may-tu-vong-20261221123054261.htm",
+        "https://tuoitre.vn/thu-tuong-yeu-cau-khan-truong-dieu-tra-vu-tai-nan-lam-3-nguoi-chet-o-dak-lak-100261221120304077.htm"
+      ],
+      "titles": [
+        "thủ tướng chỉ đạo điều tra vụ tai nạn 3 người đi chung xe máy tử vong",
+        "thủ tướng yêu cầu khẩn trương điều tra vụ tai nạn làm 3 người chết ở đắk lắk"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Bom tấn Avengers: Doomsday thu hơn 25.600 tỉ đồng toàn cầu trong cuối tuần mở màn, vượt mặt Dune 3 tại rạp Việt",
+      "links": [
+        "https://thanhnien.vn/avengers-va-dune-lap-ky-luc-phong-ve-hollywood-185261221154023454.htm",
+        "https://vietnamnet.vn/avengers-ngay-tan-the-chieu-3-ngay-thu-100-ty-nhan-chim-loat-phim-viet-2586987.html",
+        "https://tuoitre.vn/avengers-doomsday-vuot-100-ti-dong-doanh-thu-mo-man-100261220144229404.htm"
+      ],
+      "titles": [
+        "avengers và dune lập kỷ lục phòng vé hollywood",
+        "apos avengers ngày tận thế apos chiếu 3 ngày thu 100 tỷ nhấn chìm loạt phim việt",
+        "avengers doomsday vượt 100 tỉ đồng doanh thu mở màn"
+      ]
+    },
+    {
+      "t": "2026-12-21T17:50:24+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Đan Trường nhận giải thưởng Đại sứ văn hóa và thúc đẩy quan hệ văn hóa quốc tế châu Á tại TP.HCM",
+      "links": [
+        "https://thanhnien.vn/ca-si-dan-truong-don-tin-vui-o-tuoi-50-185261221111008353.htm"
+      ],
+      "titles": [
+        "ca sĩ đan trường đón tin vui ở tuổi 50"
       ]
     }
   ]
