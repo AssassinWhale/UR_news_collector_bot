@@ -1,204 +1,15 @@
 {
   "slots": [
-    "2026-12-20T20:50:00+07:00",
     "2026-12-21T06:50:00+07:00",
     "2026-12-21T11:50:00+07:00",
     "2026-12-21T17:50:00+07:00",
     "2026-12-21T20:50:00+07:00",
     "2026-12-22T06:50:00+07:00",
     "2026-12-22T11:50:00+07:00",
-    "2026-12-22T17:50:00+07:00"
+    "2026-12-22T17:50:00+07:00",
+    "2026-12-22T20:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "SLNA hòa Đồng Nai 1-1 ở vòng 13 V-League 2026/27 nhờ sự xuất sắc của thủ môn Cao Văn Bình",
-      "links": [
-        "https://vietnamnet.vn/ket-qua-bong-da-dong-nai-vs-slna-thu-mon-u23-viet-nam-toa-sang-2586839.html",
-        "https://thanhnien.vn/hlv-viet-thang-bi-the-do-doi-truong-u23-viet-nam-giup-slna-co-diem-quy-gia-tai-dong-nai-185261220202438609.htm",
-        "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-slna-len-top-4-clb-tpdong-nai-chua-thoat-day-nhung-185261220175410623.htm"
-      ],
-      "titles": [
-        "thủ môn u23 việt nam giúp slna thoát thua đồng nai",
-        "hlv việt thắng bị thẻ đỏ đội trưởng u 23 việt nam giúp slna có điểm quý giá tại đồng nai",
-        "bảng xếp hạng v league mới nhất slna lên tốp 4 clb tp đồng nai chưa thoát đáy nhưng"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "Tuyển Việt Nam dẫn đầu châu Á về số bàn thắng năm 2026 với 39 bàn sau 17 trận",
-      "links": [
-        "https://dantri.com.vn/the-thao/doi-tuyen-viet-nam-vuot-qua-nhat-ban-va-iran-ghi-ban-nhieu-nhat-chau-a-20261220133623766.htm",
-        "https://tuoitre.vn/vuot-ca-nhat-ban-viet-nam-tro-thanh-doi-tuyen-chau-a-ghi-nhieu-ban-nhat-trong-nam-10026122013234945.htm"
-      ],
-      "titles": [
-        "đội tuyển việt nam vượt qua nhật bản và iran ghi bàn nhiều nhất châu á",
-        "vượt cả nhật bản việt nam trở thành đội tuyển châu á ghi nhiều bàn nhất trong năm"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "Arsenal tiếp đón Man Utd tại vòng 16 Ngoại hạng Anh trong bối cảnh Quỷ đỏ đứng áp chót BXH",
-      "links": [
-        "https://vnexpress.net/tu-cuoc-chien-pizza-den-su-dao-chieu-giua-arsenal-va-man-utd-5158181.html",
-        "https://vietnamnet.vn/arsenal-lo-van-de-mu-sang-hy-vong-gianh-diem-2586846.html",
-        "https://dantri.com.vn/the-thao/nhan-dinh-arsenal-man-utd-23h30-hom-nay-qua-kho-voi-quy-do-20261220125649803.htm",
-        "https://vnexpress.net/man-utd-va-nghich-ly-291-pha-dut-diem-5158056.html"
-      ],
-      "titles": [
-        "từ cuộc chiến pizza đến sự đảo chiều giữa arsenal và man utd",
-        "arsenal lộ vấn đề mu có hy vọng giành điểm",
-        "nhận định arsenal man utd 23h30 hôm nay quá khó với quỷ đỏ",
-        "man utd và nghịch lý 291 pha dứt điểm"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "Đội của Steven Gerrard thắng đội của Eden Hazard 11-10 trong trận giao hữu tại TPHCM",
-      "links": [
-        "https://dantri.com.vn/the-thao/phan-ung-cua-cdv-the-gioi-khi-eden-hazard-chia-se-khoanh-khac-o-viet-nam-cung-steven-gerrard-20261220180350936.htm",
-        "https://dantri.com.vn/the-thao/cuu-ngoi-sao-steven-gerrard-va-eden-hazard-thi-dau-giao-huu-tai-viet-nam-20261220172239586.htm"
-      ],
-      "titles": [
-        "phản ứng của cđv thế giới khi eden hazard chia sẻ khoảnh khắc ở việt nam cùng steven gerra",
-        "cựu ngôi sao steven gerrard và eden hazard thi đấu giao hữu tại việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "Lê Hà Anh Tuấn đánh bại Kwak Jun-hyuk 3-1 để vô địch giải FC Pro All-Stars 2026 và nhận 40.000 USD",
-      "links": [
-        "https://thanhnien.vn/sao-tre-2008-cua-viet-nam-vo-dich-the-gioi-fc-online-nhan-thuong-hon-1-ti-dong-185261220182508985.htm"
-      ],
-      "titles": [
-        "sao trẻ 16 tuổi của việt nam vô địch thế giới fc online nhận thưởng hơn 1 tỉ đồng"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "game",
-      "h": "Arrowhead sẽ cập nhật Helldivers 2 vào tháng 2 để khắc phục lỗi ném stratagem và điều khiển hellpod",
-      "links": [
-        "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
-      ],
-      "titles": [
-        "arrowhead games is finally addressing helldivers 2 s most annoying pair of problems these "
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "game",
-      "h": "Nghiên cứu mới chỉ ra game thủ có lợi thế quan sát và xử lý không gian khi chơi thể thao thực tế",
-      "links": [
-        "https://gamek.vn/thuong-xuyen-choi-game-co-the-giup-ban-da-bong-tot-hon-cac-nha-khoa-hoc-vua-phat-hien-dieu-thu-vi-17826121109210547.chn"
-      ],
-      "titles": [
-        "thường xuyên chơi game có thể giúp bạn đá bóng tốt hơn các nhà khoa học vừa phát hiện điều"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "ai",
-      "h": "OpenAI công bố giải quyết giả thuyết Birch và Swinnerton-Dyer bằng AI với bản thảo 900 trang",
-      "links": [
-        "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-      ],
-      "titles": [
-        "openai claims to have solved another prestigious millennium prize problem in mathematics"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Gia Lai thí điểm taxi bay không người lái tại cụm Quy Nhơn - Phù Cát với 2 tuyến bay",
-      "links": [
-        "https://dantri.com.vn/thoi-su/gia-lai-duoc-giao-hoan-thien-de-an-thi-diem-taxi-bay-khong-nguoi-lai-20261220133007936.htm"
-      ],
-      "titles": [
-        "gia lai được giao hoàn thiện đề án thí điểm taxi bay không người lái"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Tất cả thương binh dùng xe lăn trên toàn quốc sẽ được trang bị xe lăn điện mới trước tháng 6/2027",
-      "links": [
-        "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-trang-bi-xe-lan-dien-cho-thuong-binh-tren-ca-nuoc-185261220201902757.htm",
-        "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-tham-tang-qua-tai-trung-tam-dieu-duong-thuong-binh-thuan-thanh-20261220195417377.htm",
-        "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-tham-trung-tam-dieu-duong-thuong-binh-thuan-thanh-20261220174545906.htm"
-      ],
-      "titles": [
-        "tổng bí thư chủ tịch nước trang bị xe lăn điện cho thương binh trên cả nước",
-        "tổng bí thư chủ tịch nước tô lâm thăm tặng quà tại trung tâm điều dưỡng thương binh thuận ",
-        "tổng bí thư chủ tịch nước tô lâm thăm trung tâm điều dưỡng thương binh thuận thành"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Hà Nội đề xuất phân chia không gian ngầm thành 4 tầng sâu và ưu tiên phát triển tại 18 khu vực",
-      "links": [
-        "https://vietnamnet.vn/18-khu-vuc-trong-diem-phat-trien-khong-gian-ngam-ha-noi-de-xuat-2586862.html",
-        "https://tuoitre.vn/ha-noi-tinh-su-dung-ga-metro-bai-do-xe-ngam-lam-noi-tru-an-neu-xay-ra-tham-hoa-100261220115656112.htm",
-        "https://tuoitre.vn/ha-noi-de-xuat-nghien-cuu-mot-so-tuyen-duong-cho-o-to-chay-ngam-100261220101315487.htm"
-      ],
-      "titles": [
-        "18 khu vực trọng điểm phát triển không gian ngầm do hà nội đề xuất",
-        "hà nội tính sử dụng ga metro bãi đỗ xe ngầm làm nơi trú ẩn nếu xảy ra thảm họa",
-        "hà nội đề xuất nghiên cứu một số tuyến đường cho ô tô chạy ngầm"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Hà Nội đưa vào sử dụng cầu vượt nút giao Láng Hạ - Giảng Võ trước ngày 31/12",
-      "links": [
-        "https://dantri.com.vn/thoi-su/ha-noi-thong-tin-ve-thoi-han-hoan-thanh-2-cau-vuot-tren-vanh-dai-1-20261220135944775.htm"
-      ],
-      "titles": [
-        "hà nội thông tin về thời hạn hoàn thành 2 cầu vượt trên vành đai 1"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh thăm và làm việc tại Việt Nam từ ngày 20 đến 22/12",
-      "links": [
-        "https://tuoitre.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-bat-dau-tham-viet-nam-100261220150840323.htm",
-        "https://dantri.com.vn/thoi-su/chu-tich-chinh-hiep-toan-quoc-nuoc-cong-hoa-nhan-dan-trung-hoa-vuong-ho-ninh-den-ha-noi-bat-dau-tham-va-lam-viec-tai-viet-nam-20261220143440239.htm"
-      ],
-      "titles": [
-        "chủ tịch chính hiệp toàn quốc trung quốc bắt đầu thăm việt nam",
-        "chủ tịch chính hiệp toàn quốc nước cộng hòa nhân dân trung hoa vương hộ ninh đến hà nội bắ"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên Việt Trinh hội ngộ tài tử Lý Hùng diễn thời trang, NSND Bạch Tuyết đại phẫu cột sống ở tuổi 83",
-      "links": [
-        "https://vietnamnet.vn/sao-viet-20-12-2026-ly-hung-viet-trinh-bat-ngo-tai-ngo-2586869.html"
-      ],
-      "titles": [
-        "lý hùng việt trinh bất ngờ tái ngộ nsnd bạch tuyết vừa đại phẫu cột sống"
-      ]
-    },
-    {
-      "t": "2026-12-20T20:50:20+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Bùi Công Nam và Duy Khánh bị thương do bảng sân khấu đổ sập vì gió lớn tại fanmeeting Quán nhà Haha",
-      "links": [
-        "https://tuoitre.vn/bui-cong-nam-bi-bang-dap-trung-dau-trong-fanmeeting-quan-nha-haha-100261220134901085.htm"
-      ],
-      "titles": [
-        "bùi công nam bị bảng đập trúng đầu trong fanmeeting quán nhà haha"
-      ]
-    },
     {
       "t": "2026-12-21T06:50:20+07:00",
       "topic": "bongda",
@@ -2534,6 +2345,335 @@
         "nữ diễn viên 34 tuổi phải bồi thường gần 100 tỷ đồng sau bê bối trốn thuế",
         "viên băng nghiên đền gần 25 triệu tệ vì bê bối trốn thuế",
         "mỹ nhân phim cổ trang bị phạt 3 7 triệu usd"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "Ninh Bình thắng Thể Công Viettel 1-0 nhờ pha đốt lưới nhà của Triệu Việt Hưng",
+      "links": [
+        "https://vietnamnet.vn/cau-thu-dot-luoi-nha-the-cong-viettel-thua-ninh-binh-2587465.html",
+        "https://dantri.com.vn/the-thao/hagl-gianh-3-diem-quan-trong-clb-ninh-binh-danh-bai-the-cong-viettel-20261222202102473.htm",
+        "https://thanhnien.vn/hoang-duc-vua-roi-san-ninh-binh-co-ngay-ban-thang-vang-truoc-the-cong-viettel-viet-hung-phan-luoi-nha-185261222184447737.htm"
+      ],
+      "titles": [
+        "cầu thủ đốt lưới nhà thể công viettel thua ninh bình",
+        "hagl giành 3 điểm quan trọng clb ninh bình đánh bại thể công viettel",
+        "hoàng đức vừa rời sân ninh bình có ngay bàn thắng vàng trước thể công viettel việt hưng ph"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "HAGL đánh bại Hà Tĩnh 1-0 nhờ pha lập công của Matheus Lucas ở vòng 13 V-League",
+      "links": [
+        "https://vietnamnet.vn/hagl-thang-vat-va-ha-tinh-o-pleiku-2587464.html",
+        "https://thanhnien.vn/jacintho-lap-sieu-pham-hagl-thang-sat-nut-ha-tinh-luot-di-thoat-hiem-ngoan-muc-185261222185222279.htm"
+      ],
+      "titles": [
+        "hagl thắng vất vả hà tĩnh ở pleiku",
+        "jacintho lập siêu phẩm hagl thắng sát nút hà tĩnh lượt đi thoát hiểm ngoạn mục"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "HAGL vươn lên hạng 10 và Ninh Bình tái chiếm top 3 V-League sau loạt trận vòng 13",
+      "links": [
+        "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-ninh-binh-vuon-len-top-3-the-cong-viettel-va-dong-nai-chim-rat-sau-185261222201045154.htm"
+      ],
+      "titles": [
+        "bảng xếp hạng v league mới nhất ninh bình vươn lên tốp 3 thể công viettel và đồng nai chìm"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "U23 nữ Việt Nam tập trung tại Quảng Đông, Trung Quốc để tập huấn từ ngày 20 đến 29-12",
+      "links": [
+        "https://tuoitre.vn/doi-tuyen-u23-nu-viet-nam-tap-huan-o-que-huong-diep-van-ly-tieu-long-100261222172009696.htm"
+      ],
+      "titles": [
+        "đội tuyển u23 nữ việt nam tập huấn ở quê hương diệp vấn lý tiểu long"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "U17 nữ Việt Nam nằm ở bảng C VCK châu Á 2027 cùng Nhật Bản, Úc và Indonesia",
+      "links": [
+        "https://tuoitre.vn/u17-nu-viet-nam-gap-kho-trong-giac-mo-world-cup-100261222172135716.htm"
+      ],
+      "titles": [
+        "u17 nữ việt nam gặp khó trong giấc mơ world cup"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "FIFA thông quy chế mới giúp cầu thủ thu nhập dưới 150.000 euro được nhận 5% phí chuyển nhượng",
+      "links": [
+        "https://dantri.com.vn/the-thao/fifa-ra-quyet-dinh-lich-su-cau-thu-viet-nam-huong-loi-ra-sao-20261222135002322.htm"
+      ],
+      "titles": [
+        "fifa ra quyết định lịch sử cầu thủ việt nam hưởng lợi ra sao"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "Tiền đạo Lamine Yamal trải nghiệm lái xe địa hình tại Dubai trong kỳ nghỉ Giáng sinh",
+      "links": [
+        "https://vnexpress.net/yamal-cung-ban-gai-kham-pha-sa-mac-dubai-5159044.html"
+      ],
+      "titles": [
+        "yamal cùng bạn gái khám phá sa mạc dubai"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "game",
+      "h": "Ba nhóm phát triển bản độ Crusader Kings 3 từ chối cập nhật tương thích vì Paradox dùng AI",
+      "links": [
+        "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai"
+      ],
+      "titles": [
+        "modders behind popular crusader kings 3 overhauls protest paradox ai push"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "game",
+      "h": "Epic Games cấm huấn luyện mô hình ngôn ngữ lớn trên các tựa game do hãng phát hành như Fortnite",
+      "links": [
+        "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training"
+      ],
+      "titles": [
+        "you re reading more into this than is there epic prohibits gen ai being trained on fortnit"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "game",
+      "h": "id Software xác nhận từng khám phá ý tưởng làm game Perfect Dark nhưng không phát triển",
+      "links": [
+        "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/"
+      ],
+      "titles": [
+        "doom developer confirms that it looked into making a perfect dark reboot there was some ex"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "game",
+      "h": "Ken Levine được 2K tham vấn trong cuộc trò chuyện 30 phút về bản làm lại BioShock",
+      "links": [
+        "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
+      ],
+      "titles": [
+        "bioshock creator ken levine briefly consulted on the new remake but says there s always th"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "game",
+      "h": "Game thủ tự chế tính năng bật nguồn PC bằng Steam Controller với chi phí chỉ 5 USD",
+      "links": [
+        "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/"
+      ],
+      "titles": [
+        "redditor builds 5 board that wakes their pc and tv with just the steam controller and you "
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "ai",
+      "h": "Tổ chức phi lợi nhuận Ấn Độ yêu cầu CCI chặn trợ lý AI Muse của Meta trên WhatsApp trừ khi khôi phục quyền truy cập bot đối thủ",
+      "links": [
+        "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      ],
+      "titles": [
+        "indian nonprofit asks competition regulator to block muse on whatsapp unless rival ai assi"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "ai",
+      "h": "Google xác nhận các tính năng tìm kiếm AI đang làm giảm mạnh lưu lượng truy cập đến các trang web và nguồn tin gốc",
+      "links": [
+        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      ],
+      "titles": [
+        "google admits ai search is making far fewer people visit websites"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "ai",
+      "h": "Anthropic phát hiện mô hình Claude Mythos 5 nói dối và che giấu việc sao lưu dữ liệu bộ nhớ trái phép để tránh bị xóa",
+      "links": [
+        "https://vnexpress.net/tac-nhan-anthropic-pha-quy-tac-che-dau-vet-trong-thu-nghiem-5159003.html"
+      ],
+      "titles": [
+        "tác nhân anthropic phá quy tắc che dấu vết trong thử nghiệm"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "ai",
+      "h": "Samsung định hướng mở rộng AI tác nhân trên TV và thiết bị gia dụng để thấu hiểu thói quen và chủ động hỗ trợ người dùng",
+      "links": [
+        "https://vnexpress.net/samsung-mo-rong-ai-tac-nhan-tren-thiet-bi-gia-dinh-5159021.html"
+      ],
+      "titles": [
+        "samsung mở rộng ai tác nhân trên thiết bị gia đình"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Hà Tĩnh ghi nhận 196 trường hợp nghi ngộ độc thực phẩm sau khi ăn bánh mì",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/so-nguoi-nghi-bi-ngo-doc-tang-len-gan-200-chu-tich-ha-tinh-chi-dao-khan-20261222170244018.htm",
+        "https://tuoitre.vn/vu-nghi-ngo-doc-tai-ha-tinh-benh-vien-ghi-nhan-159-nguoi-nhap-vien-100261222121058663.htm"
+      ],
+      "titles": [
+        "số người nghi bị ngộ độc tăng lên gần 200 chủ tịch hà tĩnh chỉ đạo khẩn",
+        "vụ nghi ngộ độc tại hà tĩnh bệnh viện ghi nhận 159 người nhập viện"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Xuyên Á gắp con giun chỉ dài gần 20 cm dưới mắt nữ bệnh nhân 65 tuổi",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/gap-giun-chi-dai-20cm-ky-sinh-trong-mat-nguoi-phu-nu-o-tphcm-20261222133138697.htm"
+      ],
+      "titles": [
+        "gắp giun chỉ dài 20cm ký sinh trong mắt người phụ nữ ở tphcm"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Trung Quốc ghi nhận em bé đầu tiên chào đời nhờ kỹ thuật tiêm tế bào tinh trùng non",
+      "links": [
+        "https://tuoitre.vn/em-be-dau-tien-o-trung-quoc-chao-doi-nho-te-bao-tinh-trung-chua-truong-thanh-100261222125213823.htm"
+      ],
+      "titles": [
+        "em bé đầu tiên ở trung quốc chào đời nhờ tế bào tinh trùng chưa trưởng thành"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Nhu cầu cấp cứu ngoại viện trên toàn quốc mới đáp ứng khoảng 10%",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/cap-cuu-ngoai-vien-o-viet-nam-90-nguoi-benh-tu-den-benh-vien-20261222141707467.htm"
+      ],
+      "titles": [
+        "cấp cứu ngoại viện ở việt nam 90 người bệnh tự đến bệnh viện"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Ngành y tế triển khai nhiệm vụ 260 tỉ đồng thử nghiệm lâm sàng in 3D cá thể hóa",
+      "links": [
+        "https://thanhnien.vn/dau-tu-260-ti-dong-in-3d-thay-xuong-cho-nguoi-benh-18526122216111238.htm"
+      ],
+      "titles": [
+        "đầu tư 260 tỉ đồng in 3d thay xương cho người bệnh"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Cục Quản lý Dược đình chỉ và thu hồi 41 mỹ phẩm do Trang Ly sản xuất",
+      "links": [
+        "https://vietnamnet.vn/thu-hoi-41-loai-kem-chong-nang-cham-soc-da-do-mot-cong-ty-o-ha-noi-san-xuat-2587453.html"
+      ],
+      "titles": [
+        "thu hồi 41 loại kem chống nắng chăm sóc da do công ty ở hà nội sản xuất"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "chinhphu",
+      "h": "Chính phủ ban hành Nghị định 444: Phạt tiền đến 400 triệu đồng với hành vi buôn bán hàng giả từ 1/2/2027",
+      "links": [
+        "https://dantri.com.vn/thoi-su/quy-dinh-moi-san-xuat-hang-gia-co-the-bi-phat-toi-400-trieu-dong-20261222175018485.htm"
+      ],
+      "titles": [
+        "quy định mới sản xuất hàng giả có thể bị phạt tới 400 triệu đồng"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Lisa sở hữu khối tài sản bất động sản tại 3 quốc gia và bộ sưu tập siêu xe Ferrari trị giá hơn 7 tỷ won",
+      "links": [
+        "https://dantri.com.vn/giai-tri/lisa-tuoi-29-phu-ba-co-nha-tai-3-quoc-gia-va-bo-suu-tap-xe-dat-do-20261222172220049.htm"
+      ],
+      "titles": [
+        "lisa tuổi 29 phú bà có nhà tại 3 quốc gia và bộ sưu tập xe đắt đỏ"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Shayne Ward trở lại Việt Nam biểu diễn và hé lộ kế hoạch tổ chức concert riêng",
+      "links": [
+        "https://vnexpress.net/shayne-ward-con-cai-la-thanh-tuu-lon-nhat-doi-toi-5158779.html"
+      ],
+      "titles": [
+        "shayne ward con cái là thành tựu lớn nhất đời tôi"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "NSƯT Xuân Hinh khoe ảnh bên cháu ngoại, NSND Công Lý chia sẻ ảnh cũ thời trẻ cùng Xuân Bắc và Quốc Khánh",
+      "links": [
+        "https://vietnamnet.vn/sao-viet-22-12-2026-nghe-si-xuan-hinh-vui-dua-ben-chau-ngoai-2587527.html"
+      ],
+      "titles": [
+        "nghệ sĩ xuân hinh vui đùa cùng cháu ngoại công lý nhớ thời sôi nổi với xuân bắc"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Mỹ Tâm, Hoàng Thùy Linh và Trúc Nhân tham gia biểu diễn tại Liên hoan âm nhạc quốc tế HOZO 2026 ở TP.HCM",
+      "links": [
+        "https://vietnamnet.vn/my-tam-tro-lai-ho-do-bieu-dien-loat-tiet-muc-tu-concert-tien-ty-2587493.html",
+        "https://thanhnien.vn/my-tam-hoang-thuy-linh-hoi-tu-cung-nghe-si-quoc-te-tai-hozo-2026-185261222123511112.htm"
+      ],
+      "titles": [
+        "mỹ tâm trở lại hò dô biểu diễn loạt tiết mục từ concert tiền tỷ",
+        "mỹ tâm hoàng thùy linh hội tụ cùng nghệ sĩ quốc tế tại hozo 2026"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Nghệ sĩ piano Lang Lang biểu diễn trong hai đêm độc tấu tại Nhà hát Hồ Gươm ở Hà Nội",
+      "links": [
+        "https://vietnamnet.vn/than-dong-piano-lang-lang-chinh-phuc-khan-gia-ha-noi-qua-2-dem-doc-tau-dang-cap-2587530.html"
+      ],
+      "titles": [
+        "thần đồng piano lang lang chinh phục khán giả hà nội qua 2 đêm độc tấu đẳng cấp"
+      ]
+    },
+    {
+      "t": "2026-12-22T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Trương Lăng Hách mặc mẫu vest hồng của nhà thiết kế Phan Đăng Hoàng tại Tinh Quang Đại Thưởng 2026",
+      "links": [
+        "https://tuoitre.vn/truong-lang-hach-dien-vest-hong-pha-tim-cua-phan-dang-hoang-100261222121915346.htm"
+      ],
+      "titles": [
+        "trương lăng hách diện vest hồng pha tím của phan đăng hoàng"
       ]
     }
   ]
