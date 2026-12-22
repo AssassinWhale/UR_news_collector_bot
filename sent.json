@@ -1,157 +1,15 @@
 {
   "slots": [
-    "2026-12-20T17:50:00+07:00",
     "2026-12-20T20:50:00+07:00",
     "2026-12-21T06:50:00+07:00",
     "2026-12-21T11:50:00+07:00",
     "2026-12-21T17:50:00+07:00",
     "2026-12-21T20:50:00+07:00",
     "2026-12-22T06:50:00+07:00",
-    "2026-12-22T11:50:00+07:00"
+    "2026-12-22T11:50:00+07:00",
+    "2026-12-22T17:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "bongda",
-      "h": "Viện Công tố Sao Paulo truy tố Antony hai tội gây thương tích và một tội bạo hành tinh thần bạn gái cũ",
-      "links": [
-        "https://vnexpress.net/antony-bi-truy-to-vi-da-can-va-huc-dau-ban-gai-o-manchester-5158059.html",
-        "https://dantri.com.vn/the-thao/cuu-ngoi-sao-man-utd-bi-buoc-toi-hanh-hung-va-huc-dau-vao-ban-gai-20261220120234827.htm"
-      ],
-      "titles": [
-        "antony bị truy tố vì đá cắn và húc đầu bạn gái ở manchester",
-        "cựu ngôi sao man utd bị buộc tội hành hung và húc đầu vào bạn gái"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "bongda",
-      "h": "Đồng Nai tiếp đón SLNA trên sân Bình Phước tại vòng 13 V-League 2026-2027",
-      "links": [
-        "https://vietnamnet.vn/truc-tiep-bong-da-dong-nai-vs-slna-18h-ngay-20-12-2586839.html"
-      ],
-      "titles": [
-        "trực tiếp bóng đá đồng nai vs slna thủ môn u23 việt nam bắt chính"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "game",
-      "h": "Màn hình AOC U27G4F ra mắt với độ phân giải 4K 200Hz và Full HD 400Hz",
-      "links": [
-        "https://gamek.vn/aoc-gaming-u27g4f-buoc-dot-pha-dual-refresh-rate-linh-hoat-chuyen-doi-giua-4k-200hz-va-fhd-400hz-178261220145245934.chn"
-      ],
-      "titles": [
-        "aoc gaming u27g4f bước đột phá dual refresh rate linh hoạt chuyển đổi giữa 4k 200hz và fhd"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "ai",
-      "h": "Viettel AI ra mắt VAI-1.3 với 120 tỷ tham số, đạt 85,47 điểm tiếng Việt và vượt DeepSeek ở bài kiểm tra luật",
-      "links": [
-        "https://genk.vn/viettel-ra-ai-hieu-tieng-viet-thang-deepseek-trong-bai-thi-luat-165261219184224274.chn"
-      ],
-      "titles": [
-        "viettel ra ai hiểu tiếng việt thắng deepseek trong bài thi luật"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "suckhoe",
-      "h": "Bác sĩ Bệnh viện 19-8 khẳng định đo huyết áp tay trái gần tim hơn là không có cơ sở",
-      "links": [
-        "https://vietnamnet.vn/bac-si-tim-mach-ly-giai-nen-tu-do-huyet-ap-tay-trai-hay-phai-2586890.html"
-      ],
-      "titles": [
-        "bác sĩ tim mạch lý giải nên tự đo huyết áp tay trái hay phải"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "suckhoe",
-      "h": "Hà Nội rét 9-12 độ C, bác sĩ khuyên người cao tuổi không bật dậy ngay khi vừa thức giấc",
-      "links": [
-        "https://vietnamnet.vn/5-luu-y-bao-ve-tim-mach-trong-nhung-ngay-ret-dam-2586865.html"
-      ],
-      "titles": [
-        "5 lưu ý bảo vệ tim mạch trong những ngày rét đậm"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "suckhoe",
-      "h": "Hiện tượng ruồi bay trước mắt có thể là dấu hiệu cảnh báo tổn thương võng mạc nguy hiểm",
-      "links": [
-        "https://tuoitre.vn/thuong-xuyen-nhin-thay-nhung-dom-den-bay-truoc-mat-co-nguy-hiem-10026120910274664.htm"
-      ],
-      "titles": [
-        "thường xuyên nhìn thấy những đốm đen bay trước mắt có nguy hiểm"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "chinhphu",
-      "h": "Khởi công cao tốc Bắc Kạn - Cao Bằng và mở rộng đường Hồ Chí Minh tổng vốn gần 31.000 tỷ đồng",
-      "links": [
-        "https://vietnamnet.vn/khoi-cong-du-an-cao-toc-bac-kan-cao-bang-hon-27-000-ty-2586835.html",
-        "https://tuoitre.vn/khoi-cong-cao-toc-hon-29000-ti-dong-mo-duong-ket-noi-vung-dong-bac-100261220124655441.htm",
-        "https://dantri.com.vn/thoi-su/khoi-cong-cao-toc-bac-kan-cao-bang-khoang-29300-ty-dong-20261220125222812.htm",
-        "https://vnexpress.net/khoi-cong-cao-toc-bac-kan-cao-bang-5158125.html"
-      ],
-      "titles": [
-        "khởi công dự án cao tốc bắc kạn cao bằng hơn 27 000 tỷ",
-        "khởi công cao tốc hơn 29 000 tỉ đồng mở đường kết nối vùng đông bắc",
-        "khởi công cao tốc bắc kạn cao bằng khoảng 29 300 tỷ đồng",
-        "khởi công cao tốc bắc kạn cao bằng"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "chinhphu",
-      "h": "Quảng Ninh miễn phí tham quan vịnh Hạ Long và Bảo tàng vào các ngày 23/11 và 24/11",
-      "links": [
-        "https://dantri.com.vn/thoi-su/quang-ninh-mien-phi-tham-quan-vinh-ha-long-hai-ngay-moi-nam-20261220084311857.htm"
-      ],
-      "titles": [
-        "quảng ninh miễn phí tham quan vịnh hạ long hai ngày mỗi năm"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Tùng Dương lần đầu đưa live-concert Bay về phía mặt trời ra sân vận động Mỹ Đình phục vụ 40.000 khán giả",
-      "links": [
-        "https://vietnamnet.vn/tung-duong-hat-bac-bling-tiet-lo-nguoi-dung-sau-san-khau-1-500m2-2586826.html"
-      ],
-      "titles": [
-        "tùng dương hát apos bắc bling apos tiết lộ người đứng sau sân khấu 1 500m2 ở mỹ đình"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Song Hye Kyo bất ngờ nhận giải Tân binh tại lễ trao giải Pinggyego lần thứ 4 sau 30 năm hoạt động",
-      "links": [
-        "https://vietnamnet.vn/dien-vien-song-hye-kyo-don-tin-vui-o-tuoi-44-2586883.html",
-        "https://vietnamnet.vn/de-nhat-my-nhan-dai-loan-gay-choang-voi-voc-dang-o-tuoi-58-2586867.html"
-      ],
-      "titles": [
-        "diễn viên song hye kyo đón tin vui ở tuổi 44",
-        "apos đệ nhất mỹ nhân đài loan apos gây choáng với vóc dáng ở tuổi 58"
-      ]
-    },
-    {
-      "t": "2026-12-20T17:50:32+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Võ Hoàng Yến tái xuất bàn DJ, kết hợp Minh Hằng biểu diễn tại chung kết The Face Vietnam 2026",
-      "links": [
-        "https://vnexpress.net/vo-hoang-yen-tai-xuat-lam-dj-5158123.html"
-      ],
-      "titles": [
-        "võ hoàng yến tái xuất làm dj"
-      ]
-    },
     {
       "t": "2026-12-20T20:50:20+07:00",
       "topic": "bongda",
@@ -2368,6 +2226,314 @@
       ],
       "titles": [
         "ở tuổi 53 nsnd trung hiếu lần đầu làm chuyện bất ngờ"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "Tuyển Việt Nam khép lại năm 2026 ở hạng 99 thế giới và tăng điểm cao nhất châu Á",
+      "links": [
+        "https://thanhnien.vn/doi-tuyen-viet-nam-tang-diem-cao-nhat-chau-a-nam-2026-afc-khen-ngoi-thanh-tich-hoan-hao-185261222170815645.htm",
+        "https://dantri.com.vn/the-thao/bao-indonesia-ly-giai-vi-sao-tuyen-viet-nam-thang-tien-manh-nhat-dong-nam-a-20261222142041778.htm"
+      ],
+      "titles": [
+        "đội tuyển việt nam tăng điểm cao nhất châu á năm 2026 afc khen ngợi thành tích hoàn hảo",
+        "báo indonesia lý giải vì sao tuyển việt nam thăng tiến mạnh nhất đông nam á"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "Man City hoàn tất phiên điều trần vụ kháng cáo 115 cáo buộc vi phạm tài chính",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+        "https://vnexpress.net/man-city-co-the-biet-so-phan-vu-115-cao-buoc-vao-ngay-20-1-5158737.html"
+      ],
+      "titles": [
+        "man city appeal hearing concludes this is what happens now",
+        "man city có thể biết số phận vụ 115 cáo buộc vào ngày 20 1"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "Nguyễn Đình Bắc sáng cửa giành Quả bóng vàng Việt Nam 2026",
+      "links": [
+        "https://vietnamnet.vn/dinh-bac-chien-thang-tuyet-doi-o-qua-bong-vang-viet-nam-2026-2587246.html"
+      ],
+      "titles": [
+        "quả bóng vàng việt nam 2026 đình bắc vượt trội"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "U17 nữ Việt Nam nằm ở bảng C cùng Nhật Bản, Úc và Indonesia tại VCK châu Á 2027",
+      "links": [
+        "https://thanhnien.vn/xac-dinh-kenh-phat-doc-quyen-u17-nu-viet-nam-dau-giai-chau-a-doi-dau-chi-dai-nhat-ban-uc-185261222161213594.htm"
+      ],
+      "titles": [
+        "xác định kênh phát độc quyền u 17 nữ việt nam đấu giải châu á đối đầu chị đại nhật bản úc"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "VFF phối hợp cùng FIFA tổ chức khóa đào tạo cho 35 trọng tài tại Hà Nội",
+      "links": [
+        "https://thanhnien.vn/sep-trong-tai-fifa-noi-loi-cam-on-dac-biet-vff-pho-tong-thu-ky-pham-quang-viet-len-tieng-185261222161430759.htm",
+        "https://tuoitre.vn/pho-tong-thu-ky-vff-mong-bong-da-viet-nam-khong-phai-thue-trong-tai-ngoai-100261222150422689.htm"
+      ],
+      "titles": [
+        "sếp trọng tài fifa nói lời cảm ơn đặc biệt vff phó tổng thư ký phạm quang việt lên tiếng",
+        "phó tổng thư ký vff mong bóng đá việt nam không phải thuê trọng tài ngoại"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "Neymar gia hạn hợp đồng một năm với Santos đến tháng 12/2027",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "neymar extends contract with santos"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "Patrice Evra khuyên Man Utd nên chia tay Bruno Fernandes trong tháng 1",
+      "links": [
+        "https://vnexpress.net/evra-khuyen-man-utd-ban-fernandes-ngay-thang-1-5158716.html"
+      ],
+      "titles": [
+        "evra khuyên man utd bán fernandes ngay tháng 1"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "Juventus thắng AS Roma 3-0 để vươn lên thứ sáu Serie A",
+      "links": [
+        "https://vietnamnet.vn/juventus-dai-thang-roma-truyen-nhan-messi-khien-ac-milan-om-han-2078871.html"
+      ],
+      "titles": [
+        "juventus đại thắng roma truyền nhân messi khiến ac milan ôm hận"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "bongda",
+      "h": "Ollie Watkins khẳng định không có ý định rời Al-Hilal để trở lại Ngoại hạng Anh",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "man utd target watkins has no interest in premier league return"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "game",
+      "h": "Nhà phát triển Rozz Games quyết định giải nghệ sau khi tựa game SPGP bị người dùng AI mang tên drhalto sao chép trong 20 phút",
+      "links": [
+        "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai"
+      ],
+      "titles": [
+        "person who used chatgpt to clone indie dev s game in 20 minutes says he wanted to teach hi"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "game",
+      "h": "Chỉ hơn 11% người chơi PS5 và hơn 12% trên Xbox hoàn thành chiến dịch cốt truyện chính của tựa game GTA 6",
+      "links": [
+        "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies"
+      ],
+      "titles": [
+        "where are you in gta 6 only a fraction of players have managed to finish the game and most"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "ai",
+      "h": "Anthropic giới thiệu Rattle, ngôn ngữ lập trình dùng toán học để tự chứng minh độ chính xác của mã nguồn do AI viết",
+      "links": [
+        "https://genk.vn/ai-viet-code-qua-nhanh-lap-trinh-vien-soi-khong-kip-anthropic-tung-vu-khi-moi-ten-rattle-de-may-tu-kiem-chung-165261222153308134.chn"
+      ],
+      "titles": [
+        "ai viết code quá nhanh lập trình viên soi không kịp anthropic tung vũ khí mới tên rattle đ"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "ai",
+      "h": "Meta ra mắt Muse Network cho phép các trợ lý AI Muse giao tiếp và phối hợp với nhau qua kênh mã hóa bảo mật",
+      "links": [
+        "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+      ],
+      "titles": [
+        "meta muses can now talk to each other"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "suckhoe",
+      "h": "Trung Quốc ghi nhận 3 ca mắc MERS-CoV đầu tiên kể từ năm 2015, có một người tử vong",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/trung-quoc-ghi-nhan-3-ca-mers-cov-nguy-co-bung-phat-dich-den-dau-20261222152028455.htm",
+        "https://tuoitre.vn/mers-cov-gay-hoi-chung-ho-hap-khien-1-nguoi-tu-vong-tai-trung-quoc-co-dang-lo-100261222102830424.htm"
+      ],
+      "titles": [
+        "trung quốc ghi nhận 3 ca mers cov nguy cơ bùng phát dịch đến đâu",
+        "mers cov gây hội chứng hô hấp khiến 1 người tử vong tại trung quốc có đáng lo"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Đa khoa Khánh Hòa nội soi gắp viên pin 5 mm ra khỏi dạ dày bé trai 14 tháng tuổi",
+      "links": [
+        "https://thanhnien.vn/be-trai-14-thang-tuoi-nuot-pin-bac-si-noi-soi-cap-cuu-185261222105206426.htm",
+        "https://dantri.com.vn/suc-khoe/be-gai-14-thang-tuoi-nguoi-nga-nuot-nham-vien-pin-khi-an-banh-mi-20261221205552866.htm"
+      ],
+      "titles": [
+        "bé trai 14 tháng tuổi nuốt pin bác sĩ nội soi cấp cứu",
+        "bé gái 14 tháng tuổi người nga nuốt nhầm viên pin khi ăn bánh mì"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "suckhoe",
+      "h": "Chế độ ăn thiếu trái cây, thừa muối và thiếu ngũ cốc nguyên hạt liên quan 7,34 triệu ca tử vong năm 2023",
+      "links": [
+        "https://tuoitre.vn/chua-den-1-dan-so-the-gioi-an-du-trai-cay-moi-ngay-100261222142316679.htm"
+      ],
+      "titles": [
+        "chưa đến 1 dân số thế giới ăn đủ trái cây mỗi ngày"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "suckhoe",
+      "h": "Miền Nam chiếm 60% ca sốt xuất huyết cả nước, hơn 50% là người lớn với nhiều ca diễn tiến nặng",
+      "links": [
+        "https://vnexpress.net/sot-xuat-huyet-o-nguoi-lon-co-xu-huong-tang-5158523.html"
+      ],
+      "titles": [
+        "sốt xuất huyết ở người lớn có xu hướng tăng"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "suckhoe",
+      "h": "Nam sinh Trung Quốc nhập viện vì tiêu cơ vân, nguy cơ suy thận cấp sau khi bị phạt 300 cái squat",
+      "links": [
+        "https://vnexpress.net/di-muon-5-phut-bi-phat-1-000-cai-squat-nam-sinh-nhap-vien-cap-cuu-5158814.html"
+      ],
+      "titles": [
+        "đi muộn 5 phút bị phạt 1 000 cái squat nam sinh nhập viện cấp cứu"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Xuyên Á gắp con giun chỉ dài 17 cm dưới kết mạc mắt trái của nữ bệnh nhân",
+      "links": [
+        "https://thanhnien.vn/giun-chi-dai-17-cm-ky-sinh-trong-mat-nguoi-lay-nhiem-qua-duong-nao-185261222153859341.htm"
+      ],
+      "titles": [
+        "giun chỉ dài 17 cm ký sinh trong mắt người lây nhiễm qua đường nào"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội mở rộng vùng phát thải thấp từ ngày 1/1/2027, cấm xe ôm công nghệ chạy xăng tại Hoàn Kiếm và Cửa Nam",
+      "links": [
+        "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html",
+        "https://dantri.com.vn/thoi-su/ha-noi-cam-xe-om-cong-nghe-xang-luu-thong-o-hoan-kiem-cua-nam-tu-112027-20261222134926281.htm",
+        "https://tuoitre.vn/tu-1-1-2027-ha-noi-mo-rong-vung-phat-thai-thap-xe-cong-nghe-chay-xang-bi-cam-luu-thong-100261222131016702.htm",
+        "https://vietnamnet.vn/ha-noi-mo-rong-vung-phat-thai-thap-tu-1-1-2027-2587466.html"
+      ],
+      "titles": [
+        "hà nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
+        "hà nội cấm xe ôm công nghệ xăng lưu thông ở hoàn kiếm cửa nam từ 1 1 2027",
+        "từ 1 1 2027 hà nội mở rộng vùng phát thải thấp xe công nghệ chạy xăng bị cấm lưu thông",
+        "hà nội mở rộng vùng phát thải thấp từ 1 1 2027"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "chinhphu",
+      "h": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí từ ngày 1/1 sang 1/6/2027",
+      "links": [
+        "https://tuoitre.vn/cao-toc-dien-chau-bai-vot-lui-thoi-diem-tang-phi-den-thang-6-2027-100261222151917993.htm"
+      ],
+      "titles": [
+        "cao tốc diễn châu bãi vọt lùi thời điểm tăng phí đến tháng 6 2027"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "chinhphu",
+      "h": "Bộ Xây dựng yêu cầu không để hành khách chậm về quê đón Tết do thiếu phương tiện",
+      "links": [
+        "https://dantri.com.vn/thoi-su/khong-de-nguoi-dan-cham-ve-que-don-tet-vi-thieu-phuong-tien-20261222164756654.htm",
+        "https://tuoitre.vn/tphcm-siet-xe-du-giai-toa-khach-bang-metro-va-xe-buyt-dip-tet-2027-100261222101812242.htm"
+      ],
+      "titles": [
+        "không để người dân chậm về quê đón tết vì thiếu phương tiện",
+        "tp hcm siết xe dù giải tỏa khách bằng metro và xe buýt dịp tết 2027"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "chinhphu",
+      "h": "Thủ tướng: Ngân sách nhà nước dự kiến bố trí 120.000 tỷ đồng cho khoa học công nghệ năm 2027",
+      "links": [
+        "https://thanhnien.vn/thu-tuong-san-sang-bo-sung-ngan-sach-cho-cac-hoat-dong-kh-cn-18526122212582819.htm"
+      ],
+      "titles": [
+        "thủ tướng sẵn sàng bổ sung ngân sách cho các hoạt động kh cn"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "chinhphu",
+      "h": "Hơn 2 triệu cán bộ, công chức được tăng lương cơ sở lên 2,53 triệu đồng/tháng từ ngày 1/7/2026",
+      "links": [
+        "https://tuoitre.vn/hon-55-trieu-nguoi-duoc-tang-luong-huu-tro-cap-luong-co-so-chi-tiet-ra-sao-100261222110153225.htm"
+      ],
+      "titles": [
+        "hơn 5 5 triệu người được tăng lương hưu trợ cấp lương cơ sở chi tiết ra sao"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Hà Anh Tuấn, Hòa Minzy và nhiều nghệ sĩ tham gia 'No Drugs Concert' tại Mỹ Đình",
+      "links": [
+        "https://tuoitre.vn/ca-si-ha-anh-tuan-hoa-minzy-duc-phuc-tham-gia-no-drugs-concert-vi-cong-dong-khong-ma-tuy-100261222161006387.htm"
+      ],
+      "titles": [
+        "ca sĩ hà anh tuấn hòa minzy đức phúc tham gia no drugs concert vì cộng đồng không ma túy"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:50:33+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Viên Băng Nghiên bồi thường hơn 25 triệu Nhân dân tệ vì trốn thuế làm hỏng phim",
+      "links": [
+        "https://vietnamnet.vn/nu-dien-vien-phai-boi-thuong-gan-100-ty-dong-sau-be-boi-tron-thue-2587532.html",
+        "https://tuoitre.vn/vien-bang-nghien-den-gan-25-trieu-te-vi-be-boi-tron-thue-100261222142541698.htm",
+        "https://vnexpress.net/my-nhan-phim-co-trang-bi-phat-3-7-trieu-usd-5158748.html"
+      ],
+      "titles": [
+        "nữ diễn viên 34 tuổi phải bồi thường gần 100 tỷ đồng sau bê bối trốn thuế",
+        "viên băng nghiên đền gần 25 triệu tệ vì bê bối trốn thuế",
+        "mỹ nhân phim cổ trang bị phạt 3 7 triệu usd"
       ]
     }
   ]
