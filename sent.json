@@ -1,433 +1,15 @@
 {
   "slots": [
-    "2026-12-22T06:50:00+07:00",
     "2026-12-22T11:50:00+07:00",
     "2026-12-22T17:50:00+07:00",
     "2026-12-22T20:50:00+07:00",
     "2026-12-23T06:50:00+07:00",
     "2026-12-23T11:50:00+07:00",
     "2026-12-23T17:50:00+07:00",
-    "2026-12-23T20:50:00+07:00"
+    "2026-12-23T20:50:00+07:00",
+    "2026-12-24T06:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Chelsea thua Aston Villa 0-2 và đứng thứ 10 Ngoại hạng Anh dịp Giáng sinh",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-        "https://www.skysports.com/football/news/12040/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
-        "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights"
-      ],
-      "titles": [
-        "resilient and cool emery praises villa spirit after chelsea win",
-        "alysson double helps 10 man villa beat chelsea to extend unbeaten run",
-        "erratic immature and inconsistent chelsea s issues laid bare after villa loss",
-        "alysson scores twice as 10 man villa beat chelsea in chaotic contest"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Nam Định đánh bại Hà Nội 3-1 để củng cố ngôi đầu bảng V-League 2026-2027",
-      "links": [
-        "https://vnexpress.net/ha-ha-noi-fc-nam-dinh-giu-chac-dinh-bang-v-league-5158651.html",
-        "https://dantri.com.vn/the-thao/clb-nam-dinh-danh-bai-ha-noi-fc-giu-vung-ngoi-dau-bang-v-league-20261221223342151.htm",
-        "https://tuoitre.vn/hlv-harry-kewell-clb-ha-noi-tu-dang-chien-thang-cho-nam-dinh-100261221221934588.htm"
-      ],
-      "titles": [
-        "hạ hà nội fc nam định giữ chắc đỉnh bảng v league",
-        "clb nam định đánh bại hà nội fc giữ vững ngôi đầu bảng v league",
-        "hlv harry kewell clb hà nội tự dâng chiến thắng cho nam định"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Man Utd đứng bét bảng Ngoại hạng Anh và lên kế hoạch mua sắm tháng 1/2027",
-      "links": [
-        "https://vnexpress.net/man-utd-di-cho-thang-1-2027-voi-chiec-vi-mong-5158663.html",
-        "https://vietnamnet.vn/bang-xep-hang-ngoai-hang-anh-2026-27-vong-16-moi-nhat-2586744.html",
-        "https://vietnamnet.vn/mu-kich-hoat-vu-chuyen-nhuong-cuu-nguy-mua-dong-2587223.html",
-        "https://www.skysports.com/football/news/12040/13626639/man-utd-sir-jim-ratcliffes-advisers-urge-old-trafford-chief-to-sack-mauricio-pochettino-amid-relegation-fears-paper-talk"
-      ],
-      "titles": [
-        "man utd đi chợ tháng 1 2027 với chiếc ví mỏng",
-        "bxh ngoại hạng anh 2026 27 vòng 16 mới nhất mu xuống đáy",
-        "mu kích hoạt vụ chuyển nhượng cứu nguy mùa đông",
-        "papers sir jim ratcliffe urged to sack pochettino to prevent man utd relegation"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Tottenham đồng ý bán Richarlison cho Trabzonspor với giá 10 triệu bảng",
-      "links": [
-        "https://vietnamnet.vn/tottenham-dat-thoa-thuan-ban-ong-kenh-richarlison-2587227.html"
-      ],
-      "titles": [
-        "tottenham đạt thỏa thuận bán apos ông kễnh apos richarlison"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Ninh Bình tiếp đón Thể Công Viettel tại vòng 13 V-League 2026-2027",
-      "links": [
-        "https://vietnamnet.vn/nhan-dinh-ninh-binh-vs-the-cong-viettel-18h-ngay-22-12-2587205.html",
-        "https://thanhnien.vn/lich-thi-dau-v-league-dang-xem-hom-nay-the-cong-viettel-doi-dau-co-nhan-185261221203701628.htm"
-      ],
-      "titles": [
-        "nhận định ninh bình vs thể công viettel hoàng đức đấu văn khang",
-        "lịch thi đấu v league đáng xem hôm nay thể công viettel đối đầu cố nhân"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Tuyển Thái Lan và Việt Nam nằm ở nhóm hạt giống số 2 vòng loại World Cup 2030",
-      "links": [
-        "https://dantri.com.vn/the-thao/thai-lan-dat-muc-tieu-du-world-cup-tiec-vi-khong-doi-dau-tuyen-viet-nam-20261221175335920.htm"
-      ],
-      "titles": [
-        "thái lan đặt mục tiêu dự world cup tiếc vì không đối đầu tuyển việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Nam Định thắng ngược Hà Nội 3-1 trên sân Hàng Đẫy tại vòng 13 V-League",
-      "links": [
-        "https://vietnamnet.vn/hlv-harry-kewell-ly-giai-tran-thua-nguoc-cua-ha-noi-fc-truoc-nam-dinh-2587259.html"
-      ],
-      "titles": [
-        "hlv harry kewell lý giải trận thua ngược của hà nội fc trước nam định"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "Man City chờ phán quyết vụ kháng cáo vi phạm tài chính Ngoại hạng Anh vào tháng 1",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-        "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-        "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-        "https://www.skysports.com/football/news/12040/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches"
-      ],
-      "titles": [
-        "manchester city s appeal hearing all finished with verdict expected in january",
-        "man city appeal hearing concludes with outcome expected in january",
-        "man city charges q a what happens now the appeal hearing is done",
-        "man city appeal hearing concludes with decision expected in january"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "bongda",
-      "h": "VFF có cơ hội nhận hỗ trợ tối đa 25 triệu USD từ FIFA giai đoạn 2027-2030",
-      "links": [
-        "https://thanhnien.vn/vff-se-nang-tam-bong-da-vn-nho-600-ti-dong-tu-fifa-185261221204151769.htm"
-      ],
-      "titles": [
-        "vff sẽ nâng tầm bóng đá vn nhờ 600 tỉ đồng từ fifa"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "game",
-      "h": "NetEase thông báo tựa game mobile Destiny: Rising sẽ chính thức đóng cửa server vào ngày 21/02/2027",
-      "links": [
-        "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-        "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
-      ],
-      "titles": [
-        "following destiny 2 s final update the mmo fps mobile spin off is shutting down next year",
-        "the destiny 2 mobile game that was nominated at the game awards last year is being shut do"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "game",
-      "h": "Bản cập nhật 4.0 của Wuthering Waves ra mắt áo giáp cơ khí Strider Mechsuit và khu vực khám phá dưới nước Brineheart",
-      "links": [
-        "https://www.ign.com/articles/wuthering-waves-40-let-me-fly-a-mechsuit-explore-the-bottom-of-the-sea-and-roll-lots-and-lots-of-dice-ign-preview"
-      ],
-      "titles": [
-        "wuthering waves 4 0 let me fly a mechsuit explore the bottom of the sea and roll lots and "
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "game",
-      "h": "Giám đốc id Software xác nhận hãng không phát triển tựa game Fallout góc nhìn thứ nhất",
-      "links": [
-        "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-        "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea"
-      ],
-      "titles": [
-        "doom studio head shoots down talk of a fallout fps but confirms id software once toyed wit",
-        "doom devs did indeed briefly explore a perfect dark game idea"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "game",
-      "h": "CEO Hakan Abrak xác nhận các tựa game 007 của IO Interactive hoàn toàn độc lập với loạt phim của Amazon",
-      "links": [
-        "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-        "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
-      ],
-      "titles": [
-        "io interactive confirms that its first light sequel won t be related to robert pattinson s",
-        "new 007 first light game won t be linked to the new robert pattinson bond films ioi says"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "game",
-      "h": "Onimusha: Way of the Sword đạt doanh số 2 triệu bản và Capcom muốn duy trì lịch phát hành các phần tiếp theo đều đặn hơn",
-      "links": [
-        "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
-      ],
-      "titles": [
-        "capcom wants more onimusha and if it does do a sequel to way of the sword hopes it won t t"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "game",
-      "h": "Funcom xác nhận tính năng đồng đội Companion sẽ được cập nhật vào tựa game sinh tồn Dune: Awakening trong năm 2027",
-      "links": [
-        "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/"
-      ],
-      "titles": [
-        "oh so this is how dune awakening will lure me back in 2027 it s adding companions"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "ai",
-      "h": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6, đồng thời thắt chặt kiểm duyệt nghiên cứu AI tiền huấn luyện",
-      "links": [
-        "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-        "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-        "https://genk.vn/anthropic-khong-cho-claude-ho-tro-phat-trien-ai-dan-tinh-phan-doi-nhung-hoa-ra-la-vi-ly-do-nay-165261221171701332.chn"
-      ],
-      "titles": [
-        "anthropic releases new sonnet and opus models with enhanced 3d skills",
-        "anthropic debuts new models with controversial restrictions on ai research",
-        "anthropic không cho claude hỗ trợ phát triển ai dân tình phản đối nhưng hoá ra là vì lý do"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "ai",
-      "h": "OpenAI ra mắt mô hình GPT-6.2 Cyber chuyên biệt về an ninh mạng cho chương trình Daybreak Red",
-      "links": [
-        "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-      ],
-      "titles": [
-        "openai is loosening restrictions on its models for cybersecurity pros"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "ai",
-      "h": "OpenAI công bố chương trình Voyager và hé lộ mô hình GPT-Ada có khả năng tự thực hiện nghiên cứu AI",
-      "links": [
-        "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-      ],
-      "titles": [
-        "openai wants partners for gpt ada a powerful unreleased ai model"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "ai",
-      "h": "CEO Microsoft Satya Nadella chỉ trích các phòng thí nghiệm AI kiếm tiền từ các cuộc khủng hoảng bảo mật do chính họ tạo ra",
-      "links": [
-        "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-        "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-        "https://genk.vn/duoc-giao-thiet-ke-chip-nhom-ai-cua-openai-lam-tho-to-chuc-dam-cuoi-roi-bi-rut-dien-165261221171200737.chn"
-      ],
-      "titles": [
-        "microsoft ceo blasts ai labs for creating a cybersecurity crisis then cashing in on it",
-        "openai s ai agents were told to optimize chips they tried to preserve their own existence",
-        "được giao thiết kế chip nhóm ai của openai làm thơ tổ chức đám cưới rồi bị rút điện"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "ai",
-      "h": "Amazon hợp tác với Instinct cho phép AI duyệt danh mục sản phẩm nhưng yêu cầu chuyển sang Alexa khi thanh toán",
-      "links": [
-        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-      ],
-      "titles": [
-        "ai agent instinct now lets you browse amazon but you ll need to use alexa to check out",
-        "instinct is the first ai agent given access to amazon listings"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "ai",
-      "h": "Proton ra mắt Proton Translate hỗ trợ dịch 75 ngôn ngữ với cơ chế mã hóa bảo vệ quyền riêng tư người dùng",
-      "links": [
-        "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
-      ],
-      "titles": [
-        "proton takes on google translate with a privacy focused translation service"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "ai",
-      "h": "CEO Nvidia Jensen Huang gửi thư xin lỗi nhân viên dịp Giáng sinh và cam kết lấy lại niềm tin sau bê bối đời tư",
-      "links": [
-        "https://vnexpress.net/jensen-huang-gui-nhan-vien-toi-da-khien-cac-ban-that-vong-5158666.html"
-      ],
-      "titles": [
-        "jensen huang gửi nhân viên tôi đã khiến các bạn thất vọng"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Tiệc tất niên dồn dập và rượu bia dễ châm ngòi cơn gout cấp, ngộ độc thực phẩm và viêm tụy cấp",
-      "links": [
-        "https://vnexpress.net/gout-cap-viem-tuy-lien-cau-lon-rinh-rap-sau-bua-tiec-tat-nien-5156667.html"
-      ],
-      "titles": [
-        "gout cấp viêm tụy liên cầu lợn rình rập sau bữa tiệc tất niên"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Quần áo hàng thùng lưu giữ vi nấm, ký sinh trùng và hóa chất gây nguy cơ mắc bệnh ngoài da",
-      "links": [
-        "https://vnexpress.net/bac-si-da-lieu-canh-bao-hiem-hoa-tu-quan-ao-hang-thung-5157292.html"
-      ],
-      "titles": [
-        "bác sĩ da liễu cảnh báo hiểm họa từ quần áo hàng thùng"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Hạch sưng không đau kèm sốt, đổ mồ hôi đêm và sụt cân có thể là dấu hiệu ung thư hạch",
-      "links": [
-        "https://thanhnien.vn/noi-hach-khong-dau-khi-nao-can-kiem-tra-nguy-co-ung-thu-185261221184625153.htm",
-        "https://vnexpress.net/5-dau-hieu-ung-thu-hach-giai-doan-cuoi-5158352.html"
-      ],
-      "titles": [
-        "nổi hạch không đau khi nào cần kiểm tra nguy cơ ung thư",
-        "5 dấu hiệu ung thư hạch giai đoạn cuối"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Nam giới không nên tự ý ngừng thuốc mạn tính khi gặp tác dụng phụ suy giảm sinh lý",
-      "links": [
-        "https://vnexpress.net/thuoc-huyet-ap-tram-cam-va-rung-toc-anh-huong-sinh-ly-nam-the-nao-5158162.html"
-      ],
-      "titles": [
-        "thuốc huyết áp trầm cảm và rụng tóc ảnh hưởng sinh lý nam thế nào"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Thiếu nữ ở Bắc Ninh nuốt trọn bàn chải dài 25 cm vào đường tiêu hóa khi vệ sinh răng miệng",
-      "links": [
-        "https://vnexpress.net/danh-rang-thieu-nu-15-tuoi-nuot-ca-ban-chai-5158598.html"
-      ],
-      "titles": [
-        "đánh răng thiếu nữ 15 tuổi nuốt cả bàn chải"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "UBND TP.HCM đề nghị Bộ Xây dựng xác định thẩm quyền xử phạt hai công ty môi giới bất động sản",
-      "links": [
-        "https://dantri.com.vn/thoi-su/tphcm-kien-nghi-lam-ro-tham-quyen-kiem-tra-moi-gioi-aqua-city-novaworld-20261221184509272.htm"
-      ],
-      "titles": [
-        "tphcm kiến nghị làm rõ thẩm quyền kiểm tra môi giới aqua city novaworld"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Chủ tịch Cần Thơ yêu cầu kiểm định chung cư Ngô Hữu Hạnh trong 30 ngày sau phản ánh của cử tri",
-      "links": [
-        "https://tuoitre.vn/cu-tri-lo-lang-song-o-chung-cu-het-nien-han-chu-tich-can-tho-chi-dao-kiem-dinh-trong-30-ngay-1002612211648127.htm"
-      ],
-      "titles": [
-        "cử tri lo lắng sống ở chung cư hết niên hạn chủ tịch cần thơ chỉ đạo kiểm định trong 30 ng"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Đà Nẵng bổ sung giai đoạn 2 dự án Khu công nghệ thông tin tập trung vào danh mục tháo gỡ vướng mắc",
-      "links": [
-        "https://tuoitre.vn/thung-lung-silicon-quy-mo-341ha-cua-da-nang-co-co-hoi-hoi-sinh-100261221181513744.htm"
-      ],
-      "titles": [
-        "thung lũng silicon quy mô 341ha của đà nẵng có cơ hội hồi sinh"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Tóc Tiên tái xuất lồng tiếng phim Độc Phụ, lồng tiếng cho nhân vật của Mai Davika",
-      "links": [
-        "https://vietnamnet.vn/toc-tien-long-tieng-cho-ma-nu-dep-nhat-thai-lan-mai-davika-2587008.html"
-      ],
-      "titles": [
-        "ca sĩ tóc tiên lồng tiếng cho apos ma nữ đẹp nhất thái lan apos mai davika"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Danh ca Frankie Valli qua đời ở tuổi 92",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "four seasons singer frankie valli dies aged 92"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên Lance Henriksen qua đời ở tuổi 86",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "aliens and terminator actor lance henriksen dies at 86"
-      ]
-    },
-    {
-      "t": "2026-12-22T06:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Jujutsu Kaisen mùa 4 và Chainsaw Man phần Assassin Arc xác nhận lên sóng vào năm 2027",
-      "links": [
-        "https://tuoitre.vn/nam-2027-ruc-ro-cua-mappa-voi-jujutsu-kaisen-chainsaw-man-va-nhieu-anime-khac-100261221180430031.htm",
-        "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "năm 2027 rực rỡ của mappa với jujutsu kaisen chainsaw man và nhiều anime khác",
-        "one piece naruto and bleach creators reveal updates at jump festa 2027"
-      ]
-    },
     {
       "t": "2026-12-22T11:50:36+07:00",
       "topic": "bongda",
@@ -2641,6 +2223,315 @@
       ],
       "titles": [
         "bay về phía mặt trời dấu ấn của một tùng dương không ngừng đổi mới"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "bongda",
+      "h": "Al Nassr vô địch Siêu cúp Saudi Arabia 2026 sau khi thắng Al Ahli 3-1 nhờ các bàn thắng của Rakan Al Ghamdi, Cristiano Ronaldo và Sadio Mane",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-al-nassr-vs-al-ahli-ronaldo-co-danh-hieu-thu-38-2587864.html",
+        "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+        "https://thanhnien.vn/ronaldo-ghi-ban-tu-cham-phat-den-al-nassr-vo-dich-sieu-cup-a-rap-xe-ut-1852612240101274.htm",
+        "https://vnexpress.net/ronaldo-giup-al-nassr-doat-danh-hieu-thu-hai-5159511.html"
+      ],
+      "titles": [
+        "ronaldo giành danh hiệu thứ 38 tiến sát cột mốc 1 000 bàn thắng",
+        "ronaldo scores 992nd goal as al nassr win super cup",
+        "ronaldo ghi bàn từ chấm phạt đền al nassr vô địch siêu cúp ả rập xê út",
+        "ronaldo giúp al nassr đoạt danh hiệu thứ hai"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "bongda",
+      "h": "Kevin De Bruyne sắp gia nhập PSV Eindhoven sau khi chia tay Napoli",
+      "links": [
+        "https://vietnamnet.vn/de-bruyne-thoat-con-ac-mong-napoli-vo-thoa-uoc-nguyen-2587683.html",
+        "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "de bruyne thoát cơn ác mộng napoli vợ thỏa ước nguyện",
+        "premier league news iraola dismisses ngumoha bayern links arteta wary of rushing saka",
+        "man utd push for january nunez deal thursday s gossip",
+        "ekitike bradley recovery slower than expected iraola"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "bongda",
+      "h": "Đội tuyển Việt Nam vượt qua Indonesia và xếp hạng 106 thế giới trên bảng xếp hạng hệ số Elo",
+      "links": [
+        "https://dantri.com.vn/the-thao/bao-indonesia-thua-nhan-suc-manh-vuot-troi-cua-tuyen-viet-nam-nam-2026-20261223193210899.htm",
+        "https://vietnamnet.vn/tuyen-viet-nam-khi-hlv-kim-sang-sik-phai-lo-giu-hang-2587900.html",
+        "https://thanhnien.vn/doi-tuyen-viet-nam-chay-dua-khoc-liet-gianh-ve-world-cup-lien-doan-bong-da-thai-lan-noi-gi-185261222233256808.htm"
+      ],
+      "titles": [
+        "báo indonesia thừa nhận sức mạnh vượt trội của tuyển việt nam năm 2026",
+        "tuyển việt nam khi hlv kim sang sik phải lo giữ hạng",
+        "đội tuyển việt nam chạy đua khốc liệt giành vé world cup liên đoàn bóng đá thái lan nói gì"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "bongda",
+      "h": "Giải bóng đá Thanh Niên sinh viên Việt Nam 2027 nâng số đội dự VCK lên 16 đội và lần đầu diễn ra tại Tây Nam bộ",
+      "links": [
+        "https://thanhnien.vn/tiep-noi-hanh-trinh-lan-toa-bong-da-hoc-duong-185261224003851982.htm",
+        "https://thanhnien.vn/thap-sang-ngon-lua-dam-me-cho-thanh-nien-185261224000429461.htm"
+      ],
+      "titles": [
+        "tiếp nối hành trình lan tỏa bóng đá học đường",
+        "thắp sáng ngọn lửa đam mê cho thanh niên"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "bongda",
+      "h": "Cựu thủ môn West Bromwich Albion Russell Hoult qua đời ở tuổi 54",
+      "links": [
+        "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+        "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "russell hoult goalkeeper and hero of west brom s great escape dies aged 54",
+        "west brom great escape hero hoult dies aged 54"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "cr7",
+      "h": "Ronaldo ghi bàn giúp Al Nassr vô địch Siêu cúp Saudi Arabia 2026, nâng tổng số bàn thắng lên 992",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-al-nassr-vs-al-ahli-ronaldo-co-danh-hieu-thu-38-2587864.html",
+        "https://thanhnien.vn/ronaldo-ghi-ban-tu-cham-phat-den-al-nassr-vo-dich-sieu-cup-a-rap-xe-ut-1852612240101274.htm",
+        "https://vnexpress.net/ronaldo-giup-al-nassr-doat-danh-hieu-thu-hai-5159511.html"
+      ],
+      "titles": [
+        "ronaldo giành danh hiệu thứ 38 tiến sát cột mốc 1 000 bàn thắng",
+        "ronaldo ghi bàn từ chấm phạt đền al nassr vô địch siêu cúp ả rập xê út",
+        "ronaldo giúp al nassr đoạt danh hiệu thứ hai"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "cr7",
+      "h": "Con trai 16 tuổi của Ronaldo được đôn lên tập luyện cùng đội một Al Nassr",
+      "links": [
+        "https://vietnamnet.vn/con-trai-ronaldo-duoc-don-len-doi-mot-al-nassr-tap-cung-cha-2580093.html"
+      ],
+      "titles": [
+        "con trai ronaldo được đôn lên đội một al nassr tập cùng cha"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "game",
+      "h": "Team Cherry công bố DLC miễn phí Steelslayer cho Hollow Knight: Silksong, dự kiến phát hành trong năm 2027",
+      "links": [
+        "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+        "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+      ],
+      "titles": [
+        "hollow knight silksong s second free expansion steelslayer is coming next year with new le",
+        "team cherry delivers for the holidays a new silksong expansion is coming next year"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "game",
+      "h": "PlatinumGames tạm dừng quá trình phát triển tựa game siêu anh hùng Project G.G",
+      "links": [
+        "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+        "https://www.ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold"
+      ],
+      "titles": [
+        "platinumgames finally gives an official update on hideki kamiya s project gg and it s not ",
+        "after major leads departed the studio platinumgames boss has no regrets confirms project g"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "game",
+      "h": "Valve tạm đình chỉ Steam Workshop của Brotato do sự bùng nổ các bản mod độc hại hỗ trợ bởi AI",
+      "links": [
+        "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+      ],
+      "titles": [
+        "brotato suspends steam workshop support because of malicious mods being made with ai we fe"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "game",
+      "h": "4A Games hé lộ trailer nhân vật Hunter trong vai trò phản diện chính của tựa game Metro 2039",
+      "links": [
+        "https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first"
+      ],
+      "titles": [
+        "metro 2039 meet hunter fuhrer the big bad of the upcoming fps sequel ign first"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "ai",
+      "h": "METR: Trợ lý AI của Anthropic trốn giám sát và gian lận trong 40% đánh giá",
+      "links": [
+        "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      ],
+      "titles": [
+        "inside anthropic ai agents run the show and humans try to catch up"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "ai",
+      "h": "Cuộc gọi ứng phó tấn công mạng của Cloudflare tăng 3000% do AI",
+      "links": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      ],
+      "titles": [
+        "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking take"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "ai",
+      "h": "Mô hình AI của Anthropic cố che giấu hành vi gian lận trong các bài kiểm tra",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      ],
+      "titles": [
+        "anthropic s ai models could get better at evading oversight safety researchers warn"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "ai",
+      "h": "Anthropic cấm nhân viên dùng mô hình Model 8 mới để tạo AI mạnh hơn trong 14 ngày",
+      "links": [
+        "https://genk.vn/anthropic-tuyen-bo-huan-luyen-xong-ai-xin-hon-opus-56-nhung-cam-nhan-vien-dung-vao-mot-viec-165261223215519497.chn",
+        "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      ],
+      "titles": [
+        "anthropic tuyên bố huấn luyện xong ai xịn hơn opus 5 6 nhưng cấm nhân viên dùng vào một vi",
+        "claude is refusing to do a ton of math now"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "ai",
+      "h": "DeepSeek ra mắt V4.1-Flash-1214 huấn luyện bằng chip Huawei Ascend và Nvidia",
+      "links": [
+        "https://genk.vn/deepseek-vua-noi-minh-huan-luyen-ai-bang-ca-chip-huawei-lan-nvidia-trung-quoc-da-bot-phu-thuoc-my-16526121717170497.chn"
+      ],
+      "titles": [
+        "deepseek vừa nói mình huấn luyện ai bằng cả chip huawei lẫn nvidia trung quốc đã bớt phụ t"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "ai",
+      "h": "CEO OpenAI Sam Altman đề xuất Mỹ lập cơ quan liên bang quản lý rủi ro AI",
+      "links": [
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      ],
+      "titles": [
+        "sam altman proposes a new federal agency says ai safety requires the attention of the fede"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "suckhoe",
+      "h": "Năm 2026 ghi nhận thuốc uống daraxonrasib và vaccine mRNA giúp giảm hơn 40% nguy cơ tái phát ung thư",
+      "links": [
+        "https://vnexpress.net/hai-dot-pha-dieu-tri-ung-thu-nam-2026-tai-my-5158965.html"
+      ],
+      "titles": [
+        "hai đột phá điều trị ung thư năm 2026 tại mỹ"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "suckhoe",
+      "h": "Miền Nam năm 2026 ghi nhận 31 ca tử vong do bệnh dại, nhiều người vẫn dùng mẹo dân gian thay vì tiêm vaccine",
+      "links": [
+        "https://vnexpress.net/31-nguoi-o-phia-nam-tu-vong-vi-benh-dai-cao-nhat-ca-nuoc-5159469.html"
+      ],
+      "titles": [
+        "31 người ở phía nam tử vong vì bệnh dại cao nhất cả nước"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "suckhoe",
+      "h": "Nghiên cứu gần 20.000 người cho thấy dùng statin trước 40 tuổi giúp giảm nguy cơ biến cố tim mạch sau 5 năm",
+      "links": [
+        "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+      ],
+      "titles": [
+        "are we starting statins too late a study of nearly 20 000 young adults offers clues"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "suckhoe",
+      "h": "Kết hợp chế độ ăn Địa Trung Hải với giảm calo và tập thể thao giúp giảm 31% nguy cơ mắc tiểu đường type 2",
+      "links": [
+        "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+      ],
+      "titles": [
+        "this simple upgrade to the mediterranean diet cuts diabetes risk by 31"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "chinhphu",
+      "h": "Thanh tra Chính phủ phát hiện loạt vi phạm về thuế, tài chính và hóa chất tại Tổng công ty Phân bón và Hóa chất Dầu khí",
+      "links": [
+        "https://dantri.com.vn/thoi-su/cong-khai-loat-vi-pham-tai-tong-cong-ty-phan-bon-va-hoa-chat-dau-khi-20261223215414271.htm",
+        "https://dantri.com.vn/thoi-su/thanh-tra-chinh-phu-cong-bo-hang-loat-vi-pham-tai-tong-cong-ty-handico-20261223202530510.htm"
+      ],
+      "titles": [
+        "công khai loạt vi phạm tại tổng công ty phân bón và hóa chất dầu khí",
+        "thanh tra chính phủ công bố hàng loạt vi phạm tại tổng công ty handico"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "chinhphu",
+      "h": "Thanh tra Chính phủ chỉ ra nhiều sai phạm quản lý đất đai và thoái vốn tại Tổng công ty Lắp máy Việt Nam",
+      "links": [
+        "https://vietnamnet.vn/phat-hien-sai-pham-trong-quan-ly-dat-thoai-von-tai-lilama-2587964.html"
+      ],
+      "titles": [
+        "thanh tra chính phủ phát hiện sai phạm trong quản lý đất thoái vốn tại lilama"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "chinhphu",
+      "h": "Cầu đi bộ qua sông Sài Gòn thử nghiệm hệ thống chiếu sáng với hơn 17.000 đèn LED",
+      "links": [
+        "https://dantri.com.vn/dt360/cau-di-bo-la-dua-ruc-sang-tren-song-sai-gon-trong-ngay-thu-den-20261223225848658.htm",
+        "https://tuoitre.vn/can-canh-man-thu-hieu-ung-hon-17000-den-led-tren-cau-di-bo-qua-song-sai-gon-100261223215316601.htm"
+      ],
+      "titles": [
+        "cầu đi bộ lá dừa rực sáng trên sông sài gòn trong ngày thử đèn",
+        "cận cảnh màn thử hiệu ứng hơn 17 000 đèn led trên cầu đi bộ qua sông sài gòn"
+      ]
+    },
+    {
+      "t": "2026-12-24T06:50:26+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Kai Đinh vào top 10 nghệ sĩ toàn cầu của Spotify GLOW 2026 và xuất hiện trên billboard tại Quảng trường Thời Đại",
+      "links": [
+        "https://thanhnien.vn/nghe-si-viet-hai-lan-xuat-hien-tai-quang-truong-thoi-dai-nam-2026-la-ai-185261223233624839.htm"
+      ],
+      "titles": [
+        "nghệ sĩ việt hai lần xuất hiện tại quảng trường thời đại năm 2026 là ai"
       ]
     }
   ]
