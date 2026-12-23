@@ -1,13 +1,13 @@
 {
   "slots": [
-    "2026-12-21T11:50:00+07:00",
     "2026-12-21T17:50:00+07:00",
     "2026-12-21T20:50:00+07:00",
     "2026-12-22T06:50:00+07:00",
     "2026-12-22T11:50:00+07:00",
     "2026-12-22T17:50:00+07:00",
     "2026-12-22T20:50:00+07:00",
-    "2026-12-23T06:50:00+07:00"
+    "2026-12-23T06:50:00+07:00",
+    "2026-12-23T11:50:00+07:00"
   ],
   "items": [
     {
@@ -2628,6 +2628,335 @@
       ],
       "titles": [
         "võ hạ trâm hát cánh chim tự do khán giả lo vũ công bay theo gió"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "MU đánh bại Roma 3-2 ở Champions League nhờ cú đúp của Matheus Cunha",
+      "links": [
+        "https://vietnamnet.vn/mu-thang-roma-giua-giong-bao-phep-mau-matheus-cunha-2571263.html",
+        "https://vietnamnet.vn/vet-gon-carlos-baleba-sau-chien-thang-cua-mu-2570231.html",
+        "https://vietnamnet.vn/matheus-cunha-thoat-an-phat-nang-nho-hanh-dong-cua-carrick-2570233.html"
+      ],
+      "titles": [
+        "mu thắng roma giữa giông bão phép màu cunha",
+        "vết gợn sau chiến thắng của mu ở champions league",
+        "matheus cunha thoát án phạt nặng nhờ hành động của carrick"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "Real Madrid cần chi 310 triệu euro để chiêu mộ Erling Haaland",
+      "links": [
+        "https://vietnamnet.vn/real-madrid-ton-310-trieu-euro-cho-cu-no-haaland-2587744.html"
+      ],
+      "titles": [
+        "real madrid tốn 310 triệu euro cho cú nổ haaland"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "Harry Kane ký hợp đồng 3 năm với Bayern Munich và nhận lương cao nhất châu Âu",
+      "links": [
+        "https://vietnamnet.vn/harry-kane-ky-hop-dong-moi-luong-cao-nhat-bong-da-chau-au-2570232.html"
+      ],
+      "titles": [
+        "harry kane ký hợp đồng mới lương cao nhất bóng đá châu âu"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "Man City thắng RB Leipzig 3-2 nhờ bàn thắng muộn của Erling Haaland ở Champions League",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-leipzig-vs-man-city-cup-c1-2571374.html"
+      ],
+      "titles": [
+        "haaland hóa người hùng man city thắng kịch tính leipzig"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "Fenerbahce lội ngược dòng thắng Liverpool 3-2 ở Champions League nhờ công Mason Greenwood",
+      "links": [
+        "https://vietnamnet.vn/mason-greenwood-giup-fenerbahce-thang-nghet-tho-liverpool-2571376.html"
+      ],
+      "titles": [
+        "mason greenwood lập công fenerbahce quật ngã liverpool"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "Real Madrid thắng AEK Athens 3-2 nhờ siêu phẩm phút bù giờ của Federico Valverde",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-aek-vs-real-madrid-2571369.html",
+        "https://vietnamnet.vn/real-madrid-thang-hu-via-jose-mourinho-bo-tay-voi-vinicius-2571659.html",
+        "https://vietnamnet.vn/real-madrid-bung-no-cuoi-tran-giai-ma-tuyet-chieu-jose-mourinho-2572455.html"
+      ],
+      "titles": [
+        "valverde lập đại công real madrid ngược dòng ngoạn mục phút bù giờ",
+        "real madrid thắng hú vía jose mourinho cũng bó tay với vinicius",
+        "real madrid bùng nổ cuối trận giải mã tuyệt chiêu của mourinho"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "Tài năng trẻ JJ Gabriel chuẩn bị rời MU để gia nhập Real Madrid",
+      "links": [
+        "https://vietnamnet.vn/than-dong-16-tuoi-dut-ao-mu-gia-nhap-real-madrid-2571913.html"
+      ],
+      "titles": [
+        "apos thần đồng apos 16 tuổi dứt áo mu gia nhập real madrid"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "CLB Thanh Hóa bổ nhiệm HLV Kim Young Chul làm tân thuyền trưởng",
+      "links": [
+        "https://vietnamnet.vn/cuu-tro-ly-hlv-kim-sang-sik-ngoi-ghe-nong-clb-thanh-hoa-2572271.html"
+      ],
+      "titles": [
+        "cựu trợ lý hlv kim sang sik ngồi apos ghế nóng apos clb thanh hóa"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "bongda",
+      "h": "HAGL đánh bại Hà Nội FC 2-1 trên sân Pleiku tại vòng 7 V-League 2026-2027",
+      "links": [
+        "https://vietnamnet.vn/hagl-danh-bai-ha-noi-tai-pleiku-thang-tran-thu-2-o-v-league-2572505.html"
+      ],
+      "titles": [
+        "hagl đánh bại hà nội tại pleiku thắng trận thứ 2 ở v league"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "cr7",
+      "h": "Cristiano Ronaldo chính thức giã từ đội tuyển Bồ Đào Nha sau 23 năm gắn bó do bất đồng với HLV Jorge Jesus",
+      "links": [
+        "https://vietnamnet.vn/cristiano-ronaldo-tu-gia-tuyen-bo-dao-nha-cuoc-chia-tay-on-ao-2572076.html"
+      ],
+      "titles": [
+        "cristiano ronaldo giã từ tuyển bồ đào nha cuộc chia tay ồn ào"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "game",
+      "h": "Streamer xQc dùng AI sao chép tựa game Basement to the Sky của nhà phát triển độc lập 25 tuổi June trong 20 phút",
+      "links": [
+        "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
+        "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/"
+      ],
+      "titles": [
+        "solo dev speaks out after streamer xqc cloned their game with ai during livestream",
+        "xqc streams himself cloning someone else s game with ai demonstrating why some indies no l"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "game",
+      "h": "FTC và các bang Pennsylvania cùng Utah kiện Roblox vì không bảo vệ trẻ em khỏi nạn quấy rối và lừa dối người dùng",
+      "links": [
+        "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
+      ],
+      "titles": [
+        "ftc sues roblox over empty promises about child safety"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "game",
+      "h": "CEO Saber Interactive Matt Karch nhận định bản làm lại Star Wars: Knights of the Old Republic 2 có khả năng cao sẽ được thực hiện",
+      "links": [
+        "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo"
+      ],
+      "titles": [
+        "star wars knights of the old republic 2 remake is likely says saber ceo"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Hà Tĩnh ghi nhận 197 trường hợp nghi ngộ độc thực phẩm sau khi ăn bánh mì",
+      "links": [
+        "https://vnexpress.net/gan-200-nguoi-ngo-doc-sau-an-banh-mi-banh-bao-nhieu-benh-nhan-sot-cao-5159059.html",
+        "https://tuoitre.vn/gan-200-nguoi-nghi-ngo-doc-sau-an-banh-mi-chu-tich-tinh-yeu-cau-khan-truong-dieu-tra-nguyen-nhan-100261223084831554.htm"
+      ],
+      "titles": [
+        "gần 200 người ngộ độc sau ăn bánh mì bánh bao nhiều bệnh nhân sốt cao",
+        "gần 200 người nghi ngộ độc sau ăn bánh mì chủ tịch tỉnh yêu cầu khẩn trương điều tra nguyê"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Nhật Bản rút giấy phép thuốc trị viêm mạch Tavneos sau khi ghi nhận 23 ca tử vong",
+      "links": [
+        "https://vnexpress.net/nhat-ban-thu-hoi-giay-phep-thuoc-viem-mach-mau-sau-23-ca-tu-vong-5159075.html"
+      ],
+      "titles": [
+        "nhật bản thu hồi giấy phép thuốc viêm mạch máu sau 23 ca tử vong"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Cụ ông 78 tuổi bị viêm xoang lan đến nền sọ gây mất thị lực và tổn thương động mạch",
+      "links": [
+        "https://vnexpress.net/viem-xoang-lan-toi-so-gay-mat-thi-luc-5159168.html"
+      ],
+      "titles": [
+        "viêm xoang lan tới sọ gây mất thị lực"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Nam thanh niên 20 tuổi bị u tuyến thượng thận trái gây tăng huyết áp và hội chứng Cushing",
+      "links": [
+        "https://vnexpress.net/tuong-dot-quy-hoa-u-tuyen-thuong-than-5159130.html"
+      ],
+      "titles": [
+        "tưởng đột quỵ hóa u tuyến thượng thận"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Bé gái 10 tuổi mắc cúm A trên nền đái tháo đường type 1 khiến đường huyết tăng gấp 3 lần",
+      "links": [
+        "https://vnexpress.net/cum-a-khien-duong-huyet-be-gai-tang-vot-5159098.html"
+      ],
+      "titles": [
+        "cúm a khiến đường huyết bé gái tăng vọt"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "suckhoe",
+      "h": "Phụ nữ 39 tuổi tái phát bệnh phổi do nhiễm vi khuẩn từ vòi hoa sen dùng lâu năm",
+      "links": [
+        "https://vietnamnet.vn/nguoi-phu-nu-tai-phat-benh-phoi-nguyen-nhan-tu-voi-hoa-sen-2587199.html"
+      ],
+      "titles": [
+        "người phụ nữ 39 tuổi tái phát bệnh phổi ho ra máu nguyên nhân từ vòi hoa sen"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "Ông Dương Hồng Thắng giữ chức Giám đốc Sở Công Thương TP.HCM",
+      "links": [
+        "https://tuoitre.vn/ong-duong-hong-thang-lam-giam-doc-so-cong-thuong-tphcm-100261222223210589.htm",
+        "https://vnexpress.net/tp-hcm-dieu-dong-bo-nhiem-loat-lanh-dao-so-nganh-5159135.html",
+        "https://dantri.com.vn/thoi-su/ong-le-huynh-minh-tu-lam-chanh-van-phong-ubnd-tphcm-20261222105239093.htm",
+        "https://tuoitre.vn/ong-le-huynh-minh-tu-lam-chanh-van-phong-ubnd-tphcm-100261222231513576.htm"
+      ],
+      "titles": [
+        "ông dương hồng thắng làm giám đốc sở công thương tp hcm",
+        "tp hcm điều động bổ nhiệm loạt lãnh đạo sở ngành",
+        "ông lê huỳnh minh tú làm chánh văn phòng ubnd tphcm",
+        "ông lê huỳnh minh tú làm chánh văn phòng ubnd tp hcm"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội điều chỉnh giao thông đường Nguyễn Trãi và cấm thuyền sông Đuống",
+      "links": [
+        "https://dantri.com.vn/thoi-su/ha-noi-dieu-chinh-to-chuc-giao-thong-tren-duong-nguyen-trai-20261223063913379.htm"
+      ],
+      "titles": [
+        "hà nội điều chỉnh tổ chức giao thông trên đường nguyễn trãi"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "Đà Nẵng điều tra công văn giả mạo về mức thưởng Tết 2026",
+      "links": [
+        "https://vietnamnet.vn/da-nang-dieu-tra-nguoi-tung-van-ban-gia-ve-muc-thuong-tet-cua-can-bo-cong-chuc-2587528.html"
+      ],
+      "titles": [
+        "đà nẵng điều tra người tung văn bản giả về mức thưởng tết của cán bộ công chức"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "chinhphu",
+      "h": "Lâm Đồng đôn đốc thi công các dự án cao tốc Tân Phú - Bảo Lộc và Bảo Lộc - Liên Khương",
+      "links": [
+        "https://dantri.com.vn/thoi-su/lanh-dao-lam-dong-yeu-cau-tap-trung-thi-cong-2-cao-toc-trong-diem-20261222203238021.htm"
+      ],
+      "titles": [
+        "lãnh đạo lâm đồng yêu cầu tập trung thi công 2 cao tốc trọng điểm"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Huyền thoại màn bạc Clint Eastwood qua đời ở tuổi 96 tại nhà riêng",
+      "links": [
+        "https://vietnamnet.vn/huyen-thoai-dien-anh-clint-eastwood-qua-doi-o-tuoi-96-2587708.html",
+        "https://dantri.com.vn/giai-tri/huyen-thoai-hollywood-cao-boi-mien-vien-tay-clint-eastwood-qua-doi-20261223102400064.htm",
+        "https://thanhnien.vn/huyen-thoai-dien-anh-clint-eastwood-qua-doi-o-tuoi-96-185261223101901219.htm",
+        "https://vnexpress.net/tai-tu-clint-eastwood-qua-doi-5159170.html"
+      ],
+      "titles": [
+        "tài tử từng đoạt 4 tượng vàng oscar qua đời",
+        "huyền thoại hollywood cao bồi miền viễn tây clint eastwood qua đời",
+        "huyền thoại điện ảnh clint eastwood qua đời ở tuổi 96",
+        "tài tử clint eastwood qua đời"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Tăng Thanh Hà trở lại đóng vai Hoàng hậu Nam Phương trong phim Hoàng hậu cuối cùng",
+      "links": [
+        "https://vietnamnet.vn/tang-thanh-ha-xuc-dong-voi-vai-hoang-hau-nam-phuong-2587718.html",
+        "https://tuoitre.vn/tang-thanh-ha-xuc-dong-gap-lai-trang-phuc-chi-tiet-cua-phim-trong-trien-lam-hoang-hau-cuoi-cung-100261222235314042.htm"
+      ],
+      "titles": [
+        "tăng thanh hà xúc động trong ngày tái xuất với vai hoàng hậu nam phương",
+        "tăng thanh hà xúc động gặp lại trang phục chi tiết của phim trong triển lãm hoàng hậu cuối"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "NSƯT Thành Lộc và rapper HURRYKNG kết hợp biểu diễn Dạ cổ hoài lang tại Say hi 2027",
+      "links": [
+        "https://vnexpress.net/thanh-loc-dua-da-co-hoai-lang-len-san-khau-cung-sao-gen-z-5159157.html",
+        "https://thanhnien.vn/nsut-thanh-loc-hat-da-co-hoai-lang-trong-dai-nhac-hoi-chao-nam-moi-185261223084127459.htm",
+        "https://dantri.com.vn/giai-tri/nsut-thanh-loc-phuong-my-chi-lam-moi-da-co-hoai-lang-20261223063039137.htm",
+        "https://tuoitre.vn/nghe-si-thanh-loc-se-hat-da-co-hoai-lang-cung-phuong-my-chi-hurrykng-tai-say-hi-2027-100261222204940267.htm"
+      ],
+      "titles": [
+        "thành lộc đưa dạ cổ hoài lang lên sân khấu cùng sao gen z",
+        "nsưt thành lộc hát dạ cổ hoài lang trong đại nhạc hội chào năm mới",
+        "nsưt thành lộc phương mỹ chi làm mới dạ cổ hoài lang",
+        "nghệ sĩ thành lộc sẽ hát dạ cổ hoài lang cùng phương mỹ chi hurrykng tại say hi 2027"
+      ]
+    },
+    {
+      "t": "2026-12-23T11:50:20+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Đoàn Thúy Vy đoạt hoa hậu và Sơn Ngọc Hậu đạt á vương 3 tại cuộc thi ở Malaysia",
+      "links": [
+        "https://tuoitre.vn/doan-thuy-vy-la-hoa-hau-dai-su-son-ngoc-hau-la-a-vuong-3-miss-mister-celebrity-international-2026-100261223061923739.htm"
+      ],
+      "titles": [
+        "đoàn thúy vy là hoa hậu đại sứ sơn ngọc hậu là á vương 3 miss mister celebrity internation"
       ]
     }
   ]
