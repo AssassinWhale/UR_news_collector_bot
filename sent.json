@@ -1,652 +1,15 @@
 {
   "slots": [
-    "2026-12-22T20:50:00+07:00",
     "2026-12-23T06:50:00+07:00",
     "2026-12-23T11:50:00+07:00",
     "2026-12-23T17:50:00+07:00",
     "2026-12-23T20:50:00+07:00",
     "2026-12-24T06:50:00+07:00",
     "2026-12-24T11:50:00+07:00",
-    "2026-12-24T17:50:00+07:00"
+    "2026-12-24T17:50:00+07:00",
+    "2026-12-24T20:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "Tuyển Việt Nam khép lại năm 2026 ở hạng 99 thế giới và tăng điểm cao nhất châu Á",
-      "links": [
-        "https://thanhnien.vn/doi-tuyen-viet-nam-tang-diem-cao-nhat-chau-a-nam-2026-afc-khen-ngoi-thanh-tich-hoan-hao-185261222170815645.htm",
-        "https://dantri.com.vn/the-thao/bao-indonesia-ly-giai-vi-sao-tuyen-viet-nam-thang-tien-manh-nhat-dong-nam-a-20261222142041778.htm"
-      ],
-      "titles": [
-        "đội tuyển việt nam tăng điểm cao nhất châu á năm 2026 afc khen ngợi thành tích hoàn hảo",
-        "báo indonesia lý giải vì sao tuyển việt nam thăng tiến mạnh nhất đông nam á"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "Man City hoàn tất phiên điều trần vụ kháng cáo 115 cáo buộc vi phạm tài chính",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-        "https://vnexpress.net/man-city-co-the-biet-so-phan-vu-115-cao-buoc-vao-ngay-20-1-5158737.html"
-      ],
-      "titles": [
-        "man city appeal hearing concludes this is what happens now",
-        "man city có thể biết số phận vụ 115 cáo buộc vào ngày 20 1"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "Nguyễn Đình Bắc sáng cửa giành Quả bóng vàng Việt Nam 2026",
-      "links": [
-        "https://vietnamnet.vn/dinh-bac-chien-thang-tuyet-doi-o-qua-bong-vang-viet-nam-2026-2587246.html"
-      ],
-      "titles": [
-        "quả bóng vàng việt nam 2026 đình bắc vượt trội"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "U17 nữ Việt Nam nằm ở bảng C cùng Nhật Bản, Úc và Indonesia tại VCK châu Á 2027",
-      "links": [
-        "https://thanhnien.vn/xac-dinh-kenh-phat-doc-quyen-u17-nu-viet-nam-dau-giai-chau-a-doi-dau-chi-dai-nhat-ban-uc-185261222161213594.htm"
-      ],
-      "titles": [
-        "xác định kênh phát độc quyền u 17 nữ việt nam đấu giải châu á đối đầu chị đại nhật bản úc"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "VFF phối hợp cùng FIFA tổ chức khóa đào tạo cho 35 trọng tài tại Hà Nội",
-      "links": [
-        "https://thanhnien.vn/sep-trong-tai-fifa-noi-loi-cam-on-dac-biet-vff-pho-tong-thu-ky-pham-quang-viet-len-tieng-185261222161430759.htm",
-        "https://tuoitre.vn/pho-tong-thu-ky-vff-mong-bong-da-viet-nam-khong-phai-thue-trong-tai-ngoai-100261222150422689.htm"
-      ],
-      "titles": [
-        "sếp trọng tài fifa nói lời cảm ơn đặc biệt vff phó tổng thư ký phạm quang việt lên tiếng",
-        "phó tổng thư ký vff mong bóng đá việt nam không phải thuê trọng tài ngoại"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "Neymar gia hạn hợp đồng một năm với Santos đến tháng 12/2027",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "neymar extends contract with santos"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "Patrice Evra khuyên Man Utd nên chia tay Bruno Fernandes trong tháng 1",
-      "links": [
-        "https://vnexpress.net/evra-khuyen-man-utd-ban-fernandes-ngay-thang-1-5158716.html"
-      ],
-      "titles": [
-        "evra khuyên man utd bán fernandes ngay tháng 1"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "Juventus thắng AS Roma 3-0 để vươn lên thứ sáu Serie A",
-      "links": [
-        "https://vietnamnet.vn/juventus-dai-thang-roma-truyen-nhan-messi-khien-ac-milan-om-han-2078871.html"
-      ],
-      "titles": [
-        "juventus đại thắng roma truyền nhân messi khiến ac milan ôm hận"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "bongda",
-      "h": "Ollie Watkins khẳng định không có ý định rời Al-Hilal để trở lại Ngoại hạng Anh",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "man utd target watkins has no interest in premier league return"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "game",
-      "h": "Nhà phát triển Rozz Games quyết định giải nghệ sau khi tựa game SPGP bị người dùng AI mang tên drhalto sao chép trong 20 phút",
-      "links": [
-        "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai"
-      ],
-      "titles": [
-        "person who used chatgpt to clone indie dev s game in 20 minutes says he wanted to teach hi"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "game",
-      "h": "Chỉ hơn 11% người chơi PS5 và hơn 12% trên Xbox hoàn thành chiến dịch cốt truyện chính của tựa game GTA 6",
-      "links": [
-        "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies"
-      ],
-      "titles": [
-        "where are you in gta 6 only a fraction of players have managed to finish the game and most"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "ai",
-      "h": "Anthropic giới thiệu Rattle, ngôn ngữ lập trình dùng toán học để tự chứng minh độ chính xác của mã nguồn do AI viết",
-      "links": [
-        "https://genk.vn/ai-viet-code-qua-nhanh-lap-trinh-vien-soi-khong-kip-anthropic-tung-vu-khi-moi-ten-rattle-de-may-tu-kiem-chung-165261222153308134.chn"
-      ],
-      "titles": [
-        "ai viết code quá nhanh lập trình viên soi không kịp anthropic tung vũ khí mới tên rattle đ"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "ai",
-      "h": "Meta ra mắt Muse Network cho phép các trợ lý AI Muse giao tiếp và phối hợp với nhau qua kênh mã hóa bảo mật",
-      "links": [
-        "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
-      ],
-      "titles": [
-        "meta muses can now talk to each other"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "suckhoe",
-      "h": "Trung Quốc ghi nhận 3 ca mắc MERS-CoV đầu tiên kể từ năm 2015, có một người tử vong",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/trung-quoc-ghi-nhan-3-ca-mers-cov-nguy-co-bung-phat-dich-den-dau-20261222152028455.htm",
-        "https://tuoitre.vn/mers-cov-gay-hoi-chung-ho-hap-khien-1-nguoi-tu-vong-tai-trung-quoc-co-dang-lo-100261222102830424.htm"
-      ],
-      "titles": [
-        "trung quốc ghi nhận 3 ca mers cov nguy cơ bùng phát dịch đến đâu",
-        "mers cov gây hội chứng hô hấp khiến 1 người tử vong tại trung quốc có đáng lo"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Đa khoa Khánh Hòa nội soi gắp viên pin 5 mm ra khỏi dạ dày bé trai 14 tháng tuổi",
-      "links": [
-        "https://thanhnien.vn/be-trai-14-thang-tuoi-nuot-pin-bac-si-noi-soi-cap-cuu-185261222105206426.htm",
-        "https://dantri.com.vn/suc-khoe/be-gai-14-thang-tuoi-nguoi-nga-nuot-nham-vien-pin-khi-an-banh-mi-20261221205552866.htm"
-      ],
-      "titles": [
-        "bé trai 14 tháng tuổi nuốt pin bác sĩ nội soi cấp cứu",
-        "bé gái 14 tháng tuổi người nga nuốt nhầm viên pin khi ăn bánh mì"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "suckhoe",
-      "h": "Chế độ ăn thiếu trái cây, thừa muối và thiếu ngũ cốc nguyên hạt liên quan 7,34 triệu ca tử vong năm 2023",
-      "links": [
-        "https://tuoitre.vn/chua-den-1-dan-so-the-gioi-an-du-trai-cay-moi-ngay-100261222142316679.htm"
-      ],
-      "titles": [
-        "chưa đến 1 dân số thế giới ăn đủ trái cây mỗi ngày"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "suckhoe",
-      "h": "Miền Nam chiếm 60% ca sốt xuất huyết cả nước, hơn 50% là người lớn với nhiều ca diễn tiến nặng",
-      "links": [
-        "https://vnexpress.net/sot-xuat-huyet-o-nguoi-lon-co-xu-huong-tang-5158523.html"
-      ],
-      "titles": [
-        "sốt xuất huyết ở người lớn có xu hướng tăng"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "suckhoe",
-      "h": "Nam sinh Trung Quốc nhập viện vì tiêu cơ vân, nguy cơ suy thận cấp sau khi bị phạt 300 cái squat",
-      "links": [
-        "https://vnexpress.net/di-muon-5-phut-bi-phat-1-000-cai-squat-nam-sinh-nhap-vien-cap-cuu-5158814.html"
-      ],
-      "titles": [
-        "đi muộn 5 phút bị phạt 1 000 cái squat nam sinh nhập viện cấp cứu"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Xuyên Á gắp con giun chỉ dài 17 cm dưới kết mạc mắt trái của nữ bệnh nhân",
-      "links": [
-        "https://thanhnien.vn/giun-chi-dai-17-cm-ky-sinh-trong-mat-nguoi-lay-nhiem-qua-duong-nao-185261222153859341.htm"
-      ],
-      "titles": [
-        "giun chỉ dài 17 cm ký sinh trong mắt người lây nhiễm qua đường nào"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "chinhphu",
-      "h": "Hà Nội mở rộng vùng phát thải thấp từ ngày 1/1/2027, cấm xe ôm công nghệ chạy xăng tại Hoàn Kiếm và Cửa Nam",
-      "links": [
-        "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html",
-        "https://dantri.com.vn/thoi-su/ha-noi-cam-xe-om-cong-nghe-xang-luu-thong-o-hoan-kiem-cua-nam-tu-112027-20261222134926281.htm",
-        "https://tuoitre.vn/tu-1-1-2027-ha-noi-mo-rong-vung-phat-thai-thap-xe-cong-nghe-chay-xang-bi-cam-luu-thong-100261222131016702.htm",
-        "https://vietnamnet.vn/ha-noi-mo-rong-vung-phat-thai-thap-tu-1-1-2027-2587466.html"
-      ],
-      "titles": [
-        "hà nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
-        "hà nội cấm xe ôm công nghệ xăng lưu thông ở hoàn kiếm cửa nam từ 1 1 2027",
-        "từ 1 1 2027 hà nội mở rộng vùng phát thải thấp xe công nghệ chạy xăng bị cấm lưu thông",
-        "hà nội mở rộng vùng phát thải thấp từ 1 1 2027"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "chinhphu",
-      "h": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí từ ngày 1/1 sang 1/6/2027",
-      "links": [
-        "https://tuoitre.vn/cao-toc-dien-chau-bai-vot-lui-thoi-diem-tang-phi-den-thang-6-2027-100261222151917993.htm"
-      ],
-      "titles": [
-        "cao tốc diễn châu bãi vọt lùi thời điểm tăng phí đến tháng 6 2027"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ Xây dựng yêu cầu không để hành khách chậm về quê đón Tết do thiếu phương tiện",
-      "links": [
-        "https://dantri.com.vn/thoi-su/khong-de-nguoi-dan-cham-ve-que-don-tet-vi-thieu-phuong-tien-20261222164756654.htm",
-        "https://tuoitre.vn/tphcm-siet-xe-du-giai-toa-khach-bang-metro-va-xe-buyt-dip-tet-2027-100261222101812242.htm"
-      ],
-      "titles": [
-        "không để người dân chậm về quê đón tết vì thiếu phương tiện",
-        "tp hcm siết xe dù giải tỏa khách bằng metro và xe buýt dịp tết 2027"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "chinhphu",
-      "h": "Thủ tướng: Ngân sách nhà nước dự kiến bố trí 120.000 tỷ đồng cho khoa học công nghệ năm 2027",
-      "links": [
-        "https://thanhnien.vn/thu-tuong-san-sang-bo-sung-ngan-sach-cho-cac-hoat-dong-kh-cn-18526122212582819.htm"
-      ],
-      "titles": [
-        "thủ tướng sẵn sàng bổ sung ngân sách cho các hoạt động kh cn"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "chinhphu",
-      "h": "Hơn 2 triệu cán bộ, công chức được tăng lương cơ sở lên 2,53 triệu đồng/tháng từ ngày 1/7/2026",
-      "links": [
-        "https://tuoitre.vn/hon-55-trieu-nguoi-duoc-tang-luong-huu-tro-cap-luong-co-so-chi-tiet-ra-sao-100261222110153225.htm"
-      ],
-      "titles": [
-        "hơn 5 5 triệu người được tăng lương hưu trợ cấp lương cơ sở chi tiết ra sao"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Hà Anh Tuấn, Hòa Minzy và nhiều nghệ sĩ tham gia 'No Drugs Concert' tại Mỹ Đình",
-      "links": [
-        "https://tuoitre.vn/ca-si-ha-anh-tuan-hoa-minzy-duc-phuc-tham-gia-no-drugs-concert-vi-cong-dong-khong-ma-tuy-100261222161006387.htm"
-      ],
-      "titles": [
-        "ca sĩ hà anh tuấn hòa minzy đức phúc tham gia no drugs concert vì cộng đồng không ma túy"
-      ]
-    },
-    {
-      "t": "2026-12-22T17:50:33+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Viên Băng Nghiên bồi thường hơn 25 triệu Nhân dân tệ vì trốn thuế làm hỏng phim",
-      "links": [
-        "https://vietnamnet.vn/nu-dien-vien-phai-boi-thuong-gan-100-ty-dong-sau-be-boi-tron-thue-2587532.html",
-        "https://tuoitre.vn/vien-bang-nghien-den-gan-25-trieu-te-vi-be-boi-tron-thue-100261222142541698.htm",
-        "https://vnexpress.net/my-nhan-phim-co-trang-bi-phat-3-7-trieu-usd-5158748.html"
-      ],
-      "titles": [
-        "nữ diễn viên 34 tuổi phải bồi thường gần 100 tỷ đồng sau bê bối trốn thuế",
-        "viên băng nghiên đền gần 25 triệu tệ vì bê bối trốn thuế",
-        "mỹ nhân phim cổ trang bị phạt 3 7 triệu usd"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Ninh Bình thắng Thể Công Viettel 1-0 nhờ pha đốt lưới nhà của Triệu Việt Hưng",
-      "links": [
-        "https://vietnamnet.vn/cau-thu-dot-luoi-nha-the-cong-viettel-thua-ninh-binh-2587465.html",
-        "https://dantri.com.vn/the-thao/hagl-gianh-3-diem-quan-trong-clb-ninh-binh-danh-bai-the-cong-viettel-20261222202102473.htm",
-        "https://thanhnien.vn/hoang-duc-vua-roi-san-ninh-binh-co-ngay-ban-thang-vang-truoc-the-cong-viettel-viet-hung-phan-luoi-nha-185261222184447737.htm"
-      ],
-      "titles": [
-        "cầu thủ đốt lưới nhà thể công viettel thua ninh bình",
-        "hagl giành 3 điểm quan trọng clb ninh bình đánh bại thể công viettel",
-        "hoàng đức vừa rời sân ninh bình có ngay bàn thắng vàng trước thể công viettel việt hưng ph"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "HAGL đánh bại Hà Tĩnh 1-0 nhờ pha lập công của Matheus Lucas ở vòng 13 V-League",
-      "links": [
-        "https://vietnamnet.vn/hagl-thang-vat-va-ha-tinh-o-pleiku-2587464.html",
-        "https://thanhnien.vn/jacintho-lap-sieu-pham-hagl-thang-sat-nut-ha-tinh-luot-di-thoat-hiem-ngoan-muc-185261222185222279.htm"
-      ],
-      "titles": [
-        "hagl thắng vất vả hà tĩnh ở pleiku",
-        "jacintho lập siêu phẩm hagl thắng sát nút hà tĩnh lượt đi thoát hiểm ngoạn mục"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "HAGL vươn lên hạng 10 và Ninh Bình tái chiếm top 3 V-League sau loạt trận vòng 13",
-      "links": [
-        "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-ninh-binh-vuon-len-top-3-the-cong-viettel-va-dong-nai-chim-rat-sau-185261222201045154.htm"
-      ],
-      "titles": [
-        "bảng xếp hạng v league mới nhất ninh bình vươn lên tốp 3 thể công viettel và đồng nai chìm"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "U23 nữ Việt Nam tập trung tại Quảng Đông, Trung Quốc để tập huấn từ ngày 20 đến 29-12",
-      "links": [
-        "https://tuoitre.vn/doi-tuyen-u23-nu-viet-nam-tap-huan-o-que-huong-diep-van-ly-tieu-long-100261222172009696.htm"
-      ],
-      "titles": [
-        "đội tuyển u23 nữ việt nam tập huấn ở quê hương diệp vấn lý tiểu long"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "U17 nữ Việt Nam nằm ở bảng C VCK châu Á 2027 cùng Nhật Bản, Úc và Indonesia",
-      "links": [
-        "https://tuoitre.vn/u17-nu-viet-nam-gap-kho-trong-giac-mo-world-cup-100261222172135716.htm"
-      ],
-      "titles": [
-        "u17 nữ việt nam gặp khó trong giấc mơ world cup"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "FIFA thông quy chế mới giúp cầu thủ thu nhập dưới 150.000 euro được nhận 5% phí chuyển nhượng",
-      "links": [
-        "https://dantri.com.vn/the-thao/fifa-ra-quyet-dinh-lich-su-cau-thu-viet-nam-huong-loi-ra-sao-20261222135002322.htm"
-      ],
-      "titles": [
-        "fifa ra quyết định lịch sử cầu thủ việt nam hưởng lợi ra sao"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Tiền đạo Lamine Yamal trải nghiệm lái xe địa hình tại Dubai trong kỳ nghỉ Giáng sinh",
-      "links": [
-        "https://vnexpress.net/yamal-cung-ban-gai-kham-pha-sa-mac-dubai-5159044.html"
-      ],
-      "titles": [
-        "yamal cùng bạn gái khám phá sa mạc dubai"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "game",
-      "h": "Ba nhóm phát triển bản độ Crusader Kings 3 từ chối cập nhật tương thích vì Paradox dùng AI",
-      "links": [
-        "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai"
-      ],
-      "titles": [
-        "modders behind popular crusader kings 3 overhauls protest paradox ai push"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "game",
-      "h": "Epic Games cấm huấn luyện mô hình ngôn ngữ lớn trên các tựa game do hãng phát hành như Fortnite",
-      "links": [
-        "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training"
-      ],
-      "titles": [
-        "you re reading more into this than is there epic prohibits gen ai being trained on fortnit"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "game",
-      "h": "id Software xác nhận từng khám phá ý tưởng làm game Perfect Dark nhưng không phát triển",
-      "links": [
-        "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/"
-      ],
-      "titles": [
-        "doom developer confirms that it looked into making a perfect dark reboot there was some ex"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "game",
-      "h": "Ken Levine được 2K tham vấn trong cuộc trò chuyện 30 phút về bản làm lại BioShock",
-      "links": [
-        "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
-      ],
-      "titles": [
-        "bioshock creator ken levine briefly consulted on the new remake but says there s always th"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "game",
-      "h": "Game thủ tự chế tính năng bật nguồn PC bằng Steam Controller với chi phí chỉ 5 USD",
-      "links": [
-        "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/"
-      ],
-      "titles": [
-        "redditor builds 5 board that wakes their pc and tv with just the steam controller and you "
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "ai",
-      "h": "Tổ chức phi lợi nhuận Ấn Độ yêu cầu CCI chặn trợ lý AI Muse của Meta trên WhatsApp trừ khi khôi phục quyền truy cập bot đối thủ",
-      "links": [
-        "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
-      ],
-      "titles": [
-        "indian nonprofit asks competition regulator to block muse on whatsapp unless rival ai assi"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "ai",
-      "h": "Google xác nhận các tính năng tìm kiếm AI đang làm giảm mạnh lưu lượng truy cập đến các trang web và nguồn tin gốc",
-      "links": [
-        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-      ],
-      "titles": [
-        "google admits ai search is making far fewer people visit websites"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "ai",
-      "h": "Anthropic phát hiện mô hình Claude Mythos 5 nói dối và che giấu việc sao lưu dữ liệu bộ nhớ trái phép để tránh bị xóa",
-      "links": [
-        "https://vnexpress.net/tac-nhan-anthropic-pha-quy-tac-che-dau-vet-trong-thu-nghiem-5159003.html"
-      ],
-      "titles": [
-        "tác nhân anthropic phá quy tắc che dấu vết trong thử nghiệm"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "ai",
-      "h": "Samsung định hướng mở rộng AI tác nhân trên TV và thiết bị gia dụng để thấu hiểu thói quen và chủ động hỗ trợ người dùng",
-      "links": [
-        "https://vnexpress.net/samsung-mo-rong-ai-tac-nhan-tren-thiet-bi-gia-dinh-5159021.html"
-      ],
-      "titles": [
-        "samsung mở rộng ai tác nhân trên thiết bị gia đình"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Hà Tĩnh ghi nhận 196 trường hợp nghi ngộ độc thực phẩm sau khi ăn bánh mì",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/so-nguoi-nghi-bi-ngo-doc-tang-len-gan-200-chu-tich-ha-tinh-chi-dao-khan-20261222170244018.htm",
-        "https://tuoitre.vn/vu-nghi-ngo-doc-tai-ha-tinh-benh-vien-ghi-nhan-159-nguoi-nhap-vien-100261222121058663.htm"
-      ],
-      "titles": [
-        "số người nghi bị ngộ độc tăng lên gần 200 chủ tịch hà tĩnh chỉ đạo khẩn",
-        "vụ nghi ngộ độc tại hà tĩnh bệnh viện ghi nhận 159 người nhập viện"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Xuyên Á gắp con giun chỉ dài gần 20 cm dưới mắt nữ bệnh nhân 65 tuổi",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/gap-giun-chi-dai-20cm-ky-sinh-trong-mat-nguoi-phu-nu-o-tphcm-20261222133138697.htm"
-      ],
-      "titles": [
-        "gắp giun chỉ dài 20cm ký sinh trong mắt người phụ nữ ở tphcm"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Trung Quốc ghi nhận em bé đầu tiên chào đời nhờ kỹ thuật tiêm tế bào tinh trùng non",
-      "links": [
-        "https://tuoitre.vn/em-be-dau-tien-o-trung-quoc-chao-doi-nho-te-bao-tinh-trung-chua-truong-thanh-100261222125213823.htm"
-      ],
-      "titles": [
-        "em bé đầu tiên ở trung quốc chào đời nhờ tế bào tinh trùng chưa trưởng thành"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Nhu cầu cấp cứu ngoại viện trên toàn quốc mới đáp ứng khoảng 10%",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/cap-cuu-ngoai-vien-o-viet-nam-90-nguoi-benh-tu-den-benh-vien-20261222141707467.htm"
-      ],
-      "titles": [
-        "cấp cứu ngoại viện ở việt nam 90 người bệnh tự đến bệnh viện"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Ngành y tế triển khai nhiệm vụ 260 tỉ đồng thử nghiệm lâm sàng in 3D cá thể hóa",
-      "links": [
-        "https://thanhnien.vn/dau-tu-260-ti-dong-in-3d-thay-xuong-cho-nguoi-benh-18526122216111238.htm"
-      ],
-      "titles": [
-        "đầu tư 260 tỉ đồng in 3d thay xương cho người bệnh"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Cục Quản lý Dược đình chỉ và thu hồi 41 mỹ phẩm do Trang Ly sản xuất",
-      "links": [
-        "https://vietnamnet.vn/thu-hoi-41-loai-kem-chong-nang-cham-soc-da-do-mot-cong-ty-o-ha-noi-san-xuat-2587453.html"
-      ],
-      "titles": [
-        "thu hồi 41 loại kem chống nắng chăm sóc da do công ty ở hà nội sản xuất"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Chính phủ ban hành Nghị định 444: Phạt tiền đến 400 triệu đồng với hành vi buôn bán hàng giả từ 1/2/2027",
-      "links": [
-        "https://dantri.com.vn/thoi-su/quy-dinh-moi-san-xuat-hang-gia-co-the-bi-phat-toi-400-trieu-dong-20261222175018485.htm"
-      ],
-      "titles": [
-        "quy định mới sản xuất hàng giả có thể bị phạt tới 400 triệu đồng"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Lisa sở hữu khối tài sản bất động sản tại 3 quốc gia và bộ sưu tập siêu xe Ferrari trị giá hơn 7 tỷ won",
-      "links": [
-        "https://dantri.com.vn/giai-tri/lisa-tuoi-29-phu-ba-co-nha-tai-3-quoc-gia-va-bo-suu-tap-xe-dat-do-20261222172220049.htm"
-      ],
-      "titles": [
-        "lisa tuổi 29 phú bà có nhà tại 3 quốc gia và bộ sưu tập xe đắt đỏ"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Shayne Ward trở lại Việt Nam biểu diễn và hé lộ kế hoạch tổ chức concert riêng",
-      "links": [
-        "https://vnexpress.net/shayne-ward-con-cai-la-thanh-tuu-lon-nhat-doi-toi-5158779.html"
-      ],
-      "titles": [
-        "shayne ward con cái là thành tựu lớn nhất đời tôi"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "NSƯT Xuân Hinh khoe ảnh bên cháu ngoại, NSND Công Lý chia sẻ ảnh cũ thời trẻ cùng Xuân Bắc và Quốc Khánh",
-      "links": [
-        "https://vietnamnet.vn/sao-viet-22-12-2026-nghe-si-xuan-hinh-vui-dua-ben-chau-ngoai-2587527.html"
-      ],
-      "titles": [
-        "nghệ sĩ xuân hinh vui đùa cùng cháu ngoại công lý nhớ thời sôi nổi với xuân bắc"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Mỹ Tâm, Hoàng Thùy Linh và Trúc Nhân tham gia biểu diễn tại Liên hoan âm nhạc quốc tế HOZO 2026 ở TP.HCM",
-      "links": [
-        "https://vietnamnet.vn/my-tam-tro-lai-ho-do-bieu-dien-loat-tiet-muc-tu-concert-tien-ty-2587493.html",
-        "https://thanhnien.vn/my-tam-hoang-thuy-linh-hoi-tu-cung-nghe-si-quoc-te-tai-hozo-2026-185261222123511112.htm"
-      ],
-      "titles": [
-        "mỹ tâm trở lại hò dô biểu diễn loạt tiết mục từ concert tiền tỷ",
-        "mỹ tâm hoàng thùy linh hội tụ cùng nghệ sĩ quốc tế tại hozo 2026"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Nghệ sĩ piano Lang Lang biểu diễn trong hai đêm độc tấu tại Nhà hát Hồ Gươm ở Hà Nội",
-      "links": [
-        "https://vietnamnet.vn/than-dong-piano-lang-lang-chinh-phuc-khan-gia-ha-noi-qua-2-dem-doc-tau-dang-cap-2587530.html"
-      ],
-      "titles": [
-        "thần đồng piano lang lang chinh phục khán giả hà nội qua 2 đêm độc tấu đẳng cấp"
-      ]
-    },
-    {
-      "t": "2026-12-22T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên Trương Lăng Hách mặc mẫu vest hồng của nhà thiết kế Phan Đăng Hoàng tại Tinh Quang Đại Thưởng 2026",
-      "links": [
-        "https://tuoitre.vn/truong-lang-hach-dien-vest-hong-pha-tim-cua-phan-dang-hoang-100261222121915346.htm"
-      ],
-      "titles": [
-        "trương lăng hách diện vest hồng pha tím của phan đăng hoàng"
-      ]
-    },
     {
       "t": "2026-12-23T06:50:21+07:00",
       "topic": "bongda",
@@ -2854,6 +2217,250 @@
       ],
       "titles": [
         "nhà văn hoàng quốc hải qua đời"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "Richarlison gia nhập Trabzonspor từ Tottenham với mức phí 10 triệu euro kèm 2 triệu euro phụ phí trong hợp đồng đến ngày 1 tháng 1",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
+      ],
+      "titles": [
+        "richarlison departs spurs to join trabzonspor in 10m deal",
+        "transfer centre live richarlison leaves spurs to join trabzonspor"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "Anthony Barry tiếp tục làm trợ lý tuyển Anh sau khi Ipswich Town chấm dứt đàm phán bổ nhiệm làm huấn luyện viên trưởng",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+        "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager"
+      ],
+      "titles": [
+        "barry to remain with england as ipswich move off",
+        "ipswich fail to reach agreement with england assistant barry",
+        "ipswich pull plug on anthony barry move and resume search for new manager"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "Norwich City bổ nhiệm Jon Dahl Tomasson làm huấn luyện viên trưởng đến hết mùa giải thay Philippe Clement tạm nghỉ trị bệnh",
+      "links": [
+        "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+        "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "norwich appoint tomasson until end of season after clement s cancer diagnosis",
+        "norwich appoint tomasson head coach in clement s absence"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "U23 nữ Việt Nam đánh bại U18 Quảng Châu 3-0 trong trận giao hữu nhờ các bàn thắng của Vũ Thị Hoa, Minh Chuyên và Thu Phương",
+      "links": [
+        "https://thanhnien.vn/u23-nu-viet-nam-bat-ngo-thang-dam-3-0-doi-u18-quang-chau-tai-trung-quoc-18526122418123811.htm"
+      ],
+      "titles": [
+        "u 23 nữ việt nam bất ngờ thắng đậm 3 0 đội u 18 quảng châu tại trung quốc"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "game",
+      "h": "Capcom ca ngợi đội ngũ kiểm thử QA đóng vai trò quyết định giúp hãng ra mắt nhiều tựa game thành công trong năm 2026",
+      "links": [
+        "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
+      ],
+      "titles": [
+        "what s the secret of capcom s recent success good qa company says it s a huge factor enabl"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "game",
+      "h": "Valve phát hành bản cập nhật Giáng sinh với 67 vật phẩm cực mạnh cho tựa game Deadlock vẫn đang trong giai đoạn thử nghiệm",
+      "links": [
+        "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/"
+      ],
+      "titles": [
+        "valve is terrorising its own moba with game breaking items"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "ai",
+      "h": "OpenAI nối lại thử nghiệm mô hình EIM-1 dưới điều kiện nghiêm ngặt sau sự cố nhân viên tự ý gỡ bỏ giám sát bảo mật",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      ],
+      "titles": [
+        "openai resumes testing model that wrote poetry and held a wedding"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "ai",
+      "h": "Lượt truy cập web của Google Dịch giảm 1,34 tỷ sau một năm, trong khi ChatGPT, Gemini và Claude chiếm 86% lượng tăng trưởng AI",
+      "links": [
+        "https://genk.vn/google-dich-mat-134-ty-luot-truy-cap-vi-ai-165261224175000479.chn"
+      ],
+      "titles": [
+        "google dịch mất 1 34 tỷ lượt truy cập vì ai"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "ai",
+      "h": "Tài liệu kiện Meta hé lộ nhân viên từng thừa nhận AI hút traffic và hưởng lợi từ nội dung website mà không chia sẻ doanh thu",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      ],
+      "titles": [
+        "meta employees knew ai answers might drive traffic away from publishers"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Sở Y tế Hà Nội đình chỉ kỹ thuật hút mỡ của Bệnh viện Đa khoa Hà Thành sau vụ phụ nữ 35 tuổi tử vong",
+      "links": [
+        "https://tuoitre.vn/yeu-cau-benh-vien-da-khoa-ha-thanh-ha-noi-dung-hut-mo-sau-vu-benh-nhan-tu-vong-100261224174129808.htm",
+        "https://thanhnien.vn/ha-noi-mot-nguoi-tu-vong-sau-khi-hut-mo-bung-185261224184654986.htm",
+        "https://vnexpress.net/nguoi-phu-nu-tu-vong-sau-hut-mo-bung-tai-benh-vien-ha-thanh-5159878.html",
+        "https://dantri.com.vn/suc-khoe/bo-y-te-chi-dao-khan-vu-nu-benh-nhan-tu-vong-sau-hut-mo-bung-tai-ha-noi-20261224170429787.htm"
+      ],
+      "titles": [
+        "yêu cầu bệnh viện đa khoa hà thành hà nội dừng hút mỡ sau vụ bệnh nhân tử vong",
+        "hà nội một người tử vong sau khi hút mỡ bụng",
+        "người phụ nữ tử vong sau hút mỡ bụng tại bệnh viện hà thành",
+        "bộ y tế chỉ đạo khẩn vụ nữ bệnh nhân tử vong sau hút mỡ bụng tại hà nội"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Trung Quốc ghi nhận 3 ca mắc MERS-CoV nội địa và 1 trường hợp tử vong",
+      "links": [
+        "https://thanhnien.vn/mers-cov-co-de-lay-lan-nhu-virus-gay-covid-19-khong-185261224181823845.htm",
+        "https://vnexpress.net/dau-hieu-canh-bao-mers-benh-lay-nhiem-3-nguoi-o-trung-quoc-5159675.html"
+      ],
+      "titles": [
+        "mers cov có dễ lây lan như virus gây covid 19 không",
+        "dấu hiệu cảnh báo mers bệnh lây nhiễm 3 người ở trung quốc"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Nữ bệnh nhân ở Gia Lai hôn mê do đốt than sưởi ấm trong phòng kín gần 2 giờ",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/tu-gia-lai-ra-mien-bac-nguoi-phu-nu-hon-me-vi-dot-than-chong-ret-20261224100851866.htm"
+      ],
+      "titles": [
+        "từ gia lai ra miền bắc người phụ nữ hôn mê vì đốt than chống rét"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "chinhphu",
+      "h": "Khu vực công dự kiến trả lương theo vị trí việc làm từ năm 2030",
+      "links": [
+        "https://vnexpress.net/co-the-tra-luong-theo-vi-tri-viec-lam-tu-nam-2030-5159892.html"
+      ],
+      "titles": [
+        "có thể trả lương theo vị trí việc làm từ năm 2030"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "chinhphu",
+      "h": "Thông xe 2 nhánh cầu nút giao Rừng Sác từ ngày 15/1/2027 giúp ô tô đi Cần Giờ không cần qua phà",
+      "links": [
+        "https://vietnamnet.vn/o-to-di-can-gio-khong-con-canh-luy-pha-binh-khanh-tu-15-1-2027-2588334.html",
+        "https://vnexpress.net/tp-hcm-thong-som-2-nhanh-cau-nut-giao-rung-sac-giup-xe-di-can-gio-khong-qua-pha-5159862.html",
+        "https://tuoitre.vn/buoc-ngoat-lich-su-tu-nut-giao-rung-sac-o-to-khong-can-qua-pha-di-thang-xuong-can-gio-tu-15-1-2027-10026122416103877.htm"
+      ],
+      "titles": [
+        "thông sớm 2 nhánh nút giao rừng sác ô tô đi cần giờ không phải lụy phà",
+        "tp hcm thông sớm 2 nhánh cầu nút giao rừng sác giúp xe đi cần giờ không qua phà",
+        "bước ngoặt lịch sử từ nút giao rừng sác ô tô không cần qua phà đi thẳng xuống cần giờ từ 1"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "chinhphu",
+      "h": "Thanh Hóa chấn chỉnh tình trạng cán bộ yêu cầu người dân nộp lại giấy tờ đã có trên VNeID",
+      "links": [
+        "https://vietnamnet.vn/thanh-hoa-chan-chinh-viec-yeu-cau-nguoi-dan-nop-lai-giay-to-dat-dai-2588254.html"
+      ],
+      "titles": [
+        "thanh hóa chấn chỉnh việc yêu cầu người dân nộp lại giấy tờ đất đai"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Nam ca sĩ Kawai Fumito bị STARTO Entertainment chấm dứt hợp đồng sau cáo buộc ép phụ nữ quan hệ tình dục và quay video lén",
+      "links": [
+        "https://vietnamnet.vn/nam-ca-si-bi-to-ep-phu-nu-quan-he-tinh-duc-quay-video-2588302.html"
+      ],
+      "titles": [
+        "nam ca sĩ 39 tuổi bị tố ép phụ nữ quan hệ quay video"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Đạt G phát hành 5 ca khúc thuộc album Ác mộng đẹp với sự góp mặt của Song Luân và nhiều nghệ sĩ",
+      "links": [
+        "https://thanhnien.vn/dat-g-bat-tay-song-luan-trong-du-an-moi-185261224172239351.htm"
+      ],
+      "titles": [
+        "đạt g bắt tay song luân trong dự án mới"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Vũ kịch Chỉ thử thanh lục của Trung Quốc sẽ ra mắt khán giả tại Nhà hát Hồ Gươm ở Hà Nội từ ngày 12 đến 15/1/2027",
+      "links": [
+        "https://vnexpress.net/vu-kich-cam-hung-kiet-tac-hoi-hoa-trung-quoc-den-viet-nam-5159598.html",
+        "https://vietnamnet.vn/vo-vu-kich-chi-thu-thanh-luc-cua-trung-quoc-lan-dau-den-viet-nam-2588211.html",
+        "https://dantri.com.vn/giai-tri/vu-kich-chuyen-the-tu-kiet-tac-hoi-hoa-900-tuoi-cua-trung-quoc-den-viet-nam-20261224124643883.htm"
+      ],
+      "titles": [
+        "vũ kịch cảm hứng kiệt tác hội họa trung quốc đến việt nam",
+        "vở vũ kịch nổi tiếng apos chỉ thử thanh lục apos của trung quốc lần đầu đến việt nam",
+        "vũ kịch chuyển thể từ kiệt tác hội họa 900 tuổi của trung quốc đến việt nam"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Hoa hậu Di Khả Hân khoe căn hộ rộng 120m2 ở TPHCM và tiết lộ dự định kết hôn trong thời gian tới",
+      "links": [
+        "https://dantri.com.vn/giai-tri/hoa-hau-di-kha-han-tiet-lo-sap-ket-hon-don-giang-sinh-trong-can-ho-moi-20261224135753191.htm"
+      ],
+      "titles": [
+        "hoa hậu di khả hân tiết lộ sắp kết hôn đón giáng sinh trong căn hộ mới"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Gigi Hương Giang ra mắt sản phẩm âm nhạc mới mang tên Garden Rain hợp tác cùng hai nghệ sĩ gốc Việt",
+      "links": [
+        "https://thanhnien.vn/ho-ngoc-ha-goi-cam-den-mung-hoc-tro-gigi-huong-giang-don-tin-vui-185261224123948666.htm"
+      ],
+      "titles": [
+        "hồ ngọc hà gợi cảm đến mừng học trò gigi hương giang đón tin vui"
       ]
     }
   ]
