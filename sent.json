@@ -1,257 +1,13 @@
 {
   "slots": [
-    "2026-12-24T20:50:00+07:00",
     "2026-12-25T06:50:00+07:00",
     "2026-12-25T11:50:00+07:00",
     "2026-12-25T20:50:00+07:00",
     "2026-12-26T11:50:00+07:00",
-    "2026-12-26T17:50:00+07:00"
+    "2026-12-26T17:50:00+07:00",
+    "2026-12-26T20:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Richarlison gia nhập Trabzonspor từ Tottenham với mức phí 10 triệu euro kèm 2 triệu euro phụ phí trong hợp đồng đến ngày 1 tháng 1",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-        "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
-      ],
-      "titles": [
-        "richarlison departs spurs to join trabzonspor in 10m deal",
-        "transfer centre live richarlison leaves spurs to join trabzonspor"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Anthony Barry tiếp tục làm trợ lý tuyển Anh sau khi Ipswich Town chấm dứt đàm phán bổ nhiệm làm huấn luyện viên trưởng",
-      "links": [
-        "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-        "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-        "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager"
-      ],
-      "titles": [
-        "barry to remain with england as ipswich move off",
-        "ipswich fail to reach agreement with england assistant barry",
-        "ipswich pull plug on anthony barry move and resume search for new manager"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Norwich City bổ nhiệm Jon Dahl Tomasson làm huấn luyện viên trưởng đến hết mùa giải thay Philippe Clement tạm nghỉ trị bệnh",
-      "links": [
-        "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-        "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "norwich appoint tomasson until end of season after clement s cancer diagnosis",
-        "norwich appoint tomasson head coach in clement s absence"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "U23 nữ Việt Nam đánh bại U18 Quảng Châu 3-0 trong trận giao hữu nhờ các bàn thắng của Vũ Thị Hoa, Minh Chuyên và Thu Phương",
-      "links": [
-        "https://thanhnien.vn/u23-nu-viet-nam-bat-ngo-thang-dam-3-0-doi-u18-quang-chau-tai-trung-quoc-18526122418123811.htm"
-      ],
-      "titles": [
-        "u 23 nữ việt nam bất ngờ thắng đậm 3 0 đội u 18 quảng châu tại trung quốc"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "game",
-      "h": "Capcom ca ngợi đội ngũ kiểm thử QA đóng vai trò quyết định giúp hãng ra mắt nhiều tựa game thành công trong năm 2026",
-      "links": [
-        "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
-      ],
-      "titles": [
-        "what s the secret of capcom s recent success good qa company says it s a huge factor enabl"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "game",
-      "h": "Valve phát hành bản cập nhật Giáng sinh với 67 vật phẩm cực mạnh cho tựa game Deadlock vẫn đang trong giai đoạn thử nghiệm",
-      "links": [
-        "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/"
-      ],
-      "titles": [
-        "valve is terrorising its own moba with game breaking items"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "ai",
-      "h": "OpenAI nối lại thử nghiệm mô hình EIM-1 dưới điều kiện nghiêm ngặt sau sự cố nhân viên tự ý gỡ bỏ giám sát bảo mật",
-      "links": [
-        "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-      ],
-      "titles": [
-        "openai resumes testing model that wrote poetry and held a wedding"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "ai",
-      "h": "Lượt truy cập web của Google Dịch giảm 1,34 tỷ sau một năm, trong khi ChatGPT, Gemini và Claude chiếm 86% lượng tăng trưởng AI",
-      "links": [
-        "https://genk.vn/google-dich-mat-134-ty-luot-truy-cap-vi-ai-165261224175000479.chn"
-      ],
-      "titles": [
-        "google dịch mất 1 34 tỷ lượt truy cập vì ai"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "ai",
-      "h": "Tài liệu kiện Meta hé lộ nhân viên từng thừa nhận AI hút traffic và hưởng lợi từ nội dung website mà không chia sẻ doanh thu",
-      "links": [
-        "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-      ],
-      "titles": [
-        "meta employees knew ai answers might drive traffic away from publishers"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Sở Y tế Hà Nội đình chỉ kỹ thuật hút mỡ của Bệnh viện Đa khoa Hà Thành sau vụ phụ nữ 35 tuổi tử vong",
-      "links": [
-        "https://tuoitre.vn/yeu-cau-benh-vien-da-khoa-ha-thanh-ha-noi-dung-hut-mo-sau-vu-benh-nhan-tu-vong-100261224174129808.htm",
-        "https://thanhnien.vn/ha-noi-mot-nguoi-tu-vong-sau-khi-hut-mo-bung-185261224184654986.htm",
-        "https://vnexpress.net/nguoi-phu-nu-tu-vong-sau-hut-mo-bung-tai-benh-vien-ha-thanh-5159878.html",
-        "https://dantri.com.vn/suc-khoe/bo-y-te-chi-dao-khan-vu-nu-benh-nhan-tu-vong-sau-hut-mo-bung-tai-ha-noi-20261224170429787.htm"
-      ],
-      "titles": [
-        "yêu cầu bệnh viện đa khoa hà thành hà nội dừng hút mỡ sau vụ bệnh nhân tử vong",
-        "hà nội một người tử vong sau khi hút mỡ bụng",
-        "người phụ nữ tử vong sau hút mỡ bụng tại bệnh viện hà thành",
-        "bộ y tế chỉ đạo khẩn vụ nữ bệnh nhân tử vong sau hút mỡ bụng tại hà nội"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Trung Quốc ghi nhận 3 ca mắc MERS-CoV nội địa và 1 trường hợp tử vong",
-      "links": [
-        "https://thanhnien.vn/mers-cov-co-de-lay-lan-nhu-virus-gay-covid-19-khong-185261224181823845.htm",
-        "https://vnexpress.net/dau-hieu-canh-bao-mers-benh-lay-nhiem-3-nguoi-o-trung-quoc-5159675.html"
-      ],
-      "titles": [
-        "mers cov có dễ lây lan như virus gây covid 19 không",
-        "dấu hiệu cảnh báo mers bệnh lây nhiễm 3 người ở trung quốc"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Nữ bệnh nhân ở Gia Lai hôn mê do đốt than sưởi ấm trong phòng kín gần 2 giờ",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/tu-gia-lai-ra-mien-bac-nguoi-phu-nu-hon-me-vi-dot-than-chong-ret-20261224100851866.htm"
-      ],
-      "titles": [
-        "từ gia lai ra miền bắc người phụ nữ hôn mê vì đốt than chống rét"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Khu vực công dự kiến trả lương theo vị trí việc làm từ năm 2030",
-      "links": [
-        "https://vnexpress.net/co-the-tra-luong-theo-vi-tri-viec-lam-tu-nam-2030-5159892.html"
-      ],
-      "titles": [
-        "có thể trả lương theo vị trí việc làm từ năm 2030"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Thông xe 2 nhánh cầu nút giao Rừng Sác từ ngày 15/1/2027 giúp ô tô đi Cần Giờ không cần qua phà",
-      "links": [
-        "https://vietnamnet.vn/o-to-di-can-gio-khong-con-canh-luy-pha-binh-khanh-tu-15-1-2027-2588334.html",
-        "https://vnexpress.net/tp-hcm-thong-som-2-nhanh-cau-nut-giao-rung-sac-giup-xe-di-can-gio-khong-qua-pha-5159862.html",
-        "https://tuoitre.vn/buoc-ngoat-lich-su-tu-nut-giao-rung-sac-o-to-khong-can-qua-pha-di-thang-xuong-can-gio-tu-15-1-2027-10026122416103877.htm"
-      ],
-      "titles": [
-        "thông sớm 2 nhánh nút giao rừng sác ô tô đi cần giờ không phải lụy phà",
-        "tp hcm thông sớm 2 nhánh cầu nút giao rừng sác giúp xe đi cần giờ không qua phà",
-        "bước ngoặt lịch sử từ nút giao rừng sác ô tô không cần qua phà đi thẳng xuống cần giờ từ 1"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Thanh Hóa chấn chỉnh tình trạng cán bộ yêu cầu người dân nộp lại giấy tờ đã có trên VNeID",
-      "links": [
-        "https://vietnamnet.vn/thanh-hoa-chan-chinh-viec-yeu-cau-nguoi-dan-nop-lai-giay-to-dat-dai-2588254.html"
-      ],
-      "titles": [
-        "thanh hóa chấn chỉnh việc yêu cầu người dân nộp lại giấy tờ đất đai"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Nam ca sĩ Kawai Fumito bị STARTO Entertainment chấm dứt hợp đồng sau cáo buộc ép phụ nữ quan hệ tình dục và quay video lén",
-      "links": [
-        "https://vietnamnet.vn/nam-ca-si-bi-to-ep-phu-nu-quan-he-tinh-duc-quay-video-2588302.html"
-      ],
-      "titles": [
-        "nam ca sĩ 39 tuổi bị tố ép phụ nữ quan hệ quay video"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Đạt G phát hành 5 ca khúc thuộc album Ác mộng đẹp với sự góp mặt của Song Luân và nhiều nghệ sĩ",
-      "links": [
-        "https://thanhnien.vn/dat-g-bat-tay-song-luan-trong-du-an-moi-185261224172239351.htm"
-      ],
-      "titles": [
-        "đạt g bắt tay song luân trong dự án mới"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Vũ kịch Chỉ thử thanh lục của Trung Quốc sẽ ra mắt khán giả tại Nhà hát Hồ Gươm ở Hà Nội từ ngày 12 đến 15/1/2027",
-      "links": [
-        "https://vnexpress.net/vu-kich-cam-hung-kiet-tac-hoi-hoa-trung-quoc-den-viet-nam-5159598.html",
-        "https://vietnamnet.vn/vo-vu-kich-chi-thu-thanh-luc-cua-trung-quoc-lan-dau-den-viet-nam-2588211.html",
-        "https://dantri.com.vn/giai-tri/vu-kich-chuyen-the-tu-kiet-tac-hoi-hoa-900-tuoi-cua-trung-quoc-den-viet-nam-20261224124643883.htm"
-      ],
-      "titles": [
-        "vũ kịch cảm hứng kiệt tác hội họa trung quốc đến việt nam",
-        "vở vũ kịch nổi tiếng apos chỉ thử thanh lục apos của trung quốc lần đầu đến việt nam",
-        "vũ kịch chuyển thể từ kiệt tác hội họa 900 tuổi của trung quốc đến việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Hoa hậu Di Khả Hân khoe căn hộ rộng 120m2 ở TPHCM và tiết lộ dự định kết hôn trong thời gian tới",
-      "links": [
-        "https://dantri.com.vn/giai-tri/hoa-hau-di-kha-han-tiet-lo-sap-ket-hon-don-giang-sinh-trong-can-ho-moi-20261224135753191.htm"
-      ],
-      "titles": [
-        "hoa hậu di khả hân tiết lộ sắp kết hôn đón giáng sinh trong căn hộ mới"
-      ]
-    },
-    {
-      "t": "2026-12-24T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Gigi Hương Giang ra mắt sản phẩm âm nhạc mới mang tên Garden Rain hợp tác cùng hai nghệ sĩ gốc Việt",
-      "links": [
-        "https://thanhnien.vn/ho-ngoc-ha-goi-cam-den-mung-hoc-tro-gigi-huong-giang-don-tin-vui-185261224123948666.htm"
-      ],
-      "titles": [
-        "hồ ngọc hà gợi cảm đến mừng học trò gigi hương giang đón tin vui"
-      ]
-    },
     {
       "t": "2026-12-25T06:50:21+07:00",
       "topic": "bongda",
@@ -1860,6 +1616,142 @@
       ],
       "titles": [
         "hoàng tử tình ca quang dũng trở lại sân khấu với phong độ tuổi 50"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "SLNA giành ngôi Á quân giải U16 Quốc gia 2026 sau trận hòa CAND ở lượt cuối",
+      "links": [
+        "https://vietnamnet.vn/cam-hoa-cand-slna-gianh-a-quan-giai-lua-tuoi-16-quoc-gia-2588746.html",
+        "https://thanhnien.vn/doi-cong-an-nhan-dan-dang-quang-giai-bong-da-lua-tuoi-16-quoc-gia-truong-tuoi-cup-2026-185261226195456244.htm"
+      ],
+      "titles": [
+        "cầm hoà cand slna giành á quân giải lứa tuổi 16 quốc gia",
+        "đội công an nhân dân đăng quang giải bóng đá lứa tuổi 16 quốc gia trường tươi cup 2026"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "Chưa có quyết định chính thức đổi tên sân Mỹ Đình thành sân Thể Công Viettel",
+      "links": [
+        "https://tuoitre.vn/chua-co-quyet-dinh-chinh-thuc-ve-viec-doi-ten-san-my-dinh-100261226142741928.htm"
+      ],
+      "titles": [
+        "chưa có quyết định chính thức về việc đổi tên sân mỹ đình"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "Tuyển Việt Nam sẽ đá vòng loại thứ hai World Cup 2030 khởi tranh từ ngày 30/9/2027",
+      "links": [
+        "https://thanhnien.vn/doi-tuyen-viet-nam-da-vong-loai-world-cup-tren-san-my-dinh-moi-doi-ten-hay-san-viet-tri-185261226130458529.htm"
+      ],
+      "titles": [
+        "đội tuyển việt nam đá vòng loại world cup trên sân mỹ đình hay sân việt trì"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "bongda",
+      "h": "U18 Fujieda MYFC hòa U18 Hà Nội 2-2 kết thúc chuyến du đấu giao hữu tại Việt Nam",
+      "links": [
+        "https://vietnamnet.vn/doi-bong-tre-nhat-ban-du-dau-tai-viet-nam-2588179.html"
+      ],
+      "titles": [
+        "đội bóng trẻ nhật bản du đấu tại việt nam"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "game",
+      "h": "Máy chơi game cầm tay Acer Predator Atlas 8 giành giải thưởng thiết bị chơi game tốt nhất năm 2026 nhờ giá rẻ",
+      "links": [
+        "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/"
+      ],
+      "titles": [
+        "pc gamer hardware awards the best gaming handheld of 2026 is the acer predator atlas 8"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "suckhoe",
+      "h": "Hợp chất từ vỏ cây giặt đồ ở Chile giúp tăng đáp ứng miễn dịch vaccine",
+      "links": [
+        "https://vnexpress.net/loai-cay-dung-de-giat-giu-duoc-dua-vao-vaccine-nhu-the-nao-5159231.html"
+      ],
+      "titles": [
+        "loài cây dùng để giặt giũ được đưa vào vaccine như thế nào"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "chinhphu",
+      "h": "Thủ tướng yêu cầu chi trả gộp lương hưu tháng 1 và 2 vào kỳ chi trả tháng 1/2027",
+      "links": [
+        "https://vnexpress.net/tra-gop-hai-thang-luong-huu-truoc-tet-dinh-mui-5160570.html",
+        "https://tuoitre.vn/thu-tuong-yeu-cau-chi-tra-gop-2-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-dip-tet-2027-100261226183621134.htm"
+      ],
+      "titles": [
+        "trả gộp hai tháng lương hưu trước tết đinh mùi",
+        "thủ tướng yêu cầu chi trả gộp 2 tháng lương hưu trợ cấp bảo hiểm xã hội dịp tết 2027"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "chinhphu",
+      "h": "Bộ Nội vụ hướng dẫn tiêu chuẩn bổ nhiệm phó trưởng phòng cấp sở và quy định xếp lương công chức",
+      "links": [
+        "https://tuoitre.vn/bo-noi-vu-huong-dan-bo-nhiem-pho-truong-phong-thuoc-so-xep-luong-voi-cong-chuc-100261226105623921.htm"
+      ],
+      "titles": [
+        "bộ nội vụ hướng dẫn bổ nhiệm phó trưởng phòng thuộc sở xếp lương với công chức"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Lisa Blackpink sở hữu bộ sưu tập đồng hồ xa xỉ từ Rolex, Patek Philippe đến Hublot",
+      "links": [
+        "https://vnexpress.net/bo-suu-tap-dong-ho-xa-xi-cua-lisa-5159226.html"
+      ],
+      "titles": [
+        "bộ sưu tập đồng hồ xa xỉ của lisa"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Á hậu Đỗ Cẩm Ly cao 1,73 m, nặng 90-62-97 cm chuẩn bị nhập cuộc Miss Cosmo 2026",
+      "links": [
+        "https://vnexpress.net/sac-voc-do-cam-ly-truoc-them-miss-cosmo-5160140.html"
+      ],
+      "titles": [
+        "sắc vóc đỗ cẩm ly trước thềm miss cosmo"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Madonna, 68 tuổi, đón Giáng sinh tại lâu đài ở Anh cùng bạn trai 30 tuổi và các con",
+      "links": [
+        "https://vnexpress.net/madonna-don-giang-sinh-ben-ban-trai-kem-38-tuoi-5160434.html"
+      ],
+      "titles": [
+        "madonna đón giáng sinh bên bạn trai kém 38 tuổi"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:50:22+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Chương Tử Di là nghệ sĩ đầu tiên nhận giải Thành tựu danh dự tại LHP Lumière lần thứ 18",
+      "links": [
+        "https://thanhnien.vn/chuong-tu-di-va-nhung-danh-doi-phia-sau-anh-hao-quang-185261226102807981.htm"
+      ],
+      "titles": [
+        "chương tử di và những đánh đổi phía sau ánh hào quang"
       ]
     }
   ]
