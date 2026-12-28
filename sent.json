@@ -1,150 +1,14 @@
 {
   "slots": [
-    "2026-12-26T20:50:00+07:00",
     "2026-12-27T06:50:00+07:00",
     "2026-12-27T17:50:00+07:00",
     "2026-12-27T20:50:00+07:00",
     "2026-12-28T06:50:00+07:00",
     "2026-12-28T11:50:00+07:00",
-    "2026-12-28T17:50:00+07:00"
+    "2026-12-28T17:50:00+07:00",
+    "2026-12-28T20:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "SLNA giành ngôi Á quân giải U16 Quốc gia 2026 sau trận hòa CAND ở lượt cuối",
-      "links": [
-        "https://vietnamnet.vn/cam-hoa-cand-slna-gianh-a-quan-giai-lua-tuoi-16-quoc-gia-2588746.html",
-        "https://thanhnien.vn/doi-cong-an-nhan-dan-dang-quang-giai-bong-da-lua-tuoi-16-quoc-gia-truong-tuoi-cup-2026-185261226195456244.htm"
-      ],
-      "titles": [
-        "cầm hoà cand slna giành á quân giải lứa tuổi 16 quốc gia",
-        "đội công an nhân dân đăng quang giải bóng đá lứa tuổi 16 quốc gia trường tươi cup 2026"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Chưa có quyết định chính thức đổi tên sân Mỹ Đình thành sân Thể Công Viettel",
-      "links": [
-        "https://tuoitre.vn/chua-co-quyet-dinh-chinh-thuc-ve-viec-doi-ten-san-my-dinh-100261226142741928.htm"
-      ],
-      "titles": [
-        "chưa có quyết định chính thức về việc đổi tên sân mỹ đình"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Tuyển Việt Nam sẽ đá vòng loại thứ hai World Cup 2030 khởi tranh từ ngày 30/9/2027",
-      "links": [
-        "https://thanhnien.vn/doi-tuyen-viet-nam-da-vong-loai-world-cup-tren-san-my-dinh-moi-doi-ten-hay-san-viet-tri-185261226130458529.htm"
-      ],
-      "titles": [
-        "đội tuyển việt nam đá vòng loại world cup trên sân mỹ đình hay sân việt trì"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "U18 Fujieda MYFC hòa U18 Hà Nội 2-2 kết thúc chuyến du đấu giao hữu tại Việt Nam",
-      "links": [
-        "https://vietnamnet.vn/doi-bong-tre-nhat-ban-du-dau-tai-viet-nam-2588179.html"
-      ],
-      "titles": [
-        "đội bóng trẻ nhật bản du đấu tại việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "game",
-      "h": "Máy chơi game cầm tay Acer Predator Atlas 8 giành giải thưởng thiết bị chơi game tốt nhất năm 2026 nhờ giá rẻ",
-      "links": [
-        "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/"
-      ],
-      "titles": [
-        "pc gamer hardware awards the best gaming handheld of 2026 is the acer predator atlas 8"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Hợp chất từ vỏ cây giặt đồ ở Chile giúp tăng đáp ứng miễn dịch vaccine",
-      "links": [
-        "https://vnexpress.net/loai-cay-dung-de-giat-giu-duoc-dua-vao-vaccine-nhu-the-nao-5159231.html"
-      ],
-      "titles": [
-        "loài cây dùng để giặt giũ được đưa vào vaccine như thế nào"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Thủ tướng yêu cầu chi trả gộp lương hưu tháng 1 và 2 vào kỳ chi trả tháng 1/2027",
-      "links": [
-        "https://vnexpress.net/tra-gop-hai-thang-luong-huu-truoc-tet-dinh-mui-5160570.html",
-        "https://tuoitre.vn/thu-tuong-yeu-cau-chi-tra-gop-2-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-dip-tet-2027-100261226183621134.htm"
-      ],
-      "titles": [
-        "trả gộp hai tháng lương hưu trước tết đinh mùi",
-        "thủ tướng yêu cầu chi trả gộp 2 tháng lương hưu trợ cấp bảo hiểm xã hội dịp tết 2027"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ Nội vụ hướng dẫn tiêu chuẩn bổ nhiệm phó trưởng phòng cấp sở và quy định xếp lương công chức",
-      "links": [
-        "https://tuoitre.vn/bo-noi-vu-huong-dan-bo-nhiem-pho-truong-phong-thuoc-so-xep-luong-voi-cong-chuc-100261226105623921.htm"
-      ],
-      "titles": [
-        "bộ nội vụ hướng dẫn bổ nhiệm phó trưởng phòng thuộc sở xếp lương với công chức"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Lisa Blackpink sở hữu bộ sưu tập đồng hồ xa xỉ từ Rolex, Patek Philippe đến Hublot",
-      "links": [
-        "https://vnexpress.net/bo-suu-tap-dong-ho-xa-xi-cua-lisa-5159226.html"
-      ],
-      "titles": [
-        "bộ sưu tập đồng hồ xa xỉ của lisa"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Á hậu Đỗ Cẩm Ly cao 1,73 m, nặng 90-62-97 cm chuẩn bị nhập cuộc Miss Cosmo 2026",
-      "links": [
-        "https://vnexpress.net/sac-voc-do-cam-ly-truoc-them-miss-cosmo-5160140.html"
-      ],
-      "titles": [
-        "sắc vóc đỗ cẩm ly trước thềm miss cosmo"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Madonna, 68 tuổi, đón Giáng sinh tại lâu đài ở Anh cùng bạn trai 30 tuổi và các con",
-      "links": [
-        "https://vnexpress.net/madonna-don-giang-sinh-ben-ban-trai-kem-38-tuoi-5160434.html"
-      ],
-      "titles": [
-        "madonna đón giáng sinh bên bạn trai kém 38 tuổi"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Chương Tử Di là nghệ sĩ đầu tiên nhận giải Thành tựu danh dự tại LHP Lumière lần thứ 18",
-      "links": [
-        "https://thanhnien.vn/chuong-tu-di-va-nhung-danh-doi-phia-sau-anh-hao-quang-185261226102807981.htm"
-      ],
-      "titles": [
-        "chương tử di và những đánh đổi phía sau ánh hào quang"
-      ]
-    },
     {
       "t": "2026-12-27T06:50:24+07:00",
       "topic": "bongda",
@@ -2145,6 +2009,260 @@
       "titles": [
         "cuộc sống của nghệ sĩ uyên thảo sau khi trở về việt nam",
         "diễn viên uyên thảo apos trong nhà ngoài phố apos làm điều bất ngờ ở tuổi u60"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "CLB CAND chiêu mộ tiền đạo Daniel Passira từ Hà Tĩnh để tăng cường lực lượng đua vé thăng hạng V-League",
+      "links": [
+        "https://dantri.com.vn/the-thao/clb-moi-cua-xuan-son-choi-lon-chieu-mo-bom-tan-nguoi-brazil-20261228200201596.htm"
+      ],
+      "titles": [
+        "clb mới của xuân son chơi lớn chiêu mộ bom tấn người brazil"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Roy Keane nhận định Arsenal có dấu hiệu tự mãn sau trận hòa Crystal Palace 1-1 tại Ngoại hạng Anh",
+      "links": [
+        "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html"
+      ],
+      "titles": [
+        "david raya feels premier league is harder after latest hit to arsenal s title defence",
+        "roy keane arsenal bắt đầu tự mãn"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Thái Sơn Nam TPHCM bảo vệ thành công ngôi vô địch giải futsal nữ VĐQG 2026 sau trận thắng Hà Nội 5-0",
+      "links": [
+        "https://thanhnien.vn/thai-son-nam-tphcm-bao-ve-thanh-cong-ngoi-vo-dich-giai-futsal-nu-vdqg-2026-185261228195937889.htm"
+      ],
+      "titles": [
+        "thái sơn nam tp hcm bảo vệ thành công ngôi vô địch giải futsal nữ vđqg 2026"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "game",
+      "h": "Kingdom Hearts 4 sẽ phát hành vào năm 2027 trên PS5, Xbox Series X/S, Switch 2 và PC",
+      "links": [
+        "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+      ],
+      "titles": [
+        "kingdom hearts 4 will finish development and launch in 2027 says co director"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "game",
+      "h": "Pokémon Winds và Waves vẫn đang phát triển mạnh mẽ và dự kiến ra mắt năm 2027 trên Switch 2",
+      "links": [
+        "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
+      ],
+      "titles": [
+        "game freak says pokémon winds and waves development is going strong as gameplay leaks over"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "game",
+      "h": "Card màn hình AMD Radeon RX 9070 GRE giành giải thưởng GPU tốt nhất năm 2026",
+      "links": [
+        "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/"
+      ],
+      "titles": [
+        "pc gamer hardware awards the best gpu of 2026 is the amd radeon rx 9070 gre"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Bé gái 8 tuổi mắc ung thư đang điều trị hóa chất đến tuần thứ 10",
+      "links": [
+        "https://thanhnien.vn/be-gai-deo-ba-lo-trong-san-benh-vien-k-va-cau-chuyen-khien-nhieu-nguoi-xuc-dong-185261228184629012.htm",
+        "https://dantri.com.vn/suc-khoe/be-gai-deo-ba-lo-to-hon-nguoi-trong-san-benh-vien-k-dang-dieu-tri-ung-thu-20261228145427327.htm"
+      ],
+      "titles": [
+        "bé gái đeo ba lô trong sân bệnh viện k và câu chuyện khiến nhiều người xúc động",
+        "bé gái đeo ba lô to hơn người trong sân bệnh viện k đang điều trị ung thư"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Nam tài xế xe buýt 56 tuổi bị đột quỵ khi đang lái xe được cứu sống",
+      "links": [
+        "https://vnexpress.net/tai-xe-dot-quy-khi-dang-lai-xe-buyt-o-ha-noi-5161189.html"
+      ],
+      "titles": [
+        "tài xế đột quỵ khi đang lái xe buýt ở hà nội"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Cục Quản lý dược xử phạt hàng nghìn cơ sở vi phạm với hơn 25 tỉ đồng",
+      "links": [
+        "https://tuoitre.vn/thu-hoi-hon-9400-phieu-cong-bo-my-pham-vi-pham-trong-nam-2026-100261228153133541.htm"
+      ],
+      "titles": [
+        "thu hồi hơn 9 400 phiếu công bố mỹ phẩm vi phạm trong năm 2026"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Ung bướu TP.HCM ghi nhận 70% bệnh nhân tự ý dùng y học cổ truyền",
+      "links": [
+        "https://tuoitre.vn/benh-vien-ung-buou-tphcm-canh-bao-bay-tam-ly-tu-hieu-ung-gia-duoc-o-benh-nhan-tu-y-dung-y-hoc-co-truyen-100261228163133797.htm"
+      ],
+      "titles": [
+        "bệnh viện ung bướu tp hcm cảnh báo bẫy tâm lý từ hiệu ứng giả dược ở bệnh nhân tự ý dùng y"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Nam thanh niên 17 tuổi bị ung thư trực tràng tái phát và di căn giai đoạn 4",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/benh-nhan-17-tuoi-mac-ung-thu-bac-si-canh-bao-ve-bua-an-cua-nguoi-viet-20261228074727481.htm"
+      ],
+      "titles": [
+        "bệnh nhân 17 tuổi mắc ung thư bác sĩ cảnh báo về bữa ăn của người việt"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Bé 9 tháng tuổi bị ngộ độc naphazolin do người nhà tự ý nhỏ thuốc mũi",
+      "links": [
+        "https://vnexpress.net/be-trai-9-thang-tuoi-ngo-doc-thuoc-nho-mui-5160830.html"
+      ],
+      "titles": [
+        "bé trai 9 tháng tuổi ngộ độc thuốc nhỏ mũi"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Chi trả gộp lương hưu tháng 1 và 2-2027 ngay trong kỳ chi trả đầu năm",
+      "links": [
+        "https://vietnamnet.vn/tra-gop-2-thang-luong-huu-truoc-tet-dinh-mui-2027-2589349.html",
+        "https://tuoitre.vn/gop-chi-tra-luong-huu-thang-1-va-2-2027-cung-mot-ky-truoc-tet-nguyen-dan-10026122817405993.htm"
+      ],
+      "titles": [
+        "trả gộp 2 tháng lương hưu trước tết đinh mùi 2027",
+        "gộp chi trả lương hưu tháng 1 và 2 2027 cùng một kỳ trước tết nguyên đán"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Triển khai cao điểm xác thực văn bằng, chứng chỉ trên VNeID từ 15-1 đến 15-2-2027",
+      "links": [
+        "https://dantri.com.vn/thoi-su/so-hoa-100-van-bang-chung-chi-da-cap-cho-nguoi-sinh-tu-nam-1970-tro-di-20261228184223688.htm",
+        "https://tuoitre.vn/trien-khai-cao-diem-cung-cap-thong-tin-va-xac-thuc-van-bang-chung-chi-tren-vneid-tu-15-1-2027-100261228174621504.htm"
+      ],
+      "titles": [
+        "số hóa 100 văn bằng chứng chỉ đã cấp cho người sinh từ năm 1970 trở đi",
+        "triển khai cao điểm cung cấp thông tin và xác thực văn bằng chứng chỉ trên vneid từ 15 1 2"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Lùi tiến độ hoàn thành toàn bộ dự án mở rộng cao tốc Cam Lộ - La Sơn đến quý 4-2027",
+      "links": [
+        "https://vnexpress.net/cao-toc-cam-lo-la-son-lui-tien-do-den-cuoi-nam-2027-5161204.html",
+        "https://tuoitre.vn/bo-xay-dung-chot-han-moi-cho-du-an-mo-rong-cao-toc-cam-lo-la-son-100261228162542305.htm"
+      ],
+      "titles": [
+        "cao tốc cam lộ la sơn lùi tiến độ đến cuối năm 2027",
+        "bộ xây dựng chốt hạn mới cho dự án mở rộng cao tốc cam lộ la sơn"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Miền Bắc đón không khí lạnh mạnh từ ngày 1-1-2027, gây rét đậm diện rộng và mưa",
+      "links": [
+        "https://vietnamnet.vn/mien-bac-don-khong-khi-lanh-tet-duong-lich-2027-ret-buot-ca-ngay-2588815.html",
+        "https://vnexpress.net/mien-bac-se-ret-dam-dip-tet-duong-lich-5161170.html"
+      ],
+      "titles": [
+        "miền bắc đón không khí lạnh mạnh dịp tết dương lịch 2027 rét buốt cả ngày",
+        "miền bắc sẽ rét đậm dịp tết dương lịch"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường tại Quế Lâm",
+      "links": [
+        "https://dantri.com.vn/thoi-su/thu-tuong-chinh-phu-le-minh-hung-hoi-dam-voi-thu-tuong-quoc-vu-vien-trung-quoc-ly-cuong-20261228190818871.htm"
+      ],
+      "titles": [
+        "thủ tướng chính phủ lê minh hưng hội đàm với thủ tướng quốc vụ viện trung quốc lý cường"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Tập đoàn Hóa chất Việt Nam đổi tên thành Tập đoàn Hóa chất Quốc gia Việt Nam",
+      "links": [
+        "https://tuoitre.vn/vinachem-cong-bo-doi-ten-thanh-tap-doan-hoa-chat-quoc-gia-viet-nam-100261228152147787.htm"
+      ],
+      "titles": [
+        "vinachem công bố đổi tên thành tập đoàn hóa chất quốc gia việt nam"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Hàn Quốc Lee Dong Gun lần đầu tham gia dự án phim Việt Nam",
+      "links": [
+        "https://thanhnien.vn/sao-chuyen-tinh-paris-lee-dong-gun-sang-viet-nam-dong-phim-18526122820335826.htm"
+      ],
+      "titles": [
+        "sao chuyện tình paris lee dong gun sang việt nam đóng phim"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Tỉnh Bách Nhiên gây ùn tắc tại sân bay Gimpo trong lần đầu đến Hàn Quốc",
+      "links": [
+        "https://vietnamnet.vn/fan-bi-nga-chen-kin-san-bay-don-dien-vien-tinh-bach-nhien-dau-xuan-tuoi-sang-2589335.html"
+      ],
+      "titles": [
+        "fan bị ngã chen kín sân bay đón diễn viên tỉnh bách nhiên apos đầu xuân tươi sáng apos"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Xa Thi Mạn tưởng nhớ người mẹ quá cố qua mạng xã hội sau khi mẹ qua đời",
+      "links": [
+        "https://thanhnien.vn/xa-thi-man-sau-bien-co-185261228145855225.htm"
+      ],
+      "titles": [
+        "xa thi mạn sau biến cố"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Lan Phương khẳng định không tổ chức đám cưới nếu có mối quan hệ mới",
+      "links": [
+        "https://vietnamnet.vn/lan-phuong-sau-ly-hon-van-yeu-nhung-chac-chan-khong-lam-dam-cuoi-2587994.html"
+      ],
+      "titles": [
+        "diễn viên lan phương sau ly hôn vẫn yêu nhưng chắc chắn không làm đám cưới"
       ]
     }
   ]
