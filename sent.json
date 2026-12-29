@@ -1,321 +1,15 @@
 {
   "slots": [
-    "2026-12-27T20:50:00+07:00",
     "2026-12-28T06:50:00+07:00",
     "2026-12-28T11:50:00+07:00",
     "2026-12-28T17:50:00+07:00",
     "2026-12-28T20:50:00+07:00",
     "2026-12-29T06:50:00+07:00",
     "2026-12-29T11:50:00+07:00",
-    "2026-12-29T17:50:00+07:00"
+    "2026-12-29T17:50:00+07:00",
+    "2026-12-29T20:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Tuyển Việt Nam nhận lời mời dự giải giao hữu quốc tế tại Bahrain vào tháng 3/2027",
-      "links": [
-        "https://dantri.com.vn/the-thao/tuyen-viet-nam-sang-tay-a-thi-dau-truoc-vong-loai-world-cup-2030-20261227183754489.htm"
-      ],
-      "titles": [
-        "tuyển việt nam sang tây á thi đấu trước vòng loại world cup 2030"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Tiền vệ gốc Việt Ibrahim Maza về Phú Quốc nghỉ Đông và chơi bóng phong trào",
-      "links": [
-        "https://dantri.com.vn/the-thao/ngoi-sao-goc-viet-dat-gia-nhat-lap-sieu-pham-khi-da-phui-o-viet-nam-20261227180805324.htm"
-      ],
-      "titles": [
-        "ngôi sao gốc việt đắt giá nhất lập siêu phẩm khi đá phủi ở việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Đồng Nai thắng CA TPHCM 3-0, đẩy đương kim á quân Thể Công Viettel xuống cuối bảng V-League",
-      "links": [
-        "https://tuoitre.vn/clb-the-cong-viettel-dua-tru-hang-v-league-that-kho-luong-100261227173259261.htm"
-      ],
-      "titles": [
-        "clb thể công viettel đua trụ hạng v league thật khó lường"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Tuyển Việt Nam đối mặt lịch thi đấu dày đặc với ít nhất 9 trận đấu chính thức trong 8 tháng",
-      "links": [
-        "https://thanhnien.vn/ong-kim-sang-sik-se-cai-rang-luoc-doi-tuyen-viet-nam-trong-nam-2027-185261226172415317.htm"
-      ],
-      "titles": [
-        "ông kim sang sik sẽ cài răng lược đội tuyển việt nam trong năm 2027"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Nam Định vô địch lượt đi V-League 2026-2027 và gia hạn hợp đồng với Ezequiel và Felix Eboa",
-      "links": [
-        "https://vietnamnet.vn/nam-dinh-vo-ich-luot-di-v-league-xung-dang-nhung-chua-voi-mung-2588927.html"
-      ],
-      "titles": [
-        "nam định vô địch lượt đi v league xứng đáng nhưng chưa vội mừng"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "MU nhắm mua Lennart Karl, PSG tiếp cận Vinicius Junior và Bayern hỏi mua Igor Thiago",
-      "links": [
-        "https://vietnamnet.vn/tin-tuc-ve-chuyen-nhuong-27-12-mu-ky-karl-psg-lay-vinicius-2588981.html"
-      ],
-      "titles": [
-        "tin tức về chuyển nhượng 27 12 mu mơ karl psg tranh vinicius"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Lionel Messi ghi 41 bàn trong năm 2026 và lần thứ 15 dẫn đầu danh sách chân sút Argentina",
-      "links": [
-        "https://tuoitre.vn/tuoi-39-messi-ghi-ban-con-tot-hon-nam-22-tuoi-100261227084738575.htm"
-      ],
-      "titles": [
-        "tuổi 39 messi ghi bàn còn tốt hơn năm 22 tuổi"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Marcus Rashford bị HLV Pochettino nhắc nhở vì đi chơi đêm sau trận thua của MU",
-      "links": [
-        "https://vietnamnet.vn/mu-no-luc-thoat-cuoi-bang-rashford-hay-ngung-di-choi-dem-2588952.html",
-        "https://dantri.com.vn/the-thao/man-utd-nhan-tin-khong-vui-truoc-tran-quyet-dau-voi-nottingham-forest-20261227075621113.htm",
-        "https://vietnamnet.vn/pochettino-keo-nhanh-tro-cung-malik-tillman-ve-mu-2586270.html",
-        "https://vnexpress.net/loi-thoat-hiem-mo-ra-truoc-mat-man-utd-5160446.html"
-      ],
-      "titles": [
-        "mu nỗ lực thoát cuối bảng hãy ghi bàn đi rashford",
-        "man utd nhận tin không vui trước trận quyết đấu với nottingham forest",
-        "pochettino kéo nhanh trò cưng về mu",
-        "lối thoát hiểm mở ra trước mắt man utd"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "bongda",
-      "h": "Đình Bắc tổ chức trận đấu thiện nguyện tại Nghệ An với sự góp mặt của Văn Quyến và Quế Ngọc Hải",
-      "links": [
-        "https://vietnamnet.vn/dinh-bac-van-quyen-co-hanh-dong-dac-biet-o-que-nha-2588875.html"
-      ],
-      "titles": [
-        "đình bắc văn quyến có hành động đặc biệt ở quê nhà"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "game",
-      "h": "Bàn phím cơ Wooting 60HE v2 ra mắt năm 2026 với giá từ 180 USD được bình chọn là tốt nhất năm",
-      "links": [
-        "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/"
-      ],
-      "titles": [
-        "pc gamer hardware awards the best gaming keyboard of 2026 is the wooting 60he v2"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "game",
-      "h": "GTA 6 đạt 32,5 triệu bản đặt trước và doanh thu 3,79 tỷ USD trong ngày đầu phát hành 19.11",
-      "links": [
-        "https://thanhnien.vn/10-su-kien-khuay-dong-cong-dong-game-thu-nam-2026-185261225154310968.htm"
-      ],
-      "titles": [
-        "10 sự kiện khuấy động cộng đồng game thủ năm 2026"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "game",
-      "h": "Đột Kích tổ chức sự kiện Crossfire Hall of Elites 2026 tại Hà Nội khép lại chuỗi vinh danh năm",
-      "links": [
-        "https://gamek.vn/crossfire-hall-of-elites-2026-ton-vinh-nhung-gia-tri-lam-nen-gan-hai-thap-ky-dot-kich-viet-nam-178261227145825274.chn"
-      ],
-      "titles": [
-        "crossfire hall of elites 2026 tôn vinh những giá trị làm nên gần hai thập kỷ đột kích việt"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "game",
-      "h": "Lá bài Mew hiếm trong Pokémon TCG đạt giá 90.000 USD tại phiên đấu giá tháng 12/2026",
-      "links": [
-        "https://gamek.vn/mot-trong-nhung-the-mew-hiem-nhat-lich-su-pokemon-tcg-vua-cham-moc-90000-usd-tai-phien-dau-gia-178261227093708988.chn"
-      ],
-      "titles": [
-        "một trong những thẻ mew hiếm nhất lịch sử pokémon tcg vừa chạm mốc 90 000 usd tại phiên đấ"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Cứu sống nam bệnh nhân 40 tuổi ngưng tim ngoại viện do nhồi máu cơ tim",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/hai-benh-vien-o-tphcm-phoi-hop-cuu-song-nguoi-phu-nu-40-tuoi-ngung-tim-20261227104956860.htm"
-      ],
-      "titles": [
-        "hai bệnh viện ở tphcm phối hợp cứu sống người phụ nữ 40 tuổi ngưng tim"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Cục Phòng bệnh khuyến cáo người dân chủ động phòng chống cúm mùa gia tăng",
-      "links": [
-        "https://tuoitre.vn/cum-mua-gia-tang-bac-si-canh-bao-dung-tu-y-dung-thuoc-khang-vi-rut-va-khang-sinh-100261226201015135.htm"
-      ],
-      "titles": [
-        "cúm mùa gia tăng bác sĩ cảnh báo đừng tự ý dùng thuốc kháng vi rút và kháng sinh"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế ban hành danh mục 100 cây dược liệu có giá trị cao giai đoạn 2026-2030",
-      "links": [
-        "https://tuoitre.vn/ba-kich-nhan-tran-dinh-lang-trong-danh-muc-100-cay-duoc-lieu-co-gia-tri-cao-100261226093506825.htm"
-      ],
-      "titles": [
-        "ba kích nhân trần đinh lăng trong danh mục 100 cây dược liệu có giá trị cao"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "TP.HCM đặt mục tiêu 100% xã đạt Bộ tiêu chí quốc gia về y tế xã vào năm 2030",
-      "links": [
-        "https://tuoitre.vn/tphcm-dua-kham-suc-khoe-dinh-ky-phat-hien-som-roi-loan-tam-than-vao-bo-tieu-chi-y-te-xa-100261226231012789.htm"
-      ],
-      "titles": [
-        "tp hcm đưa khám sức khỏe định kỳ phát hiện sớm rối loạn tâm thần vào bộ tiêu chí y tế xã"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Đa khoa An Sinh lần đầu triển khai kỹ thuật lọc huyết tương kép tại miền Nam",
-      "links": [
-        "https://vnexpress.net/loc-huyet-tuong-kep-tri-roi-loan-mo-mau-nang-5159181.html"
-      ],
-      "titles": [
-        "lọc huyết tương kép trị rối loạn mỡ máu nặng"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "suckhoe",
-      "h": "Nam thanh niên 23 tuổi bị viêm loét giác mạc do tưởng nhầm đau mắt đỏ tự nhỏ thuốc",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/benh-nhan-tuong-dau-mat-do-bac-si-canh-bao-nguy-co-loet-giac-mac-20261225133100056.htm"
-      ],
-      "titles": [
-        "bệnh nhân tưởng đau mắt đỏ bác sĩ cảnh báo nguy cơ loét giác mạc"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "TP.HCM khánh thành dự án ngăn triều 10.000 tỷ đồng vào ngày 27/12",
-      "links": [
-        "https://vnexpress.net/khanh-thanh-du-an-ngan-trieu-lon-nhat-tp-hcm-5160765.html",
-        "https://vietnamnet.vn/du-an-ngan-trieu-hon-10-000-ty-dong-o-tphcm-khanh-thanh-2589028.html",
-        "https://tuoitre.vn/tphcm-chinh-thuc-khanh-thanh-du-an-ngan-trieu-10000-ti-dong-100261227170607688.htm",
-        "https://dantri.com.vn/thoi-su/sieu-du-an-chong-ngap-o-tphcm-ve-dich-sau-hon-mot-thap-ky-trien-khai-20261227172942956.htm"
-      ],
-      "titles": [
-        "khánh thành dự án ngăn triều lớn nhất tp hcm",
-        "sau 10 năm dự án ngăn triều 10 000 tỷ đồng ở tphcm chính thức khánh thành",
-        "tp hcm chính thức khánh thành dự án ngăn triều 10 000 tỉ đồng",
-        "siêu dự án chống ngập ở tphcm về đích sau hơn một thập kỷ triển khai"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Metro số 2 TP.HCM hoàn thành 86 tấm tường vây ga Phạm Văn Bạch",
-      "links": [
-        "https://tuoitre.vn/metro-ben-thanh-tham-luong-hoan-thanh-tuong-than-chinh-ga-pham-van-bach-100261227144207972.htm",
-        "https://vietnamnet.vn/metro-so-2-tphcm-xong-hon-500-m-tuong-vay-ga-ngam-dau-tien-2588999.html",
-        "https://dantri.com.vn/thoi-su/metro-so-2-tphcm-hoan-thanh-tuong-vay-ga-ngam-pham-van-bach-20261227133121835.htm",
-        "https://vnexpress.net/hoan-thanh-hon-500-m-tuong-vay-ga-ngam-dau-tien-metro-ben-thanh-tham-luong-5160713.html"
-      ],
-      "titles": [
-        "metro bến thành tham lương hoàn thành tường thân chính ga phạm văn bạch",
-        "metro số 2 tphcm xong hơn 500m tường vây ga ngầm đầu tiên",
-        "metro số 2 tphcm hoàn thành tường vây ga ngầm phạm văn bạch",
-        "hoàn thành hơn 500 m tường vây ga ngầm đầu tiên metro bến thành tham lương"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "chinhphu",
-      "h": "Công an Cà Mau giải quyết hồ sơ cấp đổi giấy phép lái xe xuyên Tết 2027",
-      "links": [
-        "https://dantri.com.vn/thoi-su/ca-mau-cap-doi-giay-phep-lai-xe-xuyen-tet-co-the-nhan-sau-30-phut-20261227105359159.htm"
-      ],
-      "titles": [
-        "cà mau cấp đổi giấy phép lái xe xuyên tết có thể nhận sau 30 phút"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Đoàn Quốc Nguyên Chương và Ngô Tâm Như đăng quang Fitness Supermodel Vietnam 2026",
-      "links": [
-        "https://thanhnien.vn/chang-trai-cao-184-m-dang-quang-fitness-supermodel-vietnam-2026-185261227163505441.htm",
-        "https://tuoitre.vn/doan-quoc-nguyen-chuong-va-ngo-tam-nhu-dang-quang-sieu-mau-the-hinh-viet-nam-2026-100261227093350243.htm"
-      ],
-      "titles": [
-        "chàng trai cao 1 84 m đăng quang fitness supermodel vietnam 2026",
-        "đoàn quốc nguyên chương và ngô tâm như đăng quang siêu mẫu thể hình việt nam 2026"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Phan Hiển mất một năm chuẩn bị cho tiết mục đoạt giải cùng bạn nhảy Thu Hương",
-      "links": [
-        "https://thanhnien.vn/phan-hien-tiet-lo-goc-khuat-sau-tam-huy-chuong-vang-xuc-dong-nhac-ve-khanh-thi-185261227181106907.htm"
-      ],
-      "titles": [
-        "phan hiển tiết lộ góc khuất sau tấm huy chương vàng xúc động nhắc về khánh thi"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên Kim Tuyến tốt nghiệp thủ khoa thạc sĩ Nghệ thuật Điện ảnh - Truyền hình",
-      "links": [
-        "https://vietnamnet.vn/nhan-sac-nu-dien-vien-duoc-de-cu-dep-nhat-the-gioi-tro-thanh-thu-khoa-o-tuoi-39-2588370.html"
-      ],
-      "titles": [
-        "nhan sắc nữ diễn viên được đề cử đẹp nhất thế giới trở thành thủ khoa ở tuổi 39"
-      ]
-    },
-    {
-      "t": "2026-12-27T20:50:22+07:00",
-      "topic": "nguoinoitieng",
-      "h": "NSND Thu Hà làm vedette trong bộ đầm hở vai ở show thời trang Xuân Hè 2027",
-      "links": [
-        "https://vnexpress.net/nsnd-thu-ha-catwalk-voi-dam-quay-nguc-5160666.html"
-      ],
-      "titles": [
-        "nsnd thu hà catwalk với đầm quây ngực"
-      ]
-    },
     {
       "t": "2026-12-28T06:50:23+07:00",
       "topic": "bongda",
@@ -2413,6 +2107,356 @@
       ],
       "titles": [
         "ca sĩ vũ hà tổ chức sinh nhật cho bà xã hơn 8 tuổi tiết lộ thói quen mỗi tối"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Nam Định gia hạn hợp đồng đến năm 2029 với bốn cầu thủ Tuấn Anh, Văn Toàn, Văn Kiên và Đức Huy",
+      "links": [
+        "https://vietnamnet.vn/van-toan-nhan-tin-cuc-vui-cung-vo-hotgirl-di-du-lich-2589647.html",
+        "https://tuoitre.vn/tuan-anh-van-toan-o-lai-clb-nam-dinh-them-3-nam-100261229164503788.htm"
+      ],
+      "titles": [
+        "văn toàn nhận tin cực vui cùng vợ hotgirl đi du lịch",
+        "tuấn anh văn toàn ở lại clb nam định thêm 3 năm"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Geovany Quenda muốn rời Chelsea theo dạng cho mượn vào kỳ chuyển nhượng mùa đông vì ít thi đấu",
+      "links": [
+        "https://vietnamnet.vn/cau-thu-bi-xabi-alonso-ghe-lanh-muon-dao-tau-khoi-chelsea-2589385.html"
+      ],
+      "titles": [
+        "cầu thủ bị xabi alonso ghẻ lạnh muốn đào tẩu khỏi chelsea"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Joao Pedro may mắn không gặp chấn thương đầu gối nghiêm trọng sau khi lập hat-trick cho Chelsea",
+      "links": [
+        "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+        "https://vietnamnet.vn/chelsea-nhan-tin-cuc-vui-tu-tay-san-ban-so-1-2589381.html"
+      ],
+      "titles": [
+        "chelsea latest joao pedro avoids serious knee injury",
+        "chelsea nhận tin cực vui từ tay săn bàn số 1"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Jorge Mendes khẳng định Lamine Yamal sẽ gắn bó trọn sự nghiệp với Barca và không bao giờ bị bán",
+      "links": [
+        "https://vnexpress.net/sieu-co-mendes-yamal-se-ket-thuc-su-nghiep-o-barca-5161528.html"
+      ],
+      "titles": [
+        "siêu cò mendes yamal sẽ kết thúc sự nghiệp ở barca"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Xạ thủ Trịnh Thu Vinh giành chiến thắng sít sao trước tiền đạo Đình Bắc ở cuộc bình chọn VĐV tiêu biểu 2026",
+      "links": [
+        "https://vnexpress.net/thu-vinh-thang-dinh-bac-o-giai-vdv-tieu-bieu-viet-nam-2026-5161577.html",
+        "https://dantri.com.vn/the-thao/vuot-dinh-bac-trinh-thu-vinh-doat-giai-vdv-tieu-bieu-toan-quoc-2026-20261229191022577.htm",
+        "https://vietnamnet.vn/thang-dinh-bac-trinh-thu-vinh-la-vdv-so-1-viet-nam-2026-2589701.html",
+        "https://tuoitre.vn/trinh-thu-vinh-vuot-nguyen-dinh-bac-tro-thanh-vdv-tieu-bieu-nam-2026-100261229183423208.htm"
+      ],
+      "titles": [
+        "thu vinh thắng đình bắc ở giải vđv tiêu biểu việt nam 2026",
+        "vượt đình bắc trịnh thu vinh đoạt giải vđv tiêu biểu toàn quốc 2026",
+        "thắng đình bắc trịnh thu vinh là vđv số 1 việt nam 2026",
+        "trịnh thu vinh vượt nguyễn đình bắc trở thành vđv tiêu biểu năm 2026"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Paul Pogba kêu gọi các cựu cầu thủ ngừng chỉ trích gay gắt đội hình Manchester United trên truyền thông",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "pogba urges legends to stop killing man utd in media"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Chủ tịch UEFA Aleksander Ceferin ấn tượng với kế hoạch xây hai sân vận động lớn của bóng đá Việt Nam",
+      "links": [
+        "https://thanhnien.vn/chu-tich-uefa-gap-go-chu-tich-vff-an-tuong-2-san-van-dong-tam-co-the-gioi-cua-viet-nam-185261229174619685.htm"
+      ],
+      "titles": [
+        "chủ tịch uefa gặp gỡ chủ tịch vff ấn tượng 2 sân vận động tầm cỡ thế giới của việt nam"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "PSG, AC Milan và Atletico Madrid quan tâm đến tiền vệ Amad Diallo của Man Utd",
+      "links": [
+        "https://dantri.com.vn/the-thao/ngoi-sao-that-sung-cua-man-utd-bong-dung-dat-khach-20261229130711057.htm"
+      ],
+      "titles": [
+        "ngôi sao thất sủng của man utd bỗng dưng đắt khách"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "bongda",
+      "h": "Lionel Messi góp dấu giày vào 62 bàn thắng trong năm 2026, dẫn đầu các ngôi sao hàng đầu thế giới",
+      "links": [
+        "https://vnexpress.net/messi-o-tuoi-39-van-vuot-mbappe-haaland-va-yamal-5161505.html"
+      ],
+      "titles": [
+        "messi ở tuổi 39 vẫn vượt mbappe haaland và yamal"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "cr7",
+      "h": "Ronaldo hiện có 992 hoặc 997 bàn thắng trong sự nghiệp và còn thiếu 8 bàn để đạt cột mốc 1.000 bàn",
+      "links": [
+        "https://dantri.com.vn/the-thao/bao-bo-dao-nha-ronaldo-da-so-huu-997-ban-thang-20261229170011581.htm"
+      ],
+      "titles": [
+        "báo bồ đào nha ronaldo đã sở hữu 997 bàn thắng"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "game",
+      "h": "Chuột không dây Razer Viper V4 Pro giành giải thưởng chuột chơi game tốt nhất năm 2026",
+      "links": [
+        "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/"
+      ],
+      "titles": [
+        "pc gamer hardware awards the best gaming mouse of 2026 is the razer viper v4 pro"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "game",
+      "h": "Diễn viên Bobby Moynihan bị Rockstar yêu cầu xóa ảnh selfie mặc đồ motion capture trong GTA 6",
+      "links": [
+        "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar"
+      ],
+      "titles": [
+        "i took one picture gta 6 cal actor bobby moynihan says he was told to delete mocap selfie"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "ai",
+      "h": "Anthropic gỡ mô đun Umber Finch trên ứng dụng Claude Desktop sau khi bị phản ứng là phần mềm gián điệp thu thập dữ liệu người dùng",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      ],
+      "titles": [
+        "anthropic removes claude feature that silently scanned your devices"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Viện Vệ sinh dịch tễ T.Ư và Viện Pasteur TP.HCM lưu kho vắc xin hết hạn",
+      "links": [
+        "https://thanhnien.vn/vien-ve-sinh-dich-te-tu-ly-giai-viec-luu-kho-vac-xin-het-han-chua-tieu-huy-185261229123623737.htm",
+        "https://tuoitre.vn/vien-truong-vien-pasteur-nha-trang-len-tieng-viec-tieu-huy-vac-xin-het-han-nhung-khong-thong-bao-bao-cao-1002612291247195.htm"
+      ],
+      "titles": [
+        "viện vệ sinh dịch tễ t ư lý giải việc lưu kho vắc xin hết hạn chưa tiêu hủy",
+        "viện trưởng viện pasteur nha trang lên tiếng việc tiêu hủy vắc xin hết hạn nhưng không thô"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "TP.HCM ghi nhận hơn 60.000 ca sốt xuất huyết và hơn 55.000 ca tay chân miệng",
+      "links": [
+        "https://tuoitre.vn/tphcm-cung-co-220-doi-dap-ung-nhanh-san-sang-truoc-tinh-huong-y-te-cong-cong-khan-cap-100261229181531873.htm"
+      ],
+      "titles": [
+        "tp hcm củng cố 220 đội đáp ứng nhanh sẵn sàng trước tình huống y tế công cộng khẩn cấp"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Phụ nữ 57 tuổi bị chấn thương sọ não do bánh xe tải văng trúng ở Đà Nẵng",
+      "links": [
+        "https://vietnamnet.vn/tinh-trang-suc-khoe-nu-benh-nhan-bi-banh-xe-tai-vang-trung-nguoi-2589530.html",
+        "https://tuoitre.vn/banh-xe-tai-vang-trung-2-nguoi-o-da-nang-mot-nan-nhan-bi-chan-thuong-so-nao-100261229113522203.htm"
+      ],
+      "titles": [
+        "tình trạng sức khỏe nữ bệnh nhân bị bánh xe tải văng trúng người",
+        "bánh xe tải văng trúng 2 người ở đà nẵng một nạn nhân bị chấn thương sọ não"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Nhân Dân Gia Định cứu sống tài xế ngưng tim nhờ 2 lần can thiệp ECMO",
+      "links": [
+        "https://vietnamnet.vn/2-lan-can-thiep-ecmo-cuu-song-tai-xe-cong-nghe-2589509.html"
+      ],
+      "titles": [
+        "2 lần can thiệp ecmo cứu sống tài xế công nghệ"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện 19-8 can thiệp kẹp qua ống thông thành công cho 2 bệnh nhân hở van tim",
+      "links": [
+        "https://vietnamnet.vn/sua-van-tim-qua-duong-choc-kim-o-vung-dui-khong-phai-mo-long-nguc-2589628.html"
+      ],
+      "titles": [
+        "sửa van tim qua đường chọc kim ở vùng đùi không phải mở lồng ngực"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Cô gái 25 tuổi suy tuyến thượng thận cấp do lạm dụng sản phẩm làm đẹp không rõ nguồn gốc",
+      "links": [
+        "https://vnexpress.net/lam-dep-cap-toc-co-gai-suy-tuyen-thuong-than-5161214.html"
+      ],
+      "titles": [
+        "làm đẹp cấp tốc cô gái suy tuyến thượng thận"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Tổng Bí thư, Chủ tịch nước: Nâng cao năng suất và năng lực cạnh tranh là nhiệm vụ trọng tâm để đưa đất nước phát triển",
+      "links": [
+        "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-kien-quyet-cham-dut-cac-du-an-kem-hieu-qua-20261229191219999.htm",
+        "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-loai-bo-quy-dinh-chinh-sach-can-tro-nang-suat-185261229184135898.htm",
+        "https://thanhnien.vn/khong-de-dang-vien-vi-pham-keo-dai-ma-chi-bo-khong-biet-185261229144235929.htm",
+        "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-tra-can-bo-ne-tranh-nhiem-vu-5161436.html"
+      ],
+      "titles": [
+        "tổng bí thư chủ tịch nước kiên quyết chấm dứt các dự án kém hiệu quả",
+        "tổng bí thư chủ tịch nước loại bỏ quy định chính sách cản trở năng suất",
+        "không để đảng viên vi phạm kéo dài mà chi bộ không biết",
+        "tổng bí thư chủ tịch nước yêu cầu kiểm tra cán bộ né tránh nhiệm vụ"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Thanh niên 29 tuổi ở Lào Cai bị phạt 12,5 triệu đồng vì dùng AI tạo ảnh tuyết rơi giả mạo để đăng Facebook",
+      "links": [
+        "https://vietnamnet.vn/dung-ai-tao-anh-tuyet-roi-o-sa-pa-nam-thanh-nien-bi-phat-12-5-trieu-dong-2589737.html",
+        "https://dantri.com.vn/thoi-su/dung-ai-tao-anh-tuyet-xuat-hien-o-sa-pa-thanh-nien-bi-phat-125-trieu-dong-20261229185635776.htm",
+        "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html"
+      ],
+      "titles": [
+        "tạo ảnh tuyết rơi ở sa pa bằng ai nam thanh niên bị phạt 12 5 triệu đồng",
+        "dùng ai tạo ảnh tuyết xuất hiện ở sa pa thanh niên bị phạt 12 5 triệu đồng",
+        "bị phạt 12 5 triệu đồng vì tung tin sa pa có tuyết"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Đà Nẵng công bố 56 quyết định điều động, luân chuyển và bổ nhiệm nhiều cán bộ chủ chốt",
+      "links": [
+        "https://dantri.com.vn/thoi-su/da-nang-luan-chuyen-56-can-bo-dieu-nhieu-lanh-dao-cap-thanh-pho-ve-co-so-20261229171956033.htm",
+        "https://tuoitre.vn/da-nang-dieu-dong-bo-nhiem-chi-dinh-56-vi-tri-can-bo-100261229165325256.htm",
+        "https://vnexpress.net/da-nang-dieu-dong-bo-nhiem-56-can-bo-5161515.html"
+      ],
+      "titles": [
+        "đà nẵng luân chuyển 56 cán bộ điều nhiều lãnh đạo cấp thành phố về cơ sở",
+        "đà nẵng điều động bổ nhiệm chỉ định 56 vị trí cán bộ",
+        "đà nẵng điều động bổ nhiệm 56 cán bộ"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Cục Cảnh sát giao thông xác minh vụ xe đầu kéo và ô tô 5 chỗ chèn ép nhau trên cao tốc TP.HCM - Trung Lương",
+      "links": [
+        "https://dantri.com.vn/thoi-su/xac-minh-clip-xe-dau-keo-chen-ep-o-to-con-tren-cao-toc-tphcm-trung-luong-20261229175457449.htm",
+        "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html"
+      ],
+      "titles": [
+        "xác minh clip xe đầu kéo chèn ép ô tô con trên cao tốc tphcm trung lương",
+        "xe tải chèn ôtô 5 chỗ trên cao tốc tp hcm trung lương"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Đèo D'Ran trên quốc lộ 20 cho phép xe tải từ 5 tấn và xe khách từ 16 chỗ qua lại từ ngày 30/12",
+      "links": [
+        "https://tuoitre.vn/deo-dran-noi-phan-rang-da-lat-cho-xe-tai-tu-5-tan-xe-khach-tu-16-cho-chay-lai-tu-30-12-100261229175813517.htm",
+        "https://dantri.com.vn/thoi-su/go-han-che-xe-khach-o-to-tai-qua-deo-noi-da-lat-phan-rang-20261229135226976.htm"
+      ],
+      "titles": [
+        "đèo d ran nối phan rang đà lạt cho xe tải từ 5 tấn xe khách từ 16 chỗ chạy lại từ 30 12",
+        "gỡ hạn chế xe khách ô tô tải qua đèo nối đà lạt phan rang"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Thủ tướng Lê Minh Hưng đề xuất 3 định hướng chiến lược tại Hội nghị cấp cao Mê Kông - Lan Thương lần thứ 5",
+      "links": [
+        "https://thanhnien.vn/hai-sang-kien-cua-viet-nam-tai-hoi-nghi-cap-cao-me-kong-lan-thuong-185261229191537417.htm",
+        "https://dantri.com.vn/thoi-su/tao-dieu-kien-de-trung-quoc-tang-cuong-nhap-khau-nong-san-cua-viet-nam-20261229192243614.htm"
+      ],
+      "titles": [
+        "hai sáng kiến của việt nam tại hội nghị cấp cao mê kông lan thương",
+        "tạo điều kiện để trung quốc tăng cường nhập khẩu nông sản của việt nam"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Tập đầu series Harry Potter thu hút 46,8 triệu lượt xem toàn cầu trong ba ngày, lập kỷ lục mở màn trên HBO và HBO Max",
+      "links": [
+        "https://vnexpress.net/series-harry-potter-gay-sot-tren-hbo-5161372.html",
+        "https://dantri.com.vn/giai-tri/phim-harry-potter-moi-lap-ky-luc-gay-sot-toan-cau-du-gay-tranh-cai-20261229164153105.htm",
+        "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+        "https://tuoitre.vn/harry-potter-cua-hbo-tiem-nang-va-tranh-cai-song-hanh-100261229155758748.htm"
+      ],
+      "titles": [
+        "series harry potter gây sốt trên hbo",
+        "phim harry potter mới lập kỷ lục gây sốt toàn cầu dù gây tranh cãi",
+        "harry potter series reaches 46 8m global viewers skydance says",
+        "harry potter của hbo tiềm năng và tranh cãi song hành"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Phim Phi vụ bông tuyết vàng của đạo diễn Dương Khắc Linh dừng chiếu với doanh thu khoảng 955 triệu đồng",
+      "links": [
+        "https://dantri.com.vn/giai-tri/phim-do-steven-nguyen-dong-chinh-roi-rap-doanh-thu-chua-noi-1-ty-dong-20261229161223682.htm"
+      ],
+      "titles": [
+        "phim do steven nguyễn đóng chính rời rạp doanh thu chưa nổi 1 tỷ đồng"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Sở Văn hóa và Thể thao TPHCM lên tiếng về vụ việc của Hứa Minh Đạt, Hiếu Hiền, Quách Ngọc Tuyên",
+      "links": [
+        "https://vietnamnet.vn/vu-quach-ngoc-tuyen-hua-minh-dat-so-van-hoa-len-tieng-viec-go-phim-giang-ho-2589568.html",
+        "https://dantri.com.vn/giai-tri/so-van-hoa-neu-ly-do-phim-giang-ho-bien-mat-xem-xet-khoa-song-nghe-si-20261229140913209.htm"
+      ],
+      "titles": [
+        "quách ngọc tuyên hứa minh đạt bị bắt sở văn hóa lên tiếng việc gỡ phim giang hồ",
+        "sở văn hóa nêu lý do phim giang hồ biến mất xem xét khóa sóng nghệ sĩ"
       ]
     }
   ]
