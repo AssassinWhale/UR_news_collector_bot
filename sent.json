@@ -1,458 +1,15 @@
 {
   "slots": [
-    "2026-12-27T17:50:00+07:00",
     "2026-12-27T20:50:00+07:00",
     "2026-12-28T06:50:00+07:00",
     "2026-12-28T11:50:00+07:00",
     "2026-12-28T17:50:00+07:00",
     "2026-12-28T20:50:00+07:00",
     "2026-12-29T06:50:00+07:00",
-    "2026-12-29T11:50:00+07:00"
+    "2026-12-29T11:50:00+07:00",
+    "2026-12-29T17:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "HLV Maresca cân nhắc cho thủ môn Donnarumma nghỉ ngơi sau sai lầm khiến Man City suýt mất điểm trước Newcastle",
-      "links": [
-        "https://tuoitre.vn/hlv-man-city-muon-loai-donnarumma-sau-nhung-sai-lam-lien-tiep-100261227111404345.htm",
-        "https://vietnamnet.vn/donnarumma-lien-tuc-hai-man-city-maresca-tuyen-bo-gay-sung-so-2588752.html",
-        "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "hlv man city muốn loại donnarumma sau những sai lầm liên tiếp",
-        "donnarumma liên tục hại man city enzo maresca tuyên bố gây sững sờ",
-        "donnarumma needs to be taken out of man city team rooney"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Bayern Munich muốn hỏi mượn Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027",
-      "links": [
-        "https://dantri.com.vn/the-thao/bayern-munich-muon-chieu-mo-ngoi-sao-man-utd-de-thay-the-harry-kane-20261227073101903.htm",
-        "https://thanhnien.vn/mu-gay-soc-day-rashford-ra-di-trong-canh-bac-mua-sam-200-trieu-bang-185261227081233817.htm"
-      ],
-      "titles": [
-        "bayern munich muốn chiêu mộ ngôi sao man utd để thay thế harry kane",
-        "m u gây sốc đẩy rashford ra đi trong canh bạc mua sắm 200 triệu bảng"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Man Utd đối mặt nguy cơ xuống hạng và tương lai HLV Pochettino bị đặt dấu hỏi lớn",
-      "links": [
-        "https://dantri.com.vn/the-thao/man-utd-duoc-goi-y-bo-nhiem-sam-allardyce-neu-sa-thai-pochettino-20261227170613488.htm",
-        "https://dantri.com.vn/the-thao/su-trung-hop-dang-so-khien-man-utd-lo-lang-xuong-hang-20261227144019269.htm",
-        "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-thua-nottingham-man-united-chim-sau-day-bang-100261225153750899.htm",
-        "https://vietnamnet.vn/nhan-dinh-bong-da-mu-vs-nottingham-forest-tim-duong-song-noi-day-bang-2588656.html"
-      ],
-      "titles": [
-        "man utd được gợi ý bổ nhiệm sam allardyce nếu sa thải pochettino",
-        "sự trùng hợp đáng sợ khiến man utd lo lắng xuống hạng",
-        "dự đoán tỉ số ngoại hạng anh thua nottingham man united chìm sâu đáy bảng",
-        "nhận định mu vs nottingham forest thắng để tìm đường sống"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "U23 nữ Việt Nam đánh bại U18 nữ Quảng Châu 5-0 trong trận giao hữu tại Trung Quốc",
-      "links": [
-        "https://tuoitre.vn/u23-nu-viet-nam-thang-tran-giao-huu-thu-hai-o-trung-quoc-100261227151227915.htm",
-        "https://tuoitre.vn/thu-mon-bat-gon-qua-phat-den-nhung-lai-de-roi-bong-vao-luoi-sau-nu-hon-tu-dong-doi-100261227063520964.htm"
-      ],
-      "titles": [
-        "u23 nữ việt nam thắng trận giao hữu thứ hai ở trung quốc",
-        "thủ môn bắt gọn quả phạt đền nhưng lại để rơi bóng vào lưới sau nụ hôn từ đồng đội"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Trung vệ Lương Chí Khải gãy 3 xương sườn và phải nghỉ thi đấu ít nhất 2 tháng",
-      "links": [
-        "https://tuoitre.vn/trung-ve-viet-kieu-luong-chi-khai-gay-3-xuong-suon-100261227153625609.htm"
-      ],
-      "titles": [
-        "trung vệ việt kiều lương chí khải gãy 3 xương sườn"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Tiền đạo gốc Việt Ibrahim Maza tranh thủ kỳ nghỉ đông về quê ngoại du lịch và chơi bóng phong trào",
-      "links": [
-        "https://vnexpress.net/tien-dao-bundesliga-ghi-tuyet-pham-tren-san-phui-viet-nam-5160699.html"
-      ],
-      "titles": [
-        "tiền đạo bundesliga ghi tuyệt phẩm trên sân phủi việt nam"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "bongda",
-      "h": "Liverpool bị Hull City cầm hòa 1-1 trong trận đấu trọng tài biên đã phải gửi lời xin lỗi",
-      "links": [
-        "https://tuoitre.vn/tro-ly-trong-tai-noi-xin-loi-sau-khi-liverpool-bi-go-hoa-vi-luat-60-giay-100261227091437405.htm",
-        "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "trợ lý trọng tài nói xin lỗi sau khi liverpool bị gỡ hòa vì luật 60 giây",
-        "is the injury time out law flawed"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "cr7",
-      "h": "Thủ môn Diogo Costa xác nhận Ronaldo từ giã đội tuyển Bồ Đào Nha sau mâu thuẫn không thể hàn gắn với HLV Jorge Jesus",
-      "links": [
-        "https://dantri.com.vn/the-thao/he-lo-ve-mau-thuan-cang-thang-cua-cronaldo-o-tuyen-bo-dao-nha-20261227122610480.htm"
-      ],
-      "titles": [
-        "hé lộ về mâu thuẫn căng thẳng của c ronaldo ở tuyển bồ đào nha"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "game",
-      "h": "Game nhập vai hành động Blood Axe ra mắt trên Steam sau 5 năm phát triển",
-      "links": [
-        "https://gamek.vn/lay-boi-canh-than-thoai-bac-au-tua-game-soulslike-day-hua-hen-chinh-thuc-len-ke-steam-sau-5-nam-phat-trien-giam-gia-ngay-ngay-dau-178261225175006095.chn"
-      ],
-      "titles": [
-        "lấy bối cảnh thần thoại bắc âu tựa game soulslike đầy hứa hẹn chính thức lên kệ steam sau "
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "game",
-      "h": "Bản demo Untangle the Internet đạt hơn 260.000 lượt tải và 2.792 người chơi",
-      "links": [
-        "https://gamek.vn/chang-can-do-hoa-bom-tan-tua-game-chi-xoay-quanh-viec-go-roi-day-mang-bat-ngo-thu-hut-hon-200000-luot-wishlist-tren-steam-178261225160018578.chn"
-      ],
-      "titles": [
-        "chẳng cần đồ họa bom tấn tựa game chỉ xoay quanh việc gỡ rối dây mạng bất ngờ thu hút hơn "
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "game",
-      "h": "Game nhập vai hành động Ascenfell đạt 91% đánh giá tích cực trên Steam",
-      "links": [
-        "https://gamek.vn/steam-ra-mat-tua-game-nhap-vai-mien-phi-sieu-chat-luong-91-rating-tich-cuc-choi-la-me-178261224101434742.chn"
-      ],
-      "titles": [
-        "steam ra mắt tựa game nhập vai miễn phí siêu chất lượng 91 rating tích cực chơi là mê"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "game",
-      "h": "Epic Games Store tặng miễn phí game âm nhạc UNBEATABLE trị giá gần 400.000 đồng",
-      "links": [
-        "https://gamek.vn/phan-qua-bi-an-thu-11-cua-epic-games-store-lo-dien-la-tua-game-so-huu-rating-93-tich-cuc-gia-goc-gan-400000-dong-178261227093748148.chn"
-      ],
-      "titles": [
-        "phần quà bí ẩn thứ 11 của epic games store lộ diện là tựa game sở hữu rating 93 tích cực g"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "game",
-      "h": "Game kinh dị tâm lý The Forest Watches chính thức chuyển sang miễn phí hoàn toàn",
-      "links": [
-        "https://gamek.vn/vua-ra-mat-trong-nam-2026-tua-game-nay-bat-ngo-mien-phi-hoan-toan-tren-steam-nguoi-choi-nhanh-tay-nhan-ngay-178261224100150411.chn"
-      ],
-      "titles": [
-        "vừa ra mắt trong năm 2026 tựa game này bất ngờ miễn phí hoàn toàn trên steam người chơi nh"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "game",
-      "h": "Game bắn súng CyberArena sẽ chuyển sang trả phí 1,99 USD từ ngày 29/12/2026",
-      "links": [
-        "https://gamek.vn/steam-sap-thu-phi-mot-tua-game-ban-sung-day-hap-dan-game-thu-nhanh-tay-nhan-mien-phi-truoc-ngay-29-12-178261224094302852.chn"
-      ],
-      "titles": [
-        "steam sắp thu phí một tựa game bắn súng đầy hấp dẫn game thủ nhanh tay nhận miễn phí trước"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "ai",
-      "h": "AI giúp nhà nghiên cứu phát hiện tàu Apollo 8 chụp ánh sáng vụ thử hạt nhân Trung Quốc năm 1968",
-      "links": [
-        "https://vnexpress.net/ai-phat-hien-chi-tiet-bi-bo-qua-58-nam-trong-anh-apollo-8-5160608.html"
-      ],
-      "titles": [
-        "ai phát hiện chi tiết bị bỏ qua 58 năm trong ảnh apollo 8"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "ai",
-      "h": "Bộ tăng tốc suy luận Phalanx đoạt giải nhất cuộc thi thiết kế vi mạch TP HCM lần ba",
-      "links": [
-        "https://vnexpress.net/bo-tang-toc-suy-luan-ai-doat-giai-nhat-thiet-ke-vi-mach-tp-hcm-5160571.html"
-      ],
-      "titles": [
-        "bộ tăng tốc suy luận ai đoạt giải nhất thiết kế vi mạch tp hcm"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "ai",
-      "h": "Mỹ siết quy định GPU khiến giá RAM và ổ cứng SSD dự báo giảm từ năm sau",
-      "links": [
-        "https://vnexpress.net/gia-chip-nho-co-the-ha-nhiet-nam-2027-5159483.html"
-      ],
-      "titles": [
-        "giá chip nhớ có thể hạ nhiệt năm 2027"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế khẳng định Việt Nam chưa ghi nhận ca mắc MERS-CoV, nguy cơ lây truyền ở mức rất thấp",
-      "links": [
-        "https://tuoitre.vn/mot-so-nuoc-tang-kiem-soat-y-te-vi-mers-cov-viet-nam-danh-gia-nguy-co-ra-sao-100261227121310087.htm",
-        "https://tuoitre.vn/kyrgyzstan-kazakhstan-va-tajikistan-siet-kiem-dich-bien-gioi-sau-khi-trung-quoc-co-ca-nhiem-mers-100261227094157885.htm",
-        "https://vnexpress.net/mers-khac-covid-19-the-nao-5160509.html"
-      ],
-      "titles": [
-        "một số nước tăng kiểm soát y tế vì mers cov việt nam đánh giá nguy cơ ra sao",
-        "kyrgyzstan kazakhstan và tajikistan siết kiểm dịch biên giới sau khi trung quốc có ca nhiễ",
-        "mers khác covid 19 thế nào"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Nguyễn Tri Phương khắc phục xong sự cố mã độc, hoạt động khám chữa bệnh trở lại bình thường",
-      "links": [
-        "https://tuoitre.vn/benh-vien-nguyen-tri-phuong-khac-phuc-duoc-ma-doc-tan-cong-kham-chua-benh-binh-thuong-100261227113637417.htm",
-        "https://vnexpress.net/gap-su-co-ma-doc-benh-vien-o-tp-hcm-gian-doan-kham-benh-5160658.html"
-      ],
-      "titles": [
-        "bệnh viện nguyễn tri phương khắc phục được mã độc tấn công khám chữa bệnh bình thường",
-        "gặp sự cố mã độc bệnh viện ở tp hcm gián đoạn khám bệnh"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "9 học sinh ở Phú Thọ nhập cấp cứu sau khi bắt chước ăn cây dây ký ninh theo video trên TikTok",
-      "links": [
-        "https://tuoitre.vn/sau-khi-an-thu-cay-day-ky-ninh-theo-trao-luu-tiktok-nhieu-hoc-sinh-vao-cap-cuu-100261226215138022.htm"
-      ],
-      "titles": [
-        "sau khi ăn thử cây dây ký ninh theo trào lưu tiktok nhiều học sinh vào cấp cứu"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế đề xuất danh mục thuốc hiếm mới tăng lên 310 hoạt chất điều trị bệnh hiếm gặp",
-      "links": [
-        "https://tuoitre.vn/bo-y-te-de-xuat-danh-muc-310-thuoc-dieu-tri-benh-hiem-gap-co-nhieu-thuoc-dieu-tri-ung-thu-100261226151006728.htm"
-      ],
-      "titles": [
-        "bộ y tế đề xuất danh mục 310 thuốc điều trị bệnh hiếm gặp có nhiều thuốc điều trị ung thư"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế yêu cầu làm rõ vụ phụ nữ 35 tuổi tử vong sau khi hút mỡ bụng tại Bệnh viện Đa khoa Hà Thành",
-      "links": [
-        "https://tuoitre.vn/hut-mo-khong-phai-cach-giam-can-nhieu-bien-chung-de-doa-tinh-mang-khi-hut-mo-bung-100261226211408695.htm"
-      ],
-      "titles": [
-        "hút mỡ không phải cách giảm cân nhiều biến chứng đe dọa tính mạng khi hút mỡ bụng"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "suckhoe",
-      "h": "Viện Tim mạch Bệnh viện 19-8 cứu sống người cao tuổi bị hở van hai lá bằng kỹ thuật kẹp qua ống thông",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/chi-di-bo-cung-tho-doc-2-benh-nhan-duoc-sua-van-tim-khong-can-mo-mo-20261226205328883.htm"
-      ],
-      "titles": [
-        "chỉ đi bộ cũng thở dốc 2 bệnh nhân được sửa van tim không cần mổ mở"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Thủ tướng Lê Minh Hưng dự Hội nghị cấp cao Mekong - Lan Thương lần thứ 5 tại Trung Quốc",
-      "links": [
-        "https://tuoitre.vn/thu-tuong-le-minh-hung-bat-dau-chuyen-cong-tac-trung-quoc-dau-tien-100261226234646999.htm",
-        "https://dantri.com.vn/thoi-su/thu-tuong-le-minh-hung-toi-trung-quoc-bat-dau-chuyen-cong-tac-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-20261227110716101.htm",
-        "https://thanhnien.vn/thu-tuong-le-minh-hung-bat-dau-du-hoi-nghi-cap-cao-me-kong-lan-thuong-185261227131525894.htm"
-      ],
-      "titles": [
-        "thủ tướng lê minh hưng bắt đầu chuyến công tác trung quốc đầu tiên",
-        "thủ tướng lê minh hưng tới trung quốc bắt đầu chuyến công tác dự hội nghị cấp cao hợp tác ",
-        "thủ tướng lê minh hưng bắt đầu dự hội nghị cấp cao mê kông lan thương"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "TP.HCM mở rộng quốc lộ 22 đoạn từ An Sương đến Vành đai 3 lên 10 làn xe với vốn 5.137 tỷ đồng",
-      "links": [
-        "https://vnexpress.net/tp-hcm-duyet-hon-5-100-ty-dong-mo-rong-quoc-lo-noi-tay-ninh-len-60-m-5160657.html"
-      ],
-      "titles": [
-        "tp hcm duyệt hơn 5 100 tỷ đồng mở rộng quốc lộ nối tây ninh lên 60 m"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Thanh tra Chính phủ chỉ ra loạt vi phạm tuyển sinh và đào tạo tại 3 trường đại học",
-      "links": [
-        "https://vietnamnet.vn/thanh-tra-chinh-phu-cong-bo-loat-vi-pham-tai-3-truong-dai-hoc-2588975.html",
-        "https://dantri.com.vn/thoi-su/cong-bo-loat-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227094345541.htm"
-      ],
-      "titles": [
-        "thanh tra chính phủ công bố loạt vi phạm tại 3 trường đại học",
-        "công bố loạt vi phạm tại đại học duy tân phenikaa nguyễn tất thành"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Hà Nội nghiên cứu xây dựng hai tuyến hầm thoát nước sâu dọc sông Tô Lịch và Vành đai 3",
-      "links": [
-        "https://vietnamnet.vn/ha-noi-tinh-xay-ham-chong-ngap-o-do-sau-den-40m-2588982.html",
-        "https://dantri.com.vn/thoi-su/ha-noi-nghien-cuu-xay-ham-thoat-nuoc-o-do-sau-den-40m-de-chong-ngap-20261227101329446.htm"
-      ],
-      "titles": [
-        "hà nội tính xây hầm chống ngập ở độ sâu đến 40m",
-        "hà nội nghiên cứu xây hầm thoát nước ở độ sâu đến 40m để chống ngập"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Cục An ninh điều tra Bộ Công an đón nhận danh hiệu Anh hùng Lực lượng vũ trang nhân dân lần thứ 2",
-      "links": [
-        "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-tang-danh-hieu-anh-hung-luc-luong-vu-trang-nhan-dan-cho-cuc-an-ninh-dieu-tra-10026122714132272.htm",
-        "https://dantri.com.vn/thoi-su/cuc-an-ninh-dieu-tra-lan-thu-hai-don-nhan-danh-hieu-anh-hung-20261227125900195.htm",
-        "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-100261227122055939.htm"
-      ],
-      "titles": [
-        "tổng bí thư chủ tịch nước tô lâm trao tặng danh hiệu anh hùng lực lượng vũ trang nhân dân ",
-        "cục an ninh điều tra lần thứ hai đón nhận danh hiệu anh hùng",
-        "tổng bí thư chủ tịch nước tô lâm dự lễ kỷ niệm 75 năm ngày truyền thống lực lượng an ninh "
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "chinhphu",
-      "h": "Luật Bảo hiểm xã hội mới từ 1-3-2027 bỏ giới hạn 12 tháng với văn bản ủy quyền nhận lương hưu",
-      "links": [
-        "https://tuoitre.vn/cac-quy-dinh-moi-co-loi-cho-nguoi-huong-luong-huu-tu-1-3-2027-100261227132404568.htm"
-      ],
-      "titles": [
-        "các quy định mới có lợi cho người hưởng lương hưu từ 1 3 2027"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Mỹ Tâm và Trúc Nhân biểu diễn tại đại nhạc hội Hò Dô 2026 thu hút 170.000 lượt khách tham gia",
-      "links": [
-        "https://vietnamnet.vn/my-tam-coi-phang-ao-tu-tin-khoe-vu-dao-goi-cam-truoc-khan-gia-2588930.html",
-        "https://dantri.com.vn/giai-tri/my-tam-thay-do-trong-tich-tac-bien-nguoi-tphcm-cuong-nhiet-den-cuoi-dem-20261227115440621.htm",
-        "https://vnexpress.net/my-tam-cung-hang-nghin-khan-gia-hat-uoc-gi-5160626.html",
-        "https://tuoitre.vn/my-tam-giu-chuoi-3-nam-lien-tiep-dien-tai-hozo-khan-gia-quay-qua-da-100261227012255511.htm"
-      ],
-      "titles": [
-        "mỹ tâm cởi phăng áo tự tin khoe vũ đạo gợi cảm trước hàng nghìn khán giả",
-        "mỹ tâm thay đồ trong tích tắc biển người tphcm cuồng nhiệt đến cuối đêm",
-        "mỹ tâm cùng hàng nghìn khán giả hát ước gì",
-        "mỹ tâm giữ chuỗi 3 năm liên tiếp diễn tại hozo khán giả quẩy quá đã"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Đại nhạc hội Say hi 2027 quy tụ 27 nghệ sĩ và hơn 200 người biểu diễn tại TPHCM",
-      "links": [
-        "https://dantri.com.vn/giai-tri/phao-hoa-ruc-sang-200-nghe-si-bieu-dien-su-kien-don-2027-tai-tphcm-20261227112008287.htm",
-        "https://thanhnien.vn/nsut-thanh-loc-song-ca-cung-phuong-my-chi-185261227102546704.htm",
-        "https://tuoitre.vn/khan-gia-say-hi-2027-noi-da-ga-khi-thanh-loc-cung-dan-anh-trai-em-xinh-hat-da-co-hoai-lang-100261227091537047.htm",
-        "https://vnexpress.net/200-nghe-si-khuay-dong-san-khau-am-nhac-chao-nam-moi-5160624.html"
-      ],
-      "titles": [
-        "pháo hoa rực sáng 200 nghệ sĩ biểu diễn sự kiện đón 2027 tại tphcm",
-        "nsưt thành lộc song ca cùng phương mỹ chi",
-        "khán giả say hi 2027 nổi da gà khi thành lộc cùng dàn anh trai em xinh hát dạ cổ hoài lang",
-        "200 nghệ sĩ khuấy động sân khấu âm nhạc chào năm mới"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Phạm Anh Duy dừng chân tại The Masked Singer 2026 sau khi lộ diện là mascot Cậu Tư Lành",
-      "links": [
-        "https://thanhnien.vn/tran-thanh-nghen-ngao-khi-noi-ve-goc-khuat-it-ai-thay-cua-le-quyen-185261227125306091.htm",
-        "https://vietnamnet.vn/ca-si-mat-na-cau-tu-lanh-la-pham-anh-duy-tran-thanh-bat-khoc-2588966.html",
-        "https://vnexpress.net/ba-ung-vien-vao-chung-ket-ca-si-mat-na-2026-5160616.html",
-        "https://tuoitre.vn/pham-anh-duy-lo-dien-tai-ca-si-mat-na-nguoi-xem-ru-nhau-gia-bo-bat-ngo-100261227012948023.htm"
-      ],
-      "titles": [
-        "trấn thành nghẹn ngào khi nói về góc khuất ít ai thấy của lệ quyên",
-        "cậu tư lành lộ diện là phạm anh duy mad long khiến trấn thành bật khóc",
-        "ba ứng viên vào chung kết ca sĩ mặt nạ 2026",
-        "phạm anh duy lộ diện tại ca sĩ mặt nạ người xem rủ nhau giả bộ bất ngờ"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Hòa Minzy trình diễn áo dài kết hợp catwalk cùng 20 người mẫu tại No Drugs Concert ở Hà Nội",
-      "links": [
-        "https://vietnamnet.vn/sao-viet-26-12-2026-hoa-minzy-hen-ho-chong-phuong-oanh-tuoi-37-2588828.html",
-        "https://vnexpress.net/hoa-minzy-dien-ao-dai-cung-dan-mau-giua-troi-dong-5160669.html",
-        "https://vietnamnet.vn/ca-si-hoa-minzy-cung-2-a-hau-dien-giua-gia-ret-13-do-c-o-svd-my-dinh-2588951.html"
-      ],
-      "titles": [
-        "hoà minzy hẹn hò chồng quân nhân diễn viên phương oanh tươi tắn tuổi 37",
-        "hòa minzy diễn áo dài cùng dàn mẫu giữa trời đông",
-        "ca sĩ hòa minzy cùng 2 á hậu diễn giữa giá rét 13 độ c ở svđ mỹ đình"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ban nhạc Bức Tường tổ chức đêm nhạc TIX3 Live Tour 2026 ra mắt album thứ 8 tại TPHCM",
-      "links": [
-        "https://dantri.com.vn/giai-tri/dem-nhac-buc-tuong-tai-tphcm-thuy-chi-phuong-thanh-khuay-dong-khan-gia-20261227084835251.htm",
-        "https://vnexpress.net/thuy-chi-hat-rock-cung-buc-tuong-5160631.html"
-      ],
-      "titles": [
-        "đêm nhạc bức tường tại tphcm thùy chi phương thanh khuấy động khán giả",
-        "thùy chi hát rock cùng bức tường"
-      ]
-    },
-    {
-      "t": "2026-12-27T17:50:21+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Ca sĩ Hoa Thần Vũ bị gãy xương sườn sau tai nạn ngã trước thềm biểu diễn nhưng vẫn hoàn thành lịch trình",
-      "links": [
-        "https://vietnamnet.vn/ca-si-hoa-than-vu-gay-xuong-suon-van-bieu-dien-gan-50-phut-2588995.html"
-      ],
-      "titles": [
-        "ca sĩ hoa thần vũ gãy xương sườn vẫn biểu diễn gần 50 phút"
-      ]
-    },
     {
       "t": "2026-12-27T20:50:22+07:00",
       "topic": "bongda",
@@ -2605,6 +2162,257 @@
       ],
       "titles": [
         "tủn cùi bắp lý huỳnh my thử sức tại miss international queen vietnam 2027"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "bongda",
+      "h": "Ibrahima Konate khẳng định chia tay Liverpool không phải vì lý do người hâm mộ nghĩ và đặt mục tiêu thành trung vệ hay nhất thế giới tại Real Madrid",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "konate on liverpool exit and wanting to become best in the world"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "bongda",
+      "h": "Nam Định gia hạn hợp đồng đến năm 2029 với bốn cầu thủ Nguyễn Tuấn Anh, Nguyễn Văn Toàn, Trần Văn Kiên và Ngô Đức Huy",
+      "links": [
+        "https://thanhnien.vn/clb-nam-dinh-giu-chan-van-toan-tuan-anh-den-nam-2029-yen-tam-cong-hien-18526122915212994.htm"
+      ],
+      "titles": [
+        "clb nam định giữ chân văn toàn tuấn anh đến năm 2029 yên tâm cống hiến"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "bongda",
+      "h": "Inter Milan cân nhắc chiêu mộ thủ môn Gianluigi Donnarumma của Man City trong kế hoạch chuẩn bị cho mùa giải 2027-2028",
+      "links": [
+        "https://tuoitre.vn/thu-mon-donnarumma-duoc-san-don-du-choi-te-tai-man-city-100261229112411891.htm",
+        "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca"
+      ],
+      "titles": [
+        "thủ môn donnarumma được săn đón dù chơi tệ tại man city",
+        "donnarumma s yips leaves reluctant maresca with no choice but to act john brewin"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "ai",
+      "h": "Hàng loạt vụ tấn công mạng tích hợp AI tại Nhật, Hàn và Mỹ gây gián đoạn hệ thống y tế, chính phủ và rò rỉ dữ liệu hàng trăm nghìn người",
+      "links": [
+        "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html"
+      ],
+      "titles": [
+        "hacker khuấy đảo thế giới những ngày cuối năm"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "suckhoe",
+      "h": "Bộ Y tế hạ độ tuổi tầm soát đái tháo đường từ 45 xuống 35 tuổi",
+      "links": [
+        "https://vietnamnet.vn/ha-do-tuoi-tam-soat-dai-thao-duong-xuong-35-voi-nguoi-khong-co-dau-hieu-dac-biet-2589597.html"
+      ],
+      "titles": [
+        "hạ độ tuổi tầm soát đái tháo đường xuống 35 với người không có dấu hiệu đặc biệt"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Đức Giang dùng thiết bị bay không người lái vận chuyển y tế giúp rút ngắn thời gian",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/mot-benh-vien-ha-noi-thuc-hien-80-chuyen-bay-cho-benh-pham-bang-uav-20261229141651316.htm"
+      ],
+      "titles": [
+        "một bệnh viện hà nội thực hiện 80 chuyến bay chở bệnh phẩm bằng uav"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "suckhoe",
+      "h": "Thanh tra Chính phủ phát hiện Traphaco dùng phụ gia thực phẩm sản xuất 1.347 lô thuốc",
+      "links": [
+        "https://vietnamnet.vn/co-phai-thu-hoi-1-347-lo-thuoc-traphaco-dung-nguyen-lieu-khong-dung-quy-dinh-2584655.html",
+        "https://vnexpress.net/vien-pasteur-tp-hcm-vaccine-het-han-duoc-biet-tru-khong-tiem-cho-dan-5161398.html"
+      ],
+      "titles": [
+        "1 347 lô thuốc traphaco dùng nguyên liệu không đúng quy định có phải thu hồi",
+        "viện pasteur tp hcm vaccine hết hạn được biệt trữ không tiêm cho dân"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "suckhoe",
+      "h": "Nam sinh 14 tuổi bị áp xe hốc mắt trái do biến chứng viêm xoang cấp",
+      "links": [
+        "https://vnexpress.net/viem-xoang-tan-cong-len-mat-be-trai-14-tuoi-gay-ap-xe-5161241.html",
+        "https://thanhnien.vn/be-trai-14-tuoi-ap-xe-o-mat-loi-mat-do-bien-chung-viem-xoang-cap-185261229100356519.htm"
+      ],
+      "titles": [
+        "viêm xoang tấn công lên mắt bé trai 14 tuổi gây áp xe",
+        "bé trai 14 tuổi áp xe ổ mắt lồi mắt do biến chứng viêm xoang cấp"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "suckhoe",
+      "h": "Nam thanh niên 24 tuổi bị tổn thương thận cấp do ăn hơn 200g protein mỗi ngày",
+      "links": [
+        "https://vnexpress.net/chang-trai-suy-than-cap-sau-4-thang-an-lam-dung-protein-5161261.html"
+      ],
+      "titles": [
+        "chàng trai suy thận cấp sau 4 tháng ăn lạm dụng protein"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "suckhoe",
+      "h": "Thợ cắt tóc 30 tuổi nguy kịch vì nhiễm ký sinh trùng sốt rét sau khi về nước",
+      "links": [
+        "https://vietnamnet.vn/tho-cat-toc-nguy-kich-vi-ky-sinh-trung-sot-ret-2589618.html"
+      ],
+      "titles": [
+        "người đàn ông trẻ nguy kịch vì ký sinh trùng sốt rét sau chuyến đi nước ngoài"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "chinhphu",
+      "h": "Tai nạn đèo Tam Đảo ngày 27/12 khiến 2 người bị thương do xe máy mất phanh",
+      "links": [
+        "https://dantri.com.vn/thoi-su/doi-nam-nu-di-du-lich-bang-xe-may-gap-nan-khi-do-deo-tam-dao-20261229150129493.htm",
+        "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cong-tac-kiem-tra-giam-sat-phai-chu-dong-hon-gop-phan-thuc-day-phat-trien-100261229125328757.htm",
+        "https://dantri.com.vn/thoi-su/khong-the-de-dang-vien-vi-pham-nguoi-dan-biet-nhung-chi-bo-khong-biet-20261229132014826.htm"
+      ],
+      "titles": [
+        "đôi nam nữ đi du lịch bằng xe máy gặp nạn khi đổ đèo tam đảo",
+        "tổng bí thư chủ tịch nước tô lâm công tác kiểm tra giám sát phải chủ động hơn góp phần thú",
+        "không thể để đảng viên vi phạm người dân biết nhưng chi bộ không biết"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "chinhphu",
+      "h": "Chính phủ ban hành nghị định dùng số định danh cá nhân làm mã hồ sơ điện tử công chức từ 1/1/2027",
+      "links": [
+        "https://vnexpress.net/moi-can-bo-cong-chuc-co-mot-ho-so-dien-tu-5161459.html"
+      ],
+      "titles": [
+        "mỗi cán bộ công chức có một hồ sơ điện tử"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "chinhphu",
+      "h": "Dự án Luật Thanh tra sửa đổi đề xuất đổi tên Thanh tra Chính phủ thành Thanh tra Nhà nước",
+      "links": [
+        "https://vietnamnet.vn/de-xuat-doi-ten-thanh-tra-chinh-phu-2589556.html",
+        "https://dantri.com.vn/thoi-su/de-xuat-ten-goi-tong-thanh-tra-nha-nuoc-thanh-tra-vien-co-quyen-kham-xet-20261229124009525.htm"
+      ],
+      "titles": [
+        "đề xuất đổi tên thanh tra chính phủ thanh tra viên có quyền khám xét",
+        "đề xuất tên gọi tổng thanh tra nhà nước thanh tra viên có quyền khám xét"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "chinhphu",
+      "h": "Bộ Quốc phòng tổ chức lại Khu Liên hợp thể thao quốc gia thành Khu Liên hợp thể thao Quân đội",
+      "links": [
+        "https://dantri.com.vn/thoi-su/khu-lien-hop-the-thao-quoc-gia-chinh-thuc-mang-ten-moi-20261229161715809.htm",
+        "https://tuoitre.vn/cong-bo-quyet-dinh-to-chuc-lai-khu-lien-hop-the-thao-quoc-gia-thanh-khu-lien-hop-the-thao-quan-doi-100261229111006436.htm"
+      ],
+      "titles": [
+        "khu liên hợp thể thao quốc gia chính thức mang tên mới",
+        "công bố quyết định tổ chức lại khu liên hợp thể thao quốc gia thành khu liên hợp thể thao "
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "chinhphu",
+      "h": "Tập đoàn Đường sắt áp dụng lương tối thiểu 15 triệu đồng/tháng cho lao động kỹ thuật từ 1/1/2027",
+      "links": [
+        "https://dantri.com.vn/thoi-su/duong-sat-tuyen-nhan-luc-cong-nghe-tra-luong-tu-15-trieu-dongthang-20261229154654776.htm"
+      ],
+      "titles": [
+        "đường sắt tuyển nhân lực công nghệ trả lương từ 15 triệu đồng tháng"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "chinhphu",
+      "h": "TP.HCM kiểm định khí thải xe máy từ 1/7/2027 và xử phạt vi phạm từ ngày 1/1/2029",
+      "links": [
+        "https://dantri.com.vn/thoi-su/chu-xe-may-tai-tphcm-co-18-thang-de-kiem-dinh-khi-thai-20261229151647583.htm",
+        "https://tuoitre.vn/kiem-dinh-khi-thai-xe-may-tai-tphcm-tu-1-7-2027-du-kien-muc-gia-ra-sao-100261229124220871.htm"
+      ],
+      "titles": [
+        "chủ xe máy tại tphcm có 18 tháng để kiểm định khí thải",
+        "kiểm định khí thải xe máy tại tp hcm từ 1 7 2027 dự kiến mức giá ra sao"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Deva Cassel đứng đầu bảng xếp hạng 100 gương mặt đẹp nhất thế giới năm 2026",
+      "links": [
+        "https://tuoitre.vn/deva-cassel-my-nhan-dep-nhat-the-gioi-nam-2026-100261229160921369.htm",
+        "https://vnexpress.net/khan-gia-tiec-nho-vu-mong-lung-5161383.html"
+      ],
+      "titles": [
+        "deva cassel mỹ nhân đẹp nhất thế giới năm 2026",
+        "khán giả tiếc nhớ vu mông lung"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Katy Perry và Justin Trudeau dự định đính hôn sau hơn một năm hẹn hò",
+      "links": [
+        "https://tuoitre.vn/katy-perry-sap-dinh-hon-voi-ong-justin-trudeau-100261229145202891.htm",
+        "https://vietnamnet.vn/katy-perry-va-cuu-thu-tuong-justin-trudeau-ham-nong-tinh-cam-2589433.html"
+      ],
+      "titles": [
+        "katy perry sắp đính hôn với cựu thủ tướng canada justin trudeau",
+        "cựu thủ tướng canada và bạn gái ca sĩ kém 13 tuổi liên tục hâm nóng tình cảm"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Timothée Chalamet nhận thù lao 15 triệu USD trong phần ba phim Dune",
+      "links": [
+        "https://dantri.com.vn/giai-tri/nguoi-dan-ong-dep-nhat-the-gioi-nhan-cat-xe-390-ty-dong-cho-vai-dien-phim-20261228101734941.htm"
+      ],
+      "titles": [
+        "người đàn ông đẹp nhất thế giới nhận cát xê 390 tỷ đồng cho vai diễn phim"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Hoa Thần Vũ bị gãy xương sườn sau tai nạn ngã trước buổi biểu diễn",
+      "links": [
+        "https://vietnamnet.vn/ca-si-hoa-than-vu-gay-xuong-suon-van-bieu-dien-gan-50-phut-2588995.html"
+      ],
+      "titles": [
+        "nam ca sĩ gãy xương sườn vẫn biểu diễn gần 50 phút là ai"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:51:18+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Ca sĩ Vũ Hà và bà xã kỷ niệm 32 năm gắn bó mặn nồng",
+      "links": [
+        "https://vietnamnet.vn/ca-si-vu-ha-ke-hon-nhan-32-nam-voi-vo-hon-8-tuoi-2589494.html"
+      ],
+      "titles": [
+        "ca sĩ vũ hà tổ chức sinh nhật cho bà xã hơn 8 tuổi tiết lộ thói quen mỗi tối"
       ]
     }
   ]
