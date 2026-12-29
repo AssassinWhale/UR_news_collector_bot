@@ -1,13 +1,13 @@
 {
   "slots": [
-    "2026-12-28T06:50:00+07:00",
     "2026-12-28T11:50:00+07:00",
     "2026-12-28T17:50:00+07:00",
     "2026-12-28T20:50:00+07:00",
     "2026-12-29T06:50:00+07:00",
     "2026-12-29T11:50:00+07:00",
     "2026-12-29T17:50:00+07:00",
-    "2026-12-29T20:50:00+07:00"
+    "2026-12-29T20:50:00+07:00",
+    "2026-12-30T06:50:00+07:00"
   ],
   "items": [
     {
@@ -2457,6 +2457,338 @@
       "titles": [
         "quách ngọc tuyên hứa minh đạt bị bắt sở văn hóa lên tiếng việc gỡ phim giang hồ",
         "sở văn hóa nêu lý do phim giang hồ biến mất xem xét khóa sóng nghệ sĩ"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh và kém Arsenal 3 điểm",
+      "links": [
+        "https://dantri.com.vn/the-thao/man-city-bo-lo-co-hoi-thu-hep-khoang-cach-voi-arsenal-20261230062130883.htm",
+        "https://vnexpress.net/haaland-bi-xe-toac-ao-5161625.html",
+        "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+        "https://vietnamnet.vn/ket-qua-bong-da-everton-0-0-man-city-haaland-im-tieng-2589672.html"
+      ],
+      "titles": [
+        "man city bỏ lỡ cơ hội thu hẹp khoảng cách với arsenal",
+        "haaland bị xé toạc áo",
+        "everton left to rue missed chances in goalless draw against man city",
+        "haaland im tiếng man city may mắn hòa everton"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Leeds United thắng đậm Hull City 5-0 để vươn lên vị trí thứ 4 Ngoại hạng Anh",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+        "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619"
+      ],
+      "titles": [
+        "five star leeds thrash hull to move into top four",
+        "leeds march up to fourth with crushing win to end hull s unbeaten home run",
+        "leeds score five at hull in derby demolition to go fourth"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Tottenham bị Brighton cầm hòa 1-1 dù sớm vượt lên dẫn trước nhờ công của Marmoush",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+        "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623"
+      ],
+      "titles": [
+        "marmoush scores but tottenham held at home by brighton",
+        "kostoulas earns point for brighton at tottenham after marmoush s fast start",
+        "marmoush scores but wasteful spurs draw with brighton"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Fulham cân nhắc bổ nhiệm Michael Carrick thay thế HLV Alvaro Arbeloa",
+      "links": [
+        "https://vietnamnet.vn/michael-carrick-chuan-bi-tai-xuat-ngoi-ghe-nong-ngoai-hang-anh-2589674.html",
+        "https://vnexpress.net/man-utd-co-the-phai-doi-dau-carrick-trong-cuoc-dua-tru-hang-5161617.html"
+      ],
+      "titles": [
+        "michael carrick chuẩn bị tái xuất ngồi ghế nóng ngoại hạng anh",
+        "man utd có thể phải đối đầu carrick trong cuộc đua trụ hạng"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "bongda",
+      "h": "Wesley Fofana xin lỗi cổ động viên Chelsea vì cuộc phỏng vấn gây tranh cãi",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "mistake to stay quiet fofana apologises to chelsea fans"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "cr7",
+      "h": "Ronaldo nhận giải The Greatest đính 992 viên pha lê tại Globe Soccer Awards 2026 và kêu gọi các lãnh đạo thế giới chấm dứt chiến tranh",
+      "links": [
+        "https://vnexpress.net/ronaldo-keu-goi-cham-dut-chien-tranh-5161594.html"
+      ],
+      "titles": [
+        "ronaldo kêu gọi chấm dứt chiến tranh"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "game",
+      "h": "Sony cập nhật chính sách bảo mật cho phép dùng dữ liệu người chơi để phát triển AI từ ngày 29/9/2026",
+      "links": [
+        "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+      ],
+      "titles": [
+        "sony updates playstation privacy policy allowing it to develop and train ai on users data "
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "game",
+      "h": "Marbles on Stream bị người chơi chê bai vì nhà phát triển thừa nhận dùng AI để tạo hình ảnh và sửa lỗi",
+      "links": [
+        "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
+        "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
+      ],
+      "titles": [
+        "marbles on stream dev defiant in the face of ai backlash",
+        "marbles on stream developer says it won t abandon ai tools after twitch boycott and steam "
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "game",
+      "h": "Game chiến thuật Warhammer 40,000: Dark Heresy hoãn ngày phát hành sang 25/2/2027",
+      "links": [
+        "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation"
+      ],
+      "titles": [
+        "warhammer 40 000 dark heresy gets new release date after month long delay confirmation"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "game",
+      "h": "Konami hé lộ kế hoạch mở rộng dòng game Silent Hill với các làn sóng game thứ hai và thứ ba",
+      "links": [
+        "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
+      ],
+      "titles": [
+        "konami wants second and third waves of silent hill games with more silent hill 1 remake ne"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "game",
+      "h": "Bản mod Realm of Thrones cho Mount and Blade 2 bị gỡ bỏ sau nghi vấn vướng tranh chấp bản quyền",
+      "links": [
+        "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down"
+      ],
+      "titles": [
+        "huge game of thrones mod for mount and blade 2 taken down amid allegations of bigotry and "
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "ai",
+      "h": "Giám đốc AI của Meta Alexandr Wang xin lỗi vì phát ngôn thô tục và gọi con người ngốc nghếch trong sự kiện riêng",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ],
+      "titles": [
+        "meta s ai chief called humans stupid and predicted a post ai society where humans don t wo"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "ai",
+      "h": "Sony âm thầm cập nhật chính sách từ tháng 9 để dùng dữ liệu tài khoản PlayStation huấn luyện AI mà không cho phép người dùng từ chối",
+      "links": [
+        "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      ],
+      "titles": [
+        "playstation has been training ai on your personal data for months"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "ai",
+      "h": "Hãng xe điện XPeng đặt mục tiêu sản xuất hàng loạt robot hình người IRON vào tháng 1 và kỳ vọng mảng này vượt lợi nhuận ô tô sau 3 năm",
+      "links": [
+        "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      ],
+      "titles": [
+        "xpeng ceo says humanoid robots could become more profitable than its cars"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "ai",
+      "h": "Cổ phiếu Nvidia lao dốc 40% và vốn hóa giảm mạnh sau bê bối đời tư của CEO Jensen Huang",
+      "links": [
+        "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      ],
+      "titles": [
+        "nvidia s biggest startup bets since 2023 from ai labs to robots"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "ai",
+      "h": "Bộ công cụ văn phòng tích hợp trực tiếp trên Claude làm dấy lên lo ngại về sự suy giảm tư duy gốc và tính minh bạch trong công việc",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+      ],
+      "titles": [
+        "claude s office suite is a logical step toward workplace slopification"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Nhà thuốc tại Hà Nội phải liên thông hệ thống đơn thuốc quốc gia theo Thông tư 26/2025/TT-BYT và Thông tư 11/2025/TT-BYT",
+      "links": [
+        "https://thanhnien.vn/ha-noi-siet-ke-don-ban-thuoc-185261229200907852.htm"
+      ],
+      "titles": [
+        "hà nội siết kê đơn bán thuốc"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Nữ bệnh nhân 24 tuổi mắc ung thư tuyến giáp với 44/63 hạch di căn sau khi sờ thấy khối u mềm ở cổ",
+      "links": [
+        "https://vietnamnet.vn/vien-truong-vien-ung-buou-bach-mai-canh-bao-ung-thu-tre-hoa-2589514.html"
+      ],
+      "titles": [
+        "viện trưởng ung bướu bạch mai cảnh báo ung thư tuyến giáp ngày càng trẻ hóa"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Nghiên cứu từ Đại học Colorado Boulder chỉ ra chất tạo ngọt erythritol có thể làm tăng nguy cơ đột quỵ",
+      "links": [
+        "https://www.sciencedaily.com/releases/2026/12/261220230338.htm"
+      ],
+      "titles": [
+        "popular sugar substitute linked to brain cell damage and increased stroke risk"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Rối loạn lipid máu làm tăng nguy cơ nhồi máu cơ tim, đột quỵ và viêm tụy cấp khi triglyceride từ 1.000 mg/dL",
+      "links": [
+        "https://tuoitre.vn/roi-loan-mo-mau-thuong-khong-trieu-chung-co-the-dan-den-nhoi-mau-co-tim-dot-quy-100261229161126448.htm"
+      ],
+      "titles": [
+        "rối loạn mỡ máu thường không triệu chứng có thể dẫn đến nhồi máu cơ tim đột quỵ"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "TP.HCM chuyển Sở An toàn thực phẩm thành Chi cục trực thuộc Sở Y tế từ ngày 1-1-2027",
+      "links": [
+        "https://tuoitre.vn/chi-tiet-de-an-so-an-toan-thuc-pham-tphcm-thanh-chi-cuc-truc-thuoc-so-y-te-tu-1-1-2027-10026122918520281.htm"
+      ],
+      "titles": [
+        "chi tiết đề án sở an toàn thực phẩm tp hcm thành chi cục trực thuộc sở y tế từ 1 1 2027"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "Metro số 1 TP.HCM chạy 271 chuyến và miễn phí toàn bộ vé trong ngày 1-1-2027",
+      "links": [
+        "https://vietnamnet.vn/tet-duong-lich-2027-metro-so-1-mien-phi-ve-2589750.html",
+        "https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm",
+        "https://dantri.com.vn/thoi-su/metro-so-1-tphcm-mien-ve-ngay-112027-tang-chuyen-phuc-vu-xem-phao-hoa-20261229201206128.htm"
+      ],
+      "titles": [
+        "metro số 1 tphcm tăng chuyến miễn phí vé dịp tết dương lịch 2027",
+        "metro số 1 tp hcm miễn vé ngày 1 1 2027 chạy thêm chuyến phục vụ người dân đón năm mới",
+        "metro số 1 tphcm miễn vé ngày 1 1 2027 tăng chuyến phục vụ xem pháo hoa"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "Người nộp thuế phải hoàn tất hồ sơ giảm trừ gia cảnh trước ngày 31-12 để quyết toán thuế 2026",
+      "links": [
+        "https://tuoitre.vn/chi-con-2-ngay-dang-ky-nguoi-phu-thuoc-de-duoc-giam-tru-gia-canh-nam-2026-100261229231155725.htm"
+      ],
+      "titles": [
+        "chỉ còn 2 ngày đăng ký người phụ thuộc để được giảm trừ gia cảnh năm 2026"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "TP.HCM đặt mục tiêu giảm 4% biên chế trong năm 2027 theo chỉ đạo của Trung ương",
+      "links": [
+        "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-hoan-thanh-de-an-vi-tri-viec-lam-bien-che-trong-thang-1-2027-100261229171823597.htm"
+      ],
+      "titles": [
+        "chủ tịch ubnd tp hcm lê quốc phong hoàn thành đề án vị trí việc làm biên chế trong tháng 1"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "Kiểm toán Nhà nước triển khai 170 đoàn kiểm toán và yêu cầu chuyển ngay vụ việc có dấu hiệu hình sự sang công an",
+      "links": [
+        "https://tuoitre.vn/tong-kiem-toan-nha-nuoc-kiem-toan-khong-ne-tranh-khong-ngai-va-cham-100261229170537147.htm"
+      ],
+      "titles": [
+        "tổng kiểm toán nhà nước kiểm toán không né tránh không ngại va chạm"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Trần Bảo Sơn tái xuất điện ảnh với vai trò đạo diễn, nhà sản xuất và diễn viên chính trong phim Trên con đường mới",
+      "links": [
+        "https://vietnamnet.vn/tran-bao-son-ke-canh-nong-voi-a-hau-kem-27-tuoi-2589686.html",
+        "https://tuoitre.vn/tran-bao-son-noi-tren-con-duong-moi-lam-hau-ky-mat-16-thang-sao-nhieu-phim-viet-chi-mat-3-thang-100261229182933813.htm"
+      ],
+      "titles": [
+        "diễn viên trần bảo sơn kể cảnh nóng với á hậu kém 27 tuổi mời 100 người rời hiện trường",
+        "trần bảo sơn nói trên con đường mới làm hậu kỳ mất 16 tháng sao nhiều phim việt chỉ mất 3 "
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Thủ khoa Đại học Sân khấu - Điện ảnh Hà Nội Thanh Tâm vào vai Yến trong phim Tình khúc bản Gió",
+      "links": [
+        "https://vietnamnet.vn/nu-dien-vien-sinh-nam-2005-den-tu-thanh-hoa-tiep-tuc-bi-ghet-tren-phim-vtv-2589326.html"
+      ],
+      "titles": [
+        "nữ diễn viên sinh năm 2005 đến từ thanh hoá đang bị ghét trên phim vtv"
+      ]
+    },
+    {
+      "t": "2026-12-30T06:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Trung Quốc Vương Đại Vệ làm nhân viên giao hàng kiếm 7.000-8.000 nhân dân tệ mỗi tháng do thất nghiệp",
+      "links": [
+        "https://vnexpress.net/dien-vien-vuong-dai-ve-lam-shipper-5161482.html"
+      ],
+      "titles": [
+        "diễn viên vương đại vệ làm shipper"
       ]
     }
   ]
