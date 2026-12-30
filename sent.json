@@ -1,13 +1,13 @@
 {
   "slots": [
-    "2026-12-28T17:50:00+07:00",
     "2026-12-28T20:50:00+07:00",
     "2026-12-29T06:50:00+07:00",
     "2026-12-29T11:50:00+07:00",
     "2026-12-29T17:50:00+07:00",
     "2026-12-29T20:50:00+07:00",
     "2026-12-30T06:50:00+07:00",
-    "2026-12-30T11:50:00+07:00"
+    "2026-12-30T11:50:00+07:00",
+    "2026-12-30T17:50:00+07:00"
   ],
   "items": [
     {
@@ -2470,6 +2470,223 @@
       ],
       "titles": [
         "spider man brand new day lên sóng netflix sau thành tích phòng vé kỷ lục"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "game",
+      "h": "Rockstar cắt bỏ thành phố Sundown Beach và Abismo Key City trong quá trình phát triển GTA 6",
+      "links": [
+        "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc"
+      ],
+      "titles": [
+        "gta 6 players are making maps and studying cut content to predict potential single player "
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "game",
+      "h": "Game quản lý eSports Shotcaller: MOBA Manager ra mắt trên Steam với 5 khu vực và 30 tướng",
+      "links": [
+        "https://gamek.vn/game-thu-lmht-sap-co-tua-game-mo-phong-lam-hlv-esports-tu-tay-xay-dung-doi-hinh-va-chinh-phuc-chuc-vo-dich-the-gioi-178261229102157881.chn"
+      ],
+      "titles": [
+        "game thủ lmht sắp có tựa game mô phỏng làm hlv esports tự tay xây dựng đội hình và chinh p"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "game",
+      "h": "Honor of Kings đứng đầu doanh thu game di động toàn cầu năm 2026 với hơn 1,2 tỷ USD",
+      "links": [
+        "https://gamek.vn/15-game-di-dong-co-doanh-thu-cao-nhat-2026-co-ca-mot-game-nha-vng-phat-hanh-tai-viet-nam-gop-mat-178261230115454144.chn"
+      ],
+      "titles": [
+        "15 game di động có doanh thu cao nhất 2026 có cả một game nhà vng phát hành tại việt nam g"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "ai",
+      "h": "Samsung cho rằng Agentic AI có thể giúp TV thấu hiểu bối cảnh sinh hoạt và cá nhân hóa trải nghiệm sâu hơn",
+      "links": [
+        "https://vnexpress.net/samsung-muon-thay-doi-trai-nghiem-tv-voi-agentic-ai-5161942.html"
+      ],
+      "titles": [
+        "samsung muốn thay đổi trải nghiệm tv với agentic ai"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "ai",
+      "h": "Claude Fable 5.2 thắng GPT-6.3 Astra sau trận cờ vua kéo dài hơn 3 giờ ở mức suy luận tối đa",
+      "links": [
+        "https://genk.vn/gpt-63-dau-co-voi-claude-fable-52-o-muc-suy-luan-toi-da-cai-ket-bat-ngo-sau-3-tieng-thi-dau-165261230134952921.chn"
+      ],
+      "titles": [
+        "gpt 6 3 đấu cờ với claude fable 5 2 ở mức suy luận tối đa cái kết bất ngờ sau 3 tiếng thi "
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "ai",
+      "h": "Kỹ sư Anthropic xin lỗi vì âm thầm thử nghiệm thu thập dữ liệu người dùng trên ứng dụng Claude Desktop",
+      "links": [
+        "https://vnexpress.net/ky-su-anthropic-xin-loi-vi-thu-nghiem-giong-phan-mem-gian-diep-5161779.html"
+      ],
+      "titles": [
+        "kỹ sư anthropic xin lỗi vì thử nghiệm giống phần mềm gián điệp"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Nhi Trung ương tiếp nhận gần 200 bệnh nhi đột quỵ trong 2 năm qua",
+      "links": [
+        "https://vietnamnet.vn/be-gai-11-tuoi-o-ha-noi-bi-dot-quy-nao-dau-hieu-khoi-phat-ngay-trong-lop-hoc-2590000.html"
+      ],
+      "titles": [
+        "bé gái 11 tuổi ở hà nội bị đột quỵ não dấu hiệu khởi phát ngay trong lớp học"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "suckhoe",
+      "h": "Hà Nội ô nhiễm không khí nặng với chỉ số AQI vượt ngưỡng tím gây hại sức khỏe",
+      "links": [
+        "https://vnexpress.net/ha-noi-o-nhiem-muc-rat-khong-lanh-manh-who-phat-canh-bao-5161754.html"
+      ],
+      "titles": [
+        "hà nội ô nhiễm mức rất không lành mạnh who phát cảnh báo"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Cục Quản lý xuất nhập cảnh công khai số điện thoại 0993.676.868 để tiếp nhận phản ánh của người dân",
+      "links": [
+        "https://vietnamnet.vn/thieu-tuong-cao-minh-huyen-cong-khai-so-dien-thoai-go-vuong-xuat-nhap-canh-2589907.html",
+        "https://vietnamnet.vn/cuc-quan-ly-xuat-nhap-canh-noi-ve-250-000-truong-hop-duoc-go-tam-hoan-xuat-canh-2589855.html"
+      ],
+      "titles": [
+        "thiếu tướng cao minh huyền công khai số điện thoại apos gỡ vướng apos xuất nhập cảnh",
+        "cục quản lý xuất nhập cảnh nói về 250 000 trường hợp được gỡ tạm hoãn xuất cảnh"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Bộ Quốc phòng đổi tên Cục Cứu hộ - Cứu nạn thành Cục Phòng thủ dân sự từ ngày 30-12",
+      "links": [
+        "https://tuoitre.vn/doi-ten-cuc-cuu-ho-cuu-nan-thanh-cuc-phong-thu-dan-su-thieu-tuong-vu-hong-anh-giu-chuc-cuc-truong-100261230135828911.htm"
+      ],
+      "titles": [
+        "đổi tên cục cứu hộ cứu nạn thành cục phòng thủ dân sự thiếu tướng vũ hồng anh giữ chức cục"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội tiếp nhận hồ sơ cấp phép cho phương tiện chạy trong vùng phát thải thấp mở rộng từ ngày 1-1-2027",
+      "links": [
+        "https://dantri.com.vn/thoi-su/csgt-thong-bao-cap-phep-phuong-tien-vao-vung-phat-thai-thap-mo-rong-20261230162946454.htm"
+      ],
+      "titles": [
+        "csgt thông báo cấp phép phương tiện vào vùng phát thải thấp mở rộng"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "Công an Nghệ An phát hiện và thu giữ 13 con hổ nuôi nhốt trái phép tại hai hộ dân ở xã Đông Thành",
+      "links": [
+        "https://vietnamnet.vn/phat-hien-13-con-ho-nuoi-nhot-trai-phep-tai-hai-nha-dan-o-nghe-an-2589977.html",
+        "https://vietnamnet.vn/cong-an-dua-it-nhat-2-con-ho-ra-khoi-mot-ho-dan-o-nghe-an-2589885.html",
+        "https://tuoitre.vn/cong-an-kham-xet-vu-ho-nuoi-nhot-giua-khu-dan-cu-nghe-an-100261230120820547.htm"
+      ],
+      "titles": [
+        "hình ảnh hàng trăm công an vận chuyển 13 con hổ khỏi hai nhà dân",
+        "công an đưa ít nhất 2 con hổ ra khỏi một hộ dân ở nghệ an",
+        "công an khám xét vụ hổ nuôi nhốt giữa khu dân cư nghệ an"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "chinhphu",
+      "h": "TP.HCM được giao hơn 244.200 tỷ đồng vốn đầu tư công năm 2027, tăng gần 64% so với năm 2026",
+      "links": [
+        "https://vnexpress.net/tp-hcm-duoc-giao-von-dau-tu-cong-ky-luc-5161932.html",
+        "https://tuoitre.vn/nam-2027-tphcm-phan-dau-huy-dong-gan-14-trieu-ti-dong-von-dau-tu-100261230144856053.htm"
+      ],
+      "titles": [
+        "tp hcm được giao vốn đầu tư công kỷ lục",
+        "năm 2027 tp hcm phấn đấu huy động gần 1 4 triệu tỉ đồng vốn đầu tư"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Hoa hậu Kỳ Duyên đóng phim 18+ Inherit của Thái Lan, có cảnh hôn Mai Davika",
+      "links": [
+        "https://vnexpress.net/hoa-hau-ky-duyen-dong-phim-18-cung-my-nhan-thai-lan-5161751.html"
+      ],
+      "titles": [
+        "hoa hậu kỳ duyên đóng phim 18 cùng mỹ nhân thái lan"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Lương Thu Trang và Quang Sự tái hợp trong phim Mặt trời không lặn phát sóng trên VTV1",
+      "links": [
+        "https://thanhnien.vn/cap-doi-bi-ghet-nhat-tram-cuu-ho-trai-tim-tai-hop-185261230140014275.htm"
+      ],
+      "titles": [
+        "cặp đôi bị ghét nhất trạm cứu hộ trái tim tái hợp"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Cẩm Ly và Minh Tuyết tái ngộ khán giả trong đêm nhạc Tình đắng tại TP.HCM",
+      "links": [
+        "https://tuoitre.vn/cam-ly-minh-tuyet-hoi-ngo-o-phong-tra-tphcm-khan-gia-sap-tat-tieng-vi-ho-reo-qua-sung-100261230131144393.htm"
+      ],
+      "titles": [
+        "cẩm ly minh tuyết hội ngộ ở phòng trà tp hcm khán giả sắp tắt tiếng vì hò reo quá sung"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Trúc Nhân, Tóc Tiên và loạt sao Việt chạy sô lịch diễn dày đặc dịp cuối năm 2026",
+      "links": [
+        "https://tuoitre.vn/mua-chay-show-cuoi-nam-cua-sao-viet-truc-nhan-kin-lich-son-tung-m-tp-ra-dong-100261230122854765.htm"
+      ],
+      "titles": [
+        "mùa chạy show cuối năm của sao việt trúc nhân kín lịch sơn tùng m tp rã đông"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Địch Lệ Nhiệt Ba đổi diện mạo tóc ngắn vàng ánh kim trên tạp chí Elle Trung Quốc",
+      "links": [
+        "https://tuoitre.vn/dich-le-nhiet-ba-lot-xac-voi-dien-mao-moi-100261230112736777.htm"
+      ],
+      "titles": [
+        "địch lệ nhiệt ba lột xác với diện mạo mới"
+      ]
+    },
+    {
+      "t": "2026-12-30T17:50:23+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Trung Anh kỷ niệm 29 năm ngày cưới bên bà xã Minh Hiếu",
+      "links": [
+        "https://vnexpress.net/ba-thap-nien-gan-bo-cua-vo-chong-nghe-si-trung-anh-5161179.html"
+      ],
+      "titles": [
+        "ba thập niên gắn bó của vợ chồng nghệ sĩ trung anh"
       ]
     }
   ]
