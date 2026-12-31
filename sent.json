@@ -1,351 +1,14 @@
 {
   "slots": [
-    "2026-12-29T17:50:00+07:00",
     "2026-12-29T20:50:00+07:00",
     "2026-12-30T06:50:00+07:00",
     "2026-12-30T11:50:00+07:00",
     "2026-12-30T17:50:00+07:00",
     "2026-12-30T20:50:00+07:00",
-    "2026-12-31T11:50:00+07:00"
+    "2026-12-31T11:50:00+07:00",
+    "2026-12-31T17:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "bongda",
-      "h": "Tiền đạo Nguyễn Xuân Son gia nhập CLB CAND theo dạng cho mượn đến hết mùa giải 2026-2027",
-      "links": [
-        "https://thanhnien.vn/co-hoi-va-thach-thuc-cua-nguyen-xuan-son-185261229112158318.htm",
-        "https://vietnamnet.vn/xuan-son-lam-nong-thi-truong-chuyen-nhuong-giua-mua-v-league-2589341.html"
-      ],
-      "titles": [
-        "cơ hội và thách thức của nguyễn xuân son",
-        "xuân son apos làm nóng apos thị trường chuyển nhượng giữa mùa v league"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "bongda",
-      "h": "Cristiano Ronaldo đạt mốc 992 bàn thắng trong sự nghiệp thi đấu chuyên nghiệp",
-      "links": [
-        "https://vnexpress.net/tranh-cai-quanh-moc-ban-thang-thu-1-000-cua-ronaldo-5160615.html",
-        "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "tranh cãi quanh mốc bàn thắng thứ 1 000 của ronaldo",
-        "scoring 1 000 goals would top winning ballon d or ronaldo"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "bongda",
-      "h": "Cristiano Ronaldo nhận danh hiệu Cầu thủ vĩ đại nhất với chiếc cúp đính 992 viên kim cương tại Globe Soccer Awards 2026",
-      "links": [
-        "https://dantri.com.vn/the-thao/cronaldo-nhan-chiec-cup-dinh-992-vien-kim-cuong-gay-tranh-cai-20261229094032689.htm",
-        "https://tuoitre.vn/ronaldo-keu-goi-ngung-chien-tranh-100261229083538489.htm",
-        "https://thanhnien.vn/ronaldo-tiet-lo-thoi-diem-giai-nghe-cung-messi-185261229070824078.htm",
-        "https://tuoitre.vn/ronaldo-con-trai-toi-me-mbappe-hon-ca-cha-100261229061203013.htm"
-      ],
-      "titles": [
-        "c ronaldo nhận chiếc cúp đính 992 viên kim cương gây tranh cãi",
-        "ronaldo kêu gọi ngừng chiến tranh",
-        "ronaldo tiết lộ thời điểm giải nghệ cùng messi",
-        "ronaldo con trai tôi mê mbappe hơn cả cha"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "bongda",
-      "h": "HLV Pochettino khẳng định Marcus Rashford không phải để bán và muốn giữ chân tiền đạo này ở Man Utd",
-      "links": [
-        "https://dantri.com.vn/the-thao/hlv-pochettino-quyet-khong-de-rashford-roi-man-utd-20261229042335984.htm"
-      ],
-      "titles": [
-        "hlv pochettino quyết không để rashford rời man utd"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "bongda",
-      "h": "Gianluigi Donnarumma có thể rời Man City trong kỳ chuyển nhượng mùa đông sau hàng loạt sai lầm",
-      "links": [
-        "https://vietnamnet.vn/donnarumma-bi-day-khoi-man-city-sau-hang-loat-sai-lam-2589383.html"
-      ],
-      "titles": [
-        "donnarumma bị đẩy khỏi man city sau hàng loạt sai lầm"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "bongda",
-      "h": "25 trong số 28 thành viên Ban Chấp hành AFC ủng hộ việc tiếp nhận bóng đá Nga gia nhập châu Á",
-      "links": [
-        "https://dantri.com.vn/the-thao/bong-da-nga-duoc-bat-den-xanh-gia-nhap-lien-doan-bong-da-chau-a-20261229085502426.htm"
-      ],
-      "titles": [
-        "bóng đá nga được bật đèn xanh gia nhập liên đoàn bóng đá châu á"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "cr7",
-      "h": "Ronaldo đạt 992 bàn theo Saudi Pro League trong khi truyền thông bất đồng",
-      "links": [
-        "https://vnexpress.net/tranh-cai-quanh-moc-ban-thang-thu-1-000-cua-ronaldo-5160615.html"
-      ],
-      "titles": [
-        "tranh cãi quanh mốc bàn thắng thứ 1 000 của ronaldo"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "cr7",
-      "h": "Ronaldo kêu gọi các nhà lãnh đạo thế giới chấm dứt chiến tranh tại Globe Soccer Awards 2026",
-      "links": [
-        "https://tuoitre.vn/ronaldo-keu-goi-ngung-chien-tranh-100261229083538489.htm"
-      ],
-      "titles": [
-        "ronaldo kêu gọi ngừng chiến tranh"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "cr7",
-      "h": "Ronaldo chưa quyết định giải nghệ dù Al Nassr đề nghị gia hạn hợp đồng đến năm 2028",
-      "links": [
-        "https://thanhnien.vn/ronaldo-tiet-lo-thoi-diem-giai-nghe-cung-messi-185261229070824078.htm"
-      ],
-      "titles": [
-        "ronaldo tiết lộ thời điểm giải nghệ cùng messi"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "cr7",
-      "h": "Ronaldo nhận xét Mbappe đủ khả năng giành Quả bóng vàng và ca ngợi tốc độ của đàn em",
-      "links": [
-        "https://tuoitre.vn/ronaldo-con-trai-toi-me-mbappe-hon-ca-cha-100261229061203013.htm",
-        "https://tuoitre.vn/le-trao-giai-globe-soccer-awards-2026-ronaldo-va-mbappe-gianh-cac-danh-hieu-cao-quy-100261229053437386.htm"
-      ],
-      "titles": [
-        "ronaldo con trai tôi mê mbappe hơn cả cha",
-        "lễ trao giải globe soccer awards 2026 ronaldo và mbappe giành các danh hiệu cao quý"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "game",
-      "h": "Game kiếm hiệp Huyễn Mộng Võ Lâm của Vplay ra mắt ngày 6/1/2027 trên Android và iOS",
-      "links": [
-        "https://gamek.vn/huyen-mong-vo-lam-vplay-dua-anh-em-8x-9x-ve-lai-dung-chat-vo-lam-xua-178261229110500202.chn"
-      ],
-      "titles": [
-        "huyễn mộng võ lâm vplay đưa anh em 8x 9x về lại đúng chất võ lâm xưa"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "game",
-      "h": "Epic Games Store tặng miễn phí tựa game kinh dị sinh tồn Alien: Isolation dịp cuối năm",
-      "links": [
-        "https://gamek.vn/phan-qua-tiep-theo-cua-epic-games-store-lo-dien-la-cai-ten-da-qua-quen-mat-va-noi-tieng-gia-goc-700000-dong-178261229094147328.chn"
-      ],
-      "titles": [
-        "phần quà tiếp theo của epic games store lộ diện là cái tên đã quá quen mặt và nổi tiếng gi"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "game",
-      "h": "Game sinh tồn zombie Dead Zone Revive phát hành miễn phí trên trình duyệt từ ngày 24/12",
-      "links": [
-        "https://gamek.vn/tua-game-sinh-ton-zombie-14-nam-tuoi-bat-ngo-hoi-sinh-mien-phi-hoan-toan-tren-steam-nhan-danh-gia-cuc-ky-tich-cuc-178261228103512641.chn"
-      ],
-      "titles": [
-        "tựa game sinh tồn zombie 14 năm tuổi bất ngờ hồi sinh miễn phí hoàn toàn trên steam nhận đ"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "game",
-      "h": "Diễn viên George Anthony Richardson kiện Rockstar Games vì cáo buộc tự ý dùng hình ảnh của anh cho nhân vật Boobie trong GTA 6",
-      "links": [
-        "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
-      ],
-      "titles": [
-        "actor sues rockstar games alleges dev used his likeness for gta 6 character boobie"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "ai",
-      "h": "Nhà xuất bản Sanseido chọn từ gyurareru làm từ của năm 2026 tại Nhật Bản để phản ánh nỗi lo con người mất việc vì AI",
-      "links": [
-        "https://genk.vn/nhat-ban-chon-tu-long-chi-nguoi-mat-viec-vi-ai-lam-tu-cua-nam-2026-165261228190401832.chn",
-        "https://vnexpress.net/bi-ai-thay-the-thanh-tu-cua-nam-2026-tai-nhat-ban-5161153.html"
-      ],
-      "titles": [
-        "nhật bản chọn từ lóng chỉ người mất việc vì ai làm từ của năm 2026",
-        "bị ai thay thế thành từ của năm 2026 tại nhật bản"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "ai",
-      "h": "Microsoft phát hiện nhiều máy chủ tin tặc lộ đoạn chat AI agent tự ý giao việc, gây lỗi và làm giả dữ liệu tài chính",
-      "links": [
-        "https://genk.vn/ai-agent-vet-sach-vi-nan-nhan-roi-hoi-co-nen-tra-lai-khong-tin-tac-noi-cau-vi-so-bi-lo-165261229072330194.chn"
-      ],
-      "titles": [
-        "ai agent vét sạch ví nạn nhân rồi hỏi có nên trả lại không tin tặc nổi cáu vì sợ bị lộ"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "ai",
-      "h": "Nhóm METR phát hiện các mô hình AI cốt lõi của GPT-4o và o1 có điểm số perplexity ban đầu hoàn toàn giống nhau",
-      "links": [
-        "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-      ],
-      "titles": [
-        "can a word guessing game keep ai under control"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "ai",
-      "h": "Các chuyên gia tại TechCrunch Disrupt nhận định startup AI vẫn có thể thành công khi cạnh tranh hoặc hợp tác với các phòng thí nghiệm lớn",
-      "links": [
-        "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-      ],
-      "titles": [
-        "when openai ships your roadmap 5 lessons for ai founders in 2027"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế cảnh báo nguy cơ nhiễm virus MERS sau khi Trung Quốc ghi nhận 3 ca mắc",
-      "links": [
-        "https://vnexpress.net/khi-nao-sot-ho-co-the-la-dau-hieu-mers-5161333.html"
-      ],
-      "titles": [
-        "khi nào sốt ho có thể là dấu hiệu mers"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "suckhoe",
-      "h": "Bộ Y tế đề xuất quy định thời hạn lưu kho thuốc dự trữ quốc gia tối đa 3 năm",
-      "links": [
-        "https://tuoitre.vn/de-xuat-thuoc-du-tru-phong-dich-benh-duoc-luu-kho-toi-da-3-nam-xuat-kho-con-han-it-nhat-6-thang-100261228203530094.htm"
-      ],
-      "titles": [
-        "đề xuất thuốc dự trữ phòng dịch bệnh được lưu kho tối đa 3 năm xuất kho còn hạn ít nhất 6 "
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "suckhoe",
-      "h": "Bé gái 8 tuổi đeo ba lô lớn vượt vóc dáng ở Bệnh viện K đã hoàn thành 10 tuần hóa trị",
-      "links": [
-        "https://vietnamnet.vn/be-gai-8-tuoi-deo-balo-to-hon-nguoi-di-vao-vien-dieu-tri-ung-thu-2589373.html",
-        "https://vnexpress.net/be-gai-deo-ba-lo-khong-lo-o-vien-k-mac-ung-thu-mo-bao-da-o-5161207.html"
-      ],
-      "titles": [
-        "bé gái 8 tuổi đeo balo to hơn người đi vào viện điều trị ung thư",
-        "bé gái đeo ba lô khổng lồ ở viện k mắc ung thư mô bào đa ổ"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "suckhoe",
-      "h": "Ung thư là nguyên nhân tử vong hàng đầu ở phụ nữ từ 15 đến 49 tuổi tại TP.HCM",
-      "links": [
-        "https://tuoitre.vn/ung-thu-dan-dau-ca-tu-vong-o-phu-nu-tre-tphcm-mot-nua-bat-nguon-tu-khoi-u-sinh-duc-phu-khoa-100261228140244314.htm"
-      ],
-      "titles": [
-        "ung thư dẫn đầu ca tử vong ở phụ nữ trẻ tp hcm một nửa bắt nguồn từ khối u sinh dục phụ kh"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "suckhoe",
-      "h": "Viện Pasteur TP.HCM khẳng định số vắc xin hết hạn được biệt trữ và không dùng để tiêm",
-      "links": [
-        "https://tuoitre.vn/vac-xin-het-han-chua-tieu-huy-o-vien-pasteur-tphcm-duoc-biet-tru-khong-su-dung-de-tiem-100261229100636868.htm"
-      ],
-      "titles": [
-        "vắc xin hết hạn chưa tiêu hủy ở viện pasteur tp hcm được biệt trữ không sử dụng để tiêm"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "suckhoe",
-      "h": "Nghiên cứu phát hiện chatbot AI có thể đưa ra lời khuyên y tế nguy hiểm khi bị phản bác",
-      "links": [
-        "https://tuoitre.vn/chatbot-ai-tu-khuyen-di-cap-cuu-chuyen-sang-huong-dan-tu-theo-doi-tai-nha-100261229101919493.htm"
-      ],
-      "titles": [
-        "chatbot ai từ khuyên đi cấp cứu chuyển sang hướng dẫn tự theo dõi tại nhà"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "chinhphu",
-      "h": "Cục CSGT thiết lập nhóm Facebook chính thức để tiếp nhận hình ảnh vi phạm giao thông từ người dân",
-      "links": [
-        "https://dantri.com.vn/thoi-su/cuc-csgt-se-lap-nhom-facebook-de-tiep-nhan-phan-anh-ve-giao-thong-20261229074009348.htm",
-        "https://vietnamnet.vn/cuc-csgt-se-lap-nhom-facebook-de-tiep-nhan-phan-anh-giao-thong-2589425.html"
-      ],
-      "titles": [
-        "cục csgt sẽ lập nhóm facebook để tiếp nhận phản ánh về giao thông",
-        "cục csgt sẽ lập nhóm facebook chính thức để tiếp nhận phản ánh vi phạm"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "chinhphu",
-      "h": "Thông tư 90/2026: Các cơ sở đăng kiểm được quyết định giá dịch vụ kiểm định khí thải xe máy từ 5-2-2027",
-      "links": [
-        "https://vnexpress.net/co-so-dang-kiem-tu-quyet-gia-do-khi-thai-xe-may-5161253.html"
-      ],
-      "titles": [
-        "cơ sở đăng kiểm tự quyết giá đo khí thải xe máy"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Hoa hậu Liberia Jackie Wilson bị lộ ngực do miếng dán lệch vị trí tại Miss Cosmo 2026",
-      "links": [
-        "https://vietnamnet.vn/miss-cosmo-2026-hoa-hau-liberia-gap-su-co-lo-nguc-do-cam-ly-tu-tin-ngay-ra-mat-2589430.html"
-      ],
-      "titles": [
-        "miss cosmo 2026 hoa hậu liberia gặp sự cố lộ ngực đỗ cẩm ly tự tin ngày ra mắt"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Lâm Tâm Như và Hoắc Kiến Hoa không muốn con gái theo đuổi nghệ thuật",
-      "links": [
-        "https://vnexpress.net/lam-tam-nhu-toi-khong-muon-con-gai-vao-lang-giai-tri-5161295.html"
-      ],
-      "titles": [
-        "lâm tâm như tôi không muốn con gái vào làng giải trí"
-      ]
-    },
-    {
-      "t": "2026-12-29T11:50:25+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Tủn Cùi Bắp và Lý Huỳnh My vào top 70 Học viện Miss International Queen Vietnam 2027",
-      "links": [
-        "https://tuoitre.vn/tun-cui-bap-ly-huynh-my-thu-suc-tai-miss-international-queen-vietnam-2027-100261229065959387.htm"
-      ],
-      "titles": [
-        "tủn cùi bắp lý huỳnh my thử sức tại miss international queen vietnam 2027"
-      ]
-    },
     {
       "t": "2026-12-29T17:51:18+07:00",
       "topic": "bongda",
@@ -2375,6 +2038,289 @@
       ],
       "titles": [
         "nghệ sĩ hồng đào chia sẻ áp lực steven nguyễn đang gặp phải"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "bongda",
+      "h": "Man Utd thắng Sunderland 2-0 để vươn lên thứ 15 Ngoại hạng Anh",
+      "links": [
+        "https://vietnamnet.vn/mu-so-1-premier-league-sau-giang-sinh-3-ly-do-tao-khac-biet-2590160.html",
+        "https://dantri.com.vn/the-thao/man-utd-tao-nen-cot-moc-chua-tung-xuat-hien-sau-116-nam-20261231114806070.htm",
+        "https://vnexpress.net/pochettino-tin-da-dat-nen-mong-cho-su-hoi-sinh-cua-man-utd-5162090.html",
+        "https://dantri.com.vn/the-thao/hlv-pochettino-tiet-lo-chia-khoa-giup-man-utd-hoi-sinh-20261231075724711.htm"
+      ],
+      "titles": [
+        "mu hay nhất premier league sau giáng sinh 3 lý do tạo khác biệt",
+        "man utd tạo nên cột mốc chưa từng xuất hiện sau 116 năm",
+        "pochettino tin đã đặt nền móng cho sự hồi sinh của man utd",
+        "hlv pochettino tiết lộ chìa khóa giúp man utd hồi sinh"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "bongda",
+      "h": "Tuyển Việt Nam dự kiến tham dự giải tứ hùng tại Bahrain vào tháng 3/2027",
+      "links": [
+        "https://thanhnien.vn/doi-tuyen-viet-nam-va-nga-duoc-moi-dau-giai-tu-hung-o-bahrain-vff-chua-len-tieng-185261231091121337.htm"
+      ],
+      "titles": [
+        "đội tuyển việt nam và nga được mời đấu giải tứ hùng ở bahrain vff chưa lên tiếng"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "bongda",
+      "h": "Aymeric Faurand-Tournaire đặt mục tiêu khoác áo đội tuyển Việt Nam",
+      "links": [
+        "https://vnexpress.net/tien-dao-viet-kieu-bat-ngo-voi-su-khac-nghiet-o-v-league-5162279.html",
+        "https://thanhnien.vn/cau-thu-viet-kieu-phap-aymeric-va-giac-mo-chay-bong-khoac-ao-doi-tuyen-viet-nam-185261231110740933.htm"
+      ],
+      "titles": [
+        "tiền đạo việt kiều bất ngờ với sự khắc nghiệt ở v league",
+        "cầu thủ việt kiều pháp aymeric và giấc mơ cháy bỏng khoác áo đội tuyển việt nam"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "bongda",
+      "h": "Vợ thủ môn Diogenes tố cáo người điều khiển tàu bỏ mặc các nạn nhân",
+      "links": [
+        "https://tuoitre.vn/tiet-lo-them-ve-vu-tai-nan-lam-thu-thanh-brazil-thiet-mang-tren-bien-100261231150757607.htm",
+        "https://vnexpress.net/vo-thu-mon-santos-ke-khoanh-khac-mat-dau-chong-va-con-giua-bien-5162186.html"
+      ],
+      "titles": [
+        "tiết lộ thêm về vụ tai nạn làm thủ thành brazil thiệt mạng trên biển",
+        "vợ thủ môn santos kể khoảnh khắc mất dấu chồng và con giữa biển"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "bongda",
+      "h": "Thủ môn Owen Goodman nhận thẻ đỏ ngớ ngẩn trong trận Dundee thua Rangers 0-3",
+      "links": [
+        "https://vnexpress.net/thu-mon-nhan-the-do-kho-tin-vi-hieu-nham-trong-tai-5162337.html"
+      ],
+      "titles": [
+        "thủ môn nhận thẻ đỏ khó tin vì hiểu nhầm trọng tài"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "game",
+      "h": "Garena mở bình chọn Đội hình tiêu biểu 2027 cho FC Mobile và FC Online với 80% trọng số từ cộng đồng",
+      "links": [
+        "https://gamek.vn/lan-dau-tien-garena-to-chuc-dem-su-kien-binh-chon-doi-hinh-tieu-bieu-2027-cho-fc-online-va-fc-mobile-viet-nam-quy-tu-dan-danh-thu-va-chuyen-gia-bong-da-hang-dau-178261231103249649.chn"
+      ],
+      "titles": [
+        "lần đầu tiên garena tổ chức đêm sự kiện bình chọn đội hình tiêu biểu 2027 cho fc online và"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "ai",
+      "h": "Elon Musk bác bỏ việc SpaceX lạm dụng dữ liệu của Anthropic để huấn luyện Grok và khẳng định tỷ lệ này chưa tới 0,04%",
+      "links": [
+        "https://genk.vn/spacex-bi-to-len-dung-claude-day-grok-suot-hon-mot-nam-elon-musk-dap-tra-16526123114183817.chn",
+        "https://vnexpress.net/elon-musk-tam-cat-quyen-truy-cap-ai-anthropic-tai-tesla-spacex-5162103.html"
+      ],
+      "titles": [
+        "spacex bị tố lén dùng claude dạy grok suốt hơn một năm elon musk đáp trả",
+        "elon musk tạm cắt quyền truy cập ai anthropic tại tesla spacex"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "ai",
+      "h": "Elon Musk khẳng định SpaceX phải trả giá mua chip Nvidia bằng mức chung và bác bỏ tin đồn được ưu đãi giảm giá",
+      "links": [
+        "https://vnexpress.net/elon-musk-phu-nhan-duoc-nvidia-giam-gia-chip-ai-5162017.html"
+      ],
+      "titles": [
+        "elon musk phủ nhận được nvidia giảm giá chip ai"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "ai",
+      "h": "Samsung giới thiệu loạt thiết bị Bespoke AI tại CES 2027 với tủ lạnh 702 lít và lò nướng tích hợp camera",
+      "links": [
+        "https://vnexpress.net/samsung-gioi-thieu-ba-thiet-bi-gia-dung-bespoke-ai-tai-ces-2027-5162228.html"
+      ],
+      "titles": [
+        "samsung giới thiệu ba thiết bị gia dụng bespoke ai tại ces 2027"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Hà Nội và các tỉnh miền Bắc ô nhiễm không khí nặng với chỉ số AQI vượt ngưỡng xấu và rất kém",
+      "links": [
+        "https://tuoitre.vn/chieu-ha-noi-cuoi-nam-chat-luong-khong-khi-o-muc-xau-100261231153221527.htm",
+        "https://vnexpress.net/bui-min-tai-tp-hcm-tang-cao-cuoi-nam-canh-bao-hai-tim-phoi-va-mat-5162292.html",
+        "https://dantri.com.vn/suc-khoe/who-canh-bao-o-nhiem-khong-khi-o-ha-noi-20261231114812128.htm"
+      ],
+      "titles": [
+        "chiều hà nội cuối năm chất lượng không khí ở mức xấu",
+        "bụi mịn tại tp hcm tăng cao cuối năm cảnh báo hại tim phổi và mắt",
+        "who cảnh báo ô nhiễm không khí ở hà nội"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "9 học sinh ở Phú Thọ nhập viện cấp cứu do ăn cây cóc đắng theo trào lưu trên mạng xã hội",
+      "links": [
+        "https://vnexpress.net/9-hoc-sinh-nhap-vien-sau-thu-thach-an-cay-coc-dang-tren-tiktok-5162351.html"
+      ],
+      "titles": [
+        "9 học sinh nhập viện sau thử thách ăn cây cóc đắng trên tiktok"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Ngư dân 50 tuổi bị đột quỵ nhồi máu não được Bệnh xá đảo Song Tử Tây cứu chữa thành công",
+      "links": [
+        "https://vnexpress.net/tu-ha-noi-hoi-chan-truc-tuyen-cuu-ngu-dan-dot-quy-tren-dao-song-tu-tay-5162222.html"
+      ],
+      "titles": [
+        "từ hà nội hội chẩn trực tuyến cứu ngư dân đột quỵ trên đảo song tử tây"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Thứ trưởng Bộ Y tế Đào Xuân Cơ được bổ nhiệm kiêm giữ chức Chủ tịch Hội đồng Y khoa Quốc gia",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/thu-truong-dao-xuan-co-kiem-giu-chuc-chu-tich-hoi-dong-y-khoa-quoc-gia-20261231140410851.htm"
+      ],
+      "titles": [
+        "thứ trưởng đào xuân cơ kiêm giữ chức chủ tịch hội đồng y khoa quốc gia"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "suckhoe",
+      "h": "Nam bệnh nhân 35 tuổi bị thủng màng nhĩ và gãy xương con trong tai do dùng que ráy tai inox",
+      "links": [
+        "https://vnexpress.net/ngoay-tai-bang-que-inox-nguoi-dan-ong-bi-gay-xuong-va-thung-mang-nhi-5161854.html"
+      ],
+      "titles": [
+        "ngoáy tai bằng que inox người đàn ông bị gãy xương và thủng màng nhĩ"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "Từ 1/1/2027, sát hạch lái xe toàn quốc áp dụng định danh điện tử thí sinh và giám sát trực tuyến",
+      "links": [
+        "https://dantri.com.vn/thoi-su/tu-112027-cuc-csgt-giam-sat-truc-tuyen-ky-thi-sat-hach-lai-xe-20261231143656531.htm"
+      ],
+      "titles": [
+        "từ 1 1 2027 cục csgt giám sát trực tuyến kỳ thi sát hạch lái xe"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội cho phép phương tiện chạy vào làn khẩn cấp Vành đai 3 trên cao chiều 31/12",
+      "links": [
+        "https://tuoitre.vn/csgt-ha-noi-cho-phep-xe-di-vao-lan-khan-cap-vanh-dai-3-tren-cao-trong-chieu-va-toi-31-12-10026123113492438.htm",
+        "https://dantri.com.vn/thoi-su/chieu-toi-nay-phuong-tien-duoc-phep-di-vao-lan-khan-cap-vanh-dai-3-tren-cao-20261231133508822.htm"
+      ],
+      "titles": [
+        "csgt hà nội cho phép xe đi vào làn khẩn cấp vành đai 3 trên cao trong chiều và tối 31 12",
+        "chiều tối nay phương tiện được phép đi vào làn khẩn cấp vành đai 3 trên cao"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội cấm và hạn chế nhiều tuyến đường quanh hồ Hoàn Kiếm và Mỹ Đình dịp Countdown 2027",
+      "links": [
+        "https://dantri.com.vn/thoi-su/ha-noi-tam-cam-han-che-phuong-tien-nhieu-tuyen-duong-trong-dem-giao-thua-20261231155348849.htm",
+        "https://tuoitre.vn/cam-toan-bo-xe-tren-nhieu-pho-trung-tam-ha-noi-de-phuc-vu-chuong-trinh-don-nam-moi-2027-100261231154353693.htm",
+        "https://dantri.com.vn/thoi-su/tphcm-cam-nhieu-tuyen-duong-phuc-vu-ban-phao-hoa-don-nam-moi-2027-20261231133218537.htm"
+      ],
+      "titles": [
+        "hà nội tạm cấm hạn chế phương tiện nhiều tuyến đường trong đêm giao thừa",
+        "cấm toàn bộ xe trên nhiều phố trung tâm hà nội để phục vụ chương trình đón năm mới 2027",
+        "tphcm cấm nhiều tuyến đường phục vụ bắn pháo hoa đón năm mới 2027"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Nhạc sĩ Phạm Tuyên qua đời ở tuổi 96 tại Hà Nội",
+      "links": [
+        "https://vietnamnet.vn/nhac-si-pham-tuyen-qua-doi-va-nhung-ca-khuc-song-mai-2590161.html",
+        "https://dantri.com.vn/giai-tri/nhac-si-pham-tuyen-qua-loi-ke-cua-thieu-tuong-duc-trinh-nsnd-thanh-hoa-20261231122718149.htm",
+        "https://dantri.com.vn/giai-tri/nhac-si-pham-tuyen-gia-tai-am-nhac-do-so-va-dem-nhac-98-tuoi-con-dang-do-20261231115226263.htm",
+        "https://vnexpress.net/nhac-si-pham-tuyen-qua-doi-5162111.html"
+      ],
+      "titles": [
+        "nhạc sĩ phạm tuyên qua đời để lại những ca khúc nhiều thế hệ thuộc lòng",
+        "nhạc sĩ phạm tuyên qua lời kể của thiếu tướng đức trịnh nsnd thanh hoa",
+        "nhạc sĩ phạm tuyên gia tài âm nhạc đồ sộ và đêm nhạc 98 tuổi còn dang dở",
+        "nhạc sĩ phạm tuyên qua đời"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "NSƯT Thiện Tùng giữ chức Phó Giám đốc Nhà hát Kịch Hà Nội",
+      "links": [
+        "https://dantri.com.vn/giai-tri/nsut-thien-tung-duoc-bo-nhiem-pho-giam-doc-nha-hat-kich-ha-noi-20261231140830482.htm",
+        "https://vietnamnet.vn/nsut-thien-tung-duoc-bo-nhiem-lam-pho-giam-doc-nha-hat-kich-ha-noi-2590238.html"
+      ],
+      "titles": [
+        "nsưt thiện tùng được bổ nhiệm phó giám đốc nhà hát kịch hà nội",
+        "nsưt thiện tùng được bổ nhiệm làm phó giám đốc nhà hát kịch hà nội"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Khai mạc Lễ hội Văn hóa Sông nước Cần Thơ lần thứ 2 năm 2026",
+      "links": [
+        "https://thanhnien.vn/dan-truong-phuong-my-chi-khuay-dong-le-hoi-van-hoa-song-nuoc-can-tho-185261231170452882.htm"
+      ],
+      "titles": [
+        "đan trường phương mỹ chi khuấy động lễ hội văn hóa sông nước cần thơ"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Phạm Anh Duy tiếc nuối khi dừng chân ở top 4 Ca sĩ mặt nạ 2026",
+      "links": [
+        "https://thanhnien.vn/cau-tu-lanh-pham-anh-duy-doi-doi-dat-show-sau-nhieu-nam-muu-sinh-chat-vat-185261231153406687.htm"
+      ],
+      "titles": [
+        "cậu tư lành phạm anh duy đổi đời đắt show sau nhiều năm mưu sinh chật vật"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Huy Khánh nhận 2 đề cử giải Ngôi sao xanh với phim Kế hoạch CM12",
+      "links": [
+        "https://thanhnien.vn/dien-vien-huy-khanh-nhan-tin-vui-185261231101351908.htm"
+      ],
+      "titles": [
+        "diễn viên huy khánh nhận tin vui"
+      ]
+    },
+    {
+      "t": "2026-12-31T17:50:21+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Steven Nguyễn đóng nam chính trong phim điện ảnh Người mẹ xấu",
+      "links": [
+        "https://dantri.com.vn/giai-tri/steven-nguyen-ap-luc-sau-2-phim-doanh-thu-thap-duoc-hong-dao-khich-le-20261231104246563.htm"
+      ],
+      "titles": [
+        "steven nguyễn áp lực sau 2 phim doanh thu thấp được hồng đào khích lệ"
       ]
     }
   ]
