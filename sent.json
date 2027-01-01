@@ -1,230 +1,13 @@
 {
   "slots": [
-    "2026-12-30T20:50:00+07:00",
     "2026-12-31T11:50:00+07:00",
     "2026-12-31T17:50:00+07:00",
     "2026-12-31T20:50:00+07:00",
     "2027-01-01T11:50:00+07:00",
-    "2027-01-01T17:50:00+07:00"
+    "2027-01-01T17:50:00+07:00",
+    "2027-01-01T20:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "game",
-      "h": "Rockstar cắt bỏ thành phố Sundown Beach và Abismo Key City trong quá trình phát triển GTA 6",
-      "links": [
-        "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc"
-      ],
-      "titles": [
-        "gta 6 players are making maps and studying cut content to predict potential single player "
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "game",
-      "h": "Game quản lý eSports Shotcaller: MOBA Manager ra mắt trên Steam với 5 khu vực và 30 tướng",
-      "links": [
-        "https://gamek.vn/game-thu-lmht-sap-co-tua-game-mo-phong-lam-hlv-esports-tu-tay-xay-dung-doi-hinh-va-chinh-phuc-chuc-vo-dich-the-gioi-178261229102157881.chn"
-      ],
-      "titles": [
-        "game thủ lmht sắp có tựa game mô phỏng làm hlv esports tự tay xây dựng đội hình và chinh p"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "game",
-      "h": "Honor of Kings đứng đầu doanh thu game di động toàn cầu năm 2026 với hơn 1,2 tỷ USD",
-      "links": [
-        "https://gamek.vn/15-game-di-dong-co-doanh-thu-cao-nhat-2026-co-ca-mot-game-nha-vng-phat-hanh-tai-viet-nam-gop-mat-178261230115454144.chn"
-      ],
-      "titles": [
-        "15 game di động có doanh thu cao nhất 2026 có cả một game nhà vng phát hành tại việt nam g"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "ai",
-      "h": "Samsung cho rằng Agentic AI có thể giúp TV thấu hiểu bối cảnh sinh hoạt và cá nhân hóa trải nghiệm sâu hơn",
-      "links": [
-        "https://vnexpress.net/samsung-muon-thay-doi-trai-nghiem-tv-voi-agentic-ai-5161942.html"
-      ],
-      "titles": [
-        "samsung muốn thay đổi trải nghiệm tv với agentic ai"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "ai",
-      "h": "Claude Fable 5.2 thắng GPT-6.3 Astra sau trận cờ vua kéo dài hơn 3 giờ ở mức suy luận tối đa",
-      "links": [
-        "https://genk.vn/gpt-63-dau-co-voi-claude-fable-52-o-muc-suy-luan-toi-da-cai-ket-bat-ngo-sau-3-tieng-thi-dau-165261230134952921.chn"
-      ],
-      "titles": [
-        "gpt 6 3 đấu cờ với claude fable 5 2 ở mức suy luận tối đa cái kết bất ngờ sau 3 tiếng thi "
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "ai",
-      "h": "Kỹ sư Anthropic xin lỗi vì âm thầm thử nghiệm thu thập dữ liệu người dùng trên ứng dụng Claude Desktop",
-      "links": [
-        "https://vnexpress.net/ky-su-anthropic-xin-loi-vi-thu-nghiem-giong-phan-mem-gian-diep-5161779.html"
-      ],
-      "titles": [
-        "kỹ sư anthropic xin lỗi vì thử nghiệm giống phần mềm gián điệp"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Nhi Trung ương tiếp nhận gần 200 bệnh nhi đột quỵ trong 2 năm qua",
-      "links": [
-        "https://vietnamnet.vn/be-gai-11-tuoi-o-ha-noi-bi-dot-quy-nao-dau-hieu-khoi-phat-ngay-trong-lop-hoc-2590000.html"
-      ],
-      "titles": [
-        "bé gái 11 tuổi ở hà nội bị đột quỵ não dấu hiệu khởi phát ngay trong lớp học"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "suckhoe",
-      "h": "Hà Nội ô nhiễm không khí nặng với chỉ số AQI vượt ngưỡng tím gây hại sức khỏe",
-      "links": [
-        "https://vnexpress.net/ha-noi-o-nhiem-muc-rat-khong-lanh-manh-who-phat-canh-bao-5161754.html"
-      ],
-      "titles": [
-        "hà nội ô nhiễm mức rất không lành mạnh who phát cảnh báo"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "chinhphu",
-      "h": "Cục Quản lý xuất nhập cảnh công khai số điện thoại 0993.676.868 để tiếp nhận phản ánh của người dân",
-      "links": [
-        "https://vietnamnet.vn/thieu-tuong-cao-minh-huyen-cong-khai-so-dien-thoai-go-vuong-xuat-nhap-canh-2589907.html",
-        "https://vietnamnet.vn/cuc-quan-ly-xuat-nhap-canh-noi-ve-250-000-truong-hop-duoc-go-tam-hoan-xuat-canh-2589855.html"
-      ],
-      "titles": [
-        "thiếu tướng cao minh huyền công khai số điện thoại apos gỡ vướng apos xuất nhập cảnh",
-        "cục quản lý xuất nhập cảnh nói về 250 000 trường hợp được gỡ tạm hoãn xuất cảnh"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ Quốc phòng đổi tên Cục Cứu hộ - Cứu nạn thành Cục Phòng thủ dân sự từ ngày 30-12",
-      "links": [
-        "https://tuoitre.vn/doi-ten-cuc-cuu-ho-cuu-nan-thanh-cuc-phong-thu-dan-su-thieu-tuong-vu-hong-anh-giu-chuc-cuc-truong-100261230135828911.htm"
-      ],
-      "titles": [
-        "đổi tên cục cứu hộ cứu nạn thành cục phòng thủ dân sự thiếu tướng vũ hồng anh giữ chức cục"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "chinhphu",
-      "h": "Hà Nội tiếp nhận hồ sơ cấp phép cho phương tiện chạy trong vùng phát thải thấp mở rộng từ ngày 1-1-2027",
-      "links": [
-        "https://dantri.com.vn/thoi-su/csgt-thong-bao-cap-phep-phuong-tien-vao-vung-phat-thai-thap-mo-rong-20261230162946454.htm"
-      ],
-      "titles": [
-        "csgt thông báo cấp phép phương tiện vào vùng phát thải thấp mở rộng"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "chinhphu",
-      "h": "Công an Nghệ An phát hiện và thu giữ 13 con hổ nuôi nhốt trái phép tại hai hộ dân ở xã Đông Thành",
-      "links": [
-        "https://vietnamnet.vn/phat-hien-13-con-ho-nuoi-nhot-trai-phep-tai-hai-nha-dan-o-nghe-an-2589977.html",
-        "https://vietnamnet.vn/cong-an-dua-it-nhat-2-con-ho-ra-khoi-mot-ho-dan-o-nghe-an-2589885.html",
-        "https://tuoitre.vn/cong-an-kham-xet-vu-ho-nuoi-nhot-giua-khu-dan-cu-nghe-an-100261230120820547.htm"
-      ],
-      "titles": [
-        "hình ảnh hàng trăm công an vận chuyển 13 con hổ khỏi hai nhà dân",
-        "công an đưa ít nhất 2 con hổ ra khỏi một hộ dân ở nghệ an",
-        "công an khám xét vụ hổ nuôi nhốt giữa khu dân cư nghệ an"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "chinhphu",
-      "h": "TP.HCM được giao hơn 244.200 tỷ đồng vốn đầu tư công năm 2027, tăng gần 64% so với năm 2026",
-      "links": [
-        "https://vnexpress.net/tp-hcm-duoc-giao-von-dau-tu-cong-ky-luc-5161932.html",
-        "https://tuoitre.vn/nam-2027-tphcm-phan-dau-huy-dong-gan-14-trieu-ti-dong-von-dau-tu-100261230144856053.htm"
-      ],
-      "titles": [
-        "tp hcm được giao vốn đầu tư công kỷ lục",
-        "năm 2027 tp hcm phấn đấu huy động gần 1 4 triệu tỉ đồng vốn đầu tư"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Hoa hậu Kỳ Duyên đóng phim 18+ Inherit của Thái Lan, có cảnh hôn Mai Davika",
-      "links": [
-        "https://vnexpress.net/hoa-hau-ky-duyen-dong-phim-18-cung-my-nhan-thai-lan-5161751.html"
-      ],
-      "titles": [
-        "hoa hậu kỳ duyên đóng phim 18 cùng mỹ nhân thái lan"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Lương Thu Trang và Quang Sự tái hợp trong phim Mặt trời không lặn phát sóng trên VTV1",
-      "links": [
-        "https://thanhnien.vn/cap-doi-bi-ghet-nhat-tram-cuu-ho-trai-tim-tai-hop-185261230140014275.htm"
-      ],
-      "titles": [
-        "cặp đôi bị ghét nhất trạm cứu hộ trái tim tái hợp"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Cẩm Ly và Minh Tuyết tái ngộ khán giả trong đêm nhạc Tình đắng tại TP.HCM",
-      "links": [
-        "https://tuoitre.vn/cam-ly-minh-tuyet-hoi-ngo-o-phong-tra-tphcm-khan-gia-sap-tat-tieng-vi-ho-reo-qua-sung-100261230131144393.htm"
-      ],
-      "titles": [
-        "cẩm ly minh tuyết hội ngộ ở phòng trà tp hcm khán giả sắp tắt tiếng vì hò reo quá sung"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Trúc Nhân, Tóc Tiên và loạt sao Việt chạy sô lịch diễn dày đặc dịp cuối năm 2026",
-      "links": [
-        "https://tuoitre.vn/mua-chay-show-cuoi-nam-cua-sao-viet-truc-nhan-kin-lich-son-tung-m-tp-ra-dong-100261230122854765.htm"
-      ],
-      "titles": [
-        "mùa chạy show cuối năm của sao việt trúc nhân kín lịch sơn tùng m tp rã đông"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Địch Lệ Nhiệt Ba đổi diện mạo tóc ngắn vàng ánh kim trên tạp chí Elle Trung Quốc",
-      "links": [
-        "https://tuoitre.vn/dich-le-nhiet-ba-lot-xac-voi-dien-mao-moi-100261230112736777.htm"
-      ],
-      "titles": [
-        "địch lệ nhiệt ba lột xác với diện mạo mới"
-      ]
-    },
-    {
-      "t": "2026-12-30T17:50:23+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Diễn viên Trung Anh kỷ niệm 29 năm ngày cưới bên bà xã Minh Hiếu",
-      "links": [
-        "https://vnexpress.net/ba-thap-nien-gan-bo-cua-vo-chong-nghe-si-trung-anh-5161179.html"
-      ],
-      "titles": [
-        "ba thập niên gắn bó của vợ chồng nghệ sĩ trung anh"
-      ]
-    },
     {
       "t": "2026-12-30T20:50:20+07:00",
       "topic": "bongda",
@@ -1999,6 +1782,192 @@
       ],
       "titles": [
         "mỹ nhân đài loan rời công ty hàn sau 14 năm gắn bó"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "bongda",
+      "h": "Bốn tuyển thủ Việt Nam gồm Thành Chung, Thành Long, Đình Bắc và Xuân Son vào đội hình tiêu biểu Đông Nam Á 2026",
+      "links": [
+        "https://vietnamnet.vn/tuyen-viet-nam-ap-dao-doi-hinh-tieu-bieu-dong-nam-a-2026-2590680.html"
+      ],
+      "titles": [
+        "tuyển việt nam áp đảo đội hình tiêu biểu đông nam á 2026"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "ai",
+      "h": "Mỹ ban hành loạt luật mới từ ngày 1/1 nhằm siết chặt quản lý AI và mạng xã hội",
+      "links": [
+        "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      ],
+      "titles": [
+        "meet the new tech laws of 2027"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "ai",
+      "h": "Bộ Khoa học và Công nghệ tiếp nhận đề xuất nghiên cứu và giảng dạy AI từ các chuyên gia",
+      "links": [
+        "https://vnexpress.net/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-hoat-dong-dau-tien-5162597.html"
+      ],
+      "titles": [
+        "mạng lưới chuyên gia ai việt nam toàn cầu mở đăng ký hoạt động đầu tiên"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Viện Tim mạch Bệnh viện 19-8 cứu sống nhiều bệnh nhân tim mạch phức tạp nhờ kỹ thuật ít xâm lấn",
+      "links": [
+        "https://vietnamnet.vn/benh-nhan-vuot-hang-ngan-km-sang-viet-nam-chua-tim-mach-2590593.html"
+      ],
+      "titles": [
+        "bệnh nhân vượt hàng ngàn km sang việt nam chữa tim mạch"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện 19-8 điều trị thành công hai ca hở van hai lá nặng bằng kỹ thuật kẹp qua ống thông M-TEER",
+      "links": [
+        "https://vnexpress.net/di-bo-hut-hoi-dau-hieu-canh-bao-ho-van-tim-5161562.html"
+      ],
+      "titles": [
+        "đi bộ hụt hơi dấu hiệu cảnh báo hở van tim"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Trung ương Huế mổ lấy thai thành công đón hai bé song sinh nhờ người chị ruột mang thai hộ",
+      "links": [
+        "https://vietnamnet.vn/nho-chi-41-tuoi-mang-thai-ho-em-gai-vo-oa-hanh-phuc-don-2-con-ngay-dau-nam-2590667.html"
+      ],
+      "titles": [
+        "nhờ chị 41 tuổi mang thai hộ em gái vỡ òa hạnh phúc đón 2 con ngày đầu năm"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Cục Quản lý Dược yêu cầu thu hồi hai lô mặt nạ đất sét nha đam và ôliu hết hạn công bố",
+      "links": [
+        "https://vnexpress.net/thu-hoi-hai-loai-mat-na-dat-set-5162592.html"
+      ],
+      "titles": [
+        "thu hồi hai loại mặt nạ đất sét"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Bệnh viện Xuyên Á phẫu thuật cấp cứu ba bệnh nhân bị chấn thương sọ não nặng do tai nạn",
+      "links": [
+        "https://dantri.com.vn/suc-khoe/nguoi-dan-ong-lac-tu-tphcm-sang-dong-nai-sau-khi-te-dap-dau-xuong-nen-nha-20261231120757774.htm"
+      ],
+      "titles": [
+        "người đàn ông lạc từ tphcm sang đồng nai sau khi té đập đầu xuống nền nhà"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Đi bộ nhanh hoặc leo cầu thang từ 2 đến 5 phút mỗi ngày giúp giảm 28% nguy cơ sa sút trí tuệ",
+      "links": [
+        "https://thanhnien.vn/nghien-cuu-dieu-ky-dieu-khi-nguoi-lon-tuoi-di-bo-nhanh-chi-5-phut-moi-ngay-185261228155513038.htm"
+      ],
+      "titles": [
+        "nghiên cứu điều kỳ diệu khi người lớn tuổi đi bộ nhanh chỉ 5 phút mỗi ngày"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Thủ tướng giao Bộ Y tế thống nhất đầu mối quản lý an toàn thực phẩm từ 1/4",
+      "links": [
+        "https://vnexpress.net/thu-tuong-muon-quan-ly-nguyen-lieu-den-tung-bua-an-nguoi-dan-5162630.html"
+      ],
+      "titles": [
+        "thủ tướng muốn quản lý nguyên liệu đến từng bữa ăn người dân"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội yêu cầu các nền tảng gọi xe tắt tính năng vào vùng phát thải thấp từ 1/1/2027",
+      "links": [
+        "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html",
+        "https://dantri.com.vn/thoi-su/yeu-cau-moi-voi-cac-ung-dung-giao-hang-khi-hoat-dong-o-vung-phat-thai-thap-20270101144555454.htm",
+        "https://vietnamnet.vn/de-nghi-hang-xe-cong-nghe-dieu-huong-trong-vung-phat-thai-thap-2590634.html"
+      ],
+      "titles": [
+        "chặn điều hướng xe xăng vào vùng phát thải thấp",
+        "yêu cầu mới với các ứng dụng giao hàng khi hoạt động ở vùng phát thải thấp",
+        "công an hà nội đề nghị hãng xe công nghệ điều hướng trong vùng phát thải thấp"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Ban Bí thư ban hành Kết luận 152 yêu cầu các địa phương chuyển trọng tâm từ chủ trương sang kết quả thực tế",
+      "links": [
+        "https://tuoitre.vn/ban-bi-thu-tap-trung-hoan-thien-bo-tri-sap-xep-can-bo-theo-vi-tri-viec-lam-100270101075953691.htm"
+      ],
+      "titles": [
+        "ban bí thư tập trung hoàn thiện bố trí sắp xếp cán bộ theo vị trí việc làm"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "TP.HCM thí điểm xe buýt theo nhu cầu kết nối ga metro Đại học Quốc gia từ ngày 1/1/2027",
+      "links": [
+        "https://tuoitre.vn/tphcm-du-kien-co-xe-buyt-theo-nhu-cau-dau-tien-tai-lang-dai-hoc-dat-xe-trong-3-phut-100270101152532297.htm"
+      ],
+      "titles": [
+        "tp hcm dự kiến có xe buýt theo nhu cầu đầu tiên tại làng đại học đặt xe trong 3 phút"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Hà Nội thông xe cầu vượt Láng Hạ - Giảng Võ và đẩy nhanh tiến độ Vành đai 1",
+      "links": [
+        "https://vnexpress.net/cau-vuot-dau-tien-tren-vanh-dai-1-ha-noi-thong-xe-5162665.html",
+        "https://vietnamnet.vn/cau-vuot-lang-ha-giang-vo-thong-xe-sau-thoi-gian-thi-cong-than-toc-2590628.html"
+      ],
+      "titles": [
+        "cầu vượt đầu tiên trên vành đai 1 hà nội thông xe",
+        "cầu vượt láng hạ giảng võ thông xe sau thời gian thi công thần tốc"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Nhà ga quốc tế T2 Nội Bài đạt chuẩn 4 sao của Skytrax sau khi mở rộng và tự động hóa",
+      "links": [
+        "https://vietnamnet.vn/nha-ga-t2-noi-bai-duoc-skytrax-trao-chung-nhan-4-sao-2590582.html",
+        "https://tuoitre.vn/nha-ga-t2-noi-bai-duoc-skytrax-xep-hang-4-sao-100270101131318362.htm"
+      ],
+      "titles": [
+        "nhà ga t2 nội bài được skytrax trao chứng nhận 4 sao",
+        "nhà ga t2 nội bài được skytrax xếp hạng 4 sao"
+      ]
+    },
+    {
+      "t": "2027-01-01T20:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Quỳnh Lý cầu hôn người mẫu Tú Hảo dưới chân núi Phú Sĩ ở Nhật Bản",
+      "links": [
+        "https://dantri.com.vn/giai-tri/nguoi-mau-tu-hao-duoc-cau-hon-ben-nui-phu-si-20270101163504107.htm",
+        "https://vnexpress.net/tu-hao-nhan-loi-cau-hon-cua-quynh-ly-5162616.html"
+      ],
+      "titles": [
+        "người mẫu tú hảo được cầu hôn bên núi phú sĩ",
+        "tú hảo nhận lời cầu hôn của quỳnh lý"
       ]
     }
   ]
