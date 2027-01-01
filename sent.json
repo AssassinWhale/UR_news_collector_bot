@@ -5,223 +5,10 @@
     "2026-12-31T20:50:00+07:00",
     "2027-01-01T11:50:00+07:00",
     "2027-01-01T17:50:00+07:00",
-    "2027-01-01T20:50:00+07:00"
+    "2027-01-01T20:50:00+07:00",
+    "2027-01-02T06:50:00+07:00"
   ],
   "items": [
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "Thủ môn Diogenes Vinicius của Santos tử nạn cùng gia đình trong vụ lật tàu cao tốc ở Brazil",
-      "links": [
-        "https://thanhnien.vn/dong-doi-cua-neymar-thu-mon-vinicius-bi-mat-tich-tren-bien-duoc-xac-nhan-da-thiet-mang-18526123020094996.htm",
-        "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-        "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "đồng đội của neymar thủ môn vinicius bị mất tích trên biển được xác nhận đã thiệt mạng",
-        "santos goalkeeper diógenes found dead after family boat tragedy in brazil",
-        "santos goalkeeper and baby son die in speedboat accident"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "Ba CLB Nhật Bản gồm FC Tokyo, Vissel Kobe và Urawa Red Diamonds quan tâm đến tiền đạo Đình Bắc",
-      "links": [
-        "https://dantri.com.vn/the-thao/truyen-thong-thai-lan-tiet-lo-ba-doi-bong-nhat-ban-muon-co-dinh-bac-20261230191926407.htm"
-      ],
-      "titles": [
-        "truyền thông thái lan tiết lộ ba đội bóng nhật bản muốn có đình bắc"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "HLV Kim Sang Sik dự kiến ký hợp đồng mới 2 năm với VFF trước thềm Đại hội VFF khóa X",
-      "links": [
-        "https://vietnamnet.vn/lo-thoi-diem-hlv-kim-sang-sik-tai-ky-hop-dong-luong-tang-dang-ke-2589992.html"
-      ],
-      "titles": [
-        "lộ thời điểm hlv kim sang sik tái ký hợp đồng lương tăng đáng kể"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "CLB Đà Nẵng đón trung vệ Đỗ Phi Long trở lại sau khi CLB CAND chiêu mộ Nguyễn Xuân Son",
-      "links": [
-        "https://thanhnien.vn/xuan-son-gian-tiep-dua-trung-ve-nhap-tich-cao-195-m-tro-lai-v-league-185261230190343416.htm",
-        "https://tuoitre.vn/trung-ve-nhap-tich-do-phi-long-tro-lai-de-giup-da-nang-dua-tru-hang-100261230155107905.htm"
-      ],
-      "titles": [
-        "xuân son gián tiếp đưa trung vệ nhập tịch cao 1 95 m trở lại v league",
-        "trung vệ nhập tịch đỗ phi long trở lại để giúp đà nẵng đua trụ hạng"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "bongda",
-      "h": "Chủ tịch FAT Madam Pang không hài lòng dù tuyển Thái Lan tăng 6 bậc trên bảng xếp hạng FIFA năm 2026",
-      "links": [
-        "https://dantri.com.vn/the-thao/madam-pang-nhan-xet-thang-than-ve-tuyen-thai-lan-hop-tac-voi-kiatisuk-20261230184246783.htm"
-      ],
-      "titles": [
-        "madam pang nhận xét thẳng thắn về tuyển thái lan hợp tác với kiatisuk"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "game",
-      "h": "Bộ Tư pháp Nga đưa hãng phát triển game Metro là 4A Games vào danh sách tổ chức không mong muốn",
-      "links": [
-        "https://www.ign.com/articles/metro-4a-games-designated-undesirable-russian-justice-ministry"
-      ],
-      "titles": [
-        "metro author hits back as russia designates developer 4a games an undesirable organization"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "suckhoe",
-      "h": "Trung tâm y tế Phú Quốc cứu sống cụ ông 56 tuổi bị ngưng tim do nhồi máu cơ tim cấp",
-      "links": [
-        "https://thanhnien.vn/hoi-chan-khan-giua-dao-va-dat-lien-cuu-benh-nhan-nhoi-mau-co-tim-cap-185261230180148893.htm"
-      ],
-      "titles": [
-        "hội chẩn khẩn giữa đảo và đất liền cứu bệnh nhân nhồi máu cơ tim cấp"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "suckhoe",
-      "h": "Cụ ông 60 tuổi ở Tây Ninh bị ngộ độc Metformin và tổn thương thận cấp do nôn ói kéo dài",
-      "links": [
-        "https://dantri.com.vn/suc-khoe/nguoi-dan-ong-nguy-kich-do-bien-chung-lien-quan-den-thuoc-tri-tieu-duong-20261230154640915.htm"
-      ],
-      "titles": [
-        "người đàn ông nguy kịch do biến chứng liên quan đến thuốc trị tiểu đường"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "suckhoe",
-      "h": "Nữ tay vợt pickleball bị gãy xương đùi do cố rướn người cứu bóng ngoài tầm với",
-      "links": [
-        "https://vietnamnet.vn/tay-vot-gay-dui-sau-khi-cuu-bong-tren-san-pickleball-chuyen-gia-noi-gi-2583693.html",
-        "https://vietnamnet.vn/nguoi-phu-nu-gap-nan-khi-choi-pickleball-ke-khoanh-khac-chan-quat-sang-1-ben-2584191.html",
-        "https://vietnamnet.vn/nu-tay-vot-21-tuoi-dut-day-chang-goi-tren-san-pickleball-2584988.html"
-      ],
-      "titles": [
-        "tay vợt gãy đùi sau khi cứu bóng trên sân pickleball chuyên gia nói gì",
-        "người phụ nữ gặp nạn khi chơi pickleball kể khoảnh khắc chân apos quặt sang 1 bên apos",
-        "cô gái 21 tuổi đứt dây chằng gối trên sân pickleball khóc rưng rức"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "suckhoe",
-      "h": "Phụ nữ 32 tuổi ở Trung Quốc nhập viện cấp cứu do ăn mía mốc sinh độc tố thần kinh 3-NPA",
-      "links": [
-        "https://vnexpress.net/an-mia-moc-de-tu-lanh-nguoi-phu-nu-suyt-chet-vi-doc-to-than-kinh-5161689.html"
-      ],
-      "titles": [
-        "ăn mía mốc để tủ lạnh người phụ nữ suýt chết vì độc tố thần kinh"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "suckhoe",
-      "h": "Bệnh viện Nhân Dân Gia Định nội soi gắp con lươn dài 30cm trong bàng quang cụ ông 69 tuổi",
-      "links": [
-        "https://vietnamnet.vn/nguoi-dan-ong-di-cap-cuu-vi-con-luon-trong-bang-quang-2583724.html"
-      ],
-      "titles": [
-        "người đàn ông đi cấp cứu vì con lươn trong bàng quang"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "suckhoe",
-      "h": "TP.HCM dự kiến hỗ trợ 100% BHYT cho người từ 60 đến dưới 65 tuổi từ ngày 1/1/2027",
-      "links": [
-        "https://vietnamnet.vn/tphcm-du-kien-ho-tro-100-phi-bhyt-cho-nguoi-tu-60-den-duoi-65-tuoi-2582990.html",
-        "https://vietnamnet.vn/tu-1-1-2027-them-2-nhom-phu-nu-duoc-ho-tro-tien-khi-sinh-con-2589825.html"
-      ],
-      "titles": [
-        "tphcm dự kiến hỗ trợ 100 phí bhyt cho người từ 60 đến dưới 65 tuổi",
-        "từ 1 1 2027 thêm 2 nhóm phụ nữ được hỗ trợ tiền khi sinh con"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Hà Nội mở rộng vùng phát thải thấp từ ngày 1-1-2027, cấm xe máy chạy ứng dụng và xe tải trên 3,5 tấn",
-      "links": [
-        "https://vietnamnet.vn/ha-noi-mo-rong-vung-phat-thai-thap-cam-them-nhieu-loai-xe-2590079.html",
-        "https://vnexpress.net/xe-tai-vao-vung-phat-thai-thap-o-ha-noi-phai-duoc-cap-phep-luu-thong-5161994.html",
-        "https://vietnamnet.vn/cong-an-ha-noi-huong-dan-cap-phep-xe-hoat-dong-trong-vung-phat-thai-thap-2590040.html"
-      ],
-      "titles": [
-        "hà nội mở rộng vùng phát thải thấp cấm thêm nhiều loại xe từ 1 1 2027",
-        "xe tải vào vùng phát thải thấp ở hà nội phải được cấp phép lưu thông",
-        "công an hà nội hướng dẫn cấp phép xe hoạt động trong vùng phát thải thấp"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Bộ Quốc phòng đề xuất bổ sung lực lượng dân quân tự vệ chuyên sâu gồm bắn tỉa, UAV, tác chiến mạng và điện tử",
-      "links": [
-        "https://dantri.com.vn/thoi-su/bo-quoc-phong-de-xuat-dan-quan-tu-ve-duoc-ban-tia-su-dung-uav-20261230161231857.htm"
-      ],
-      "titles": [
-        "bộ quốc phòng đề xuất dân quân tự vệ được bắn tỉa sử dụng uav"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "chinhphu",
-      "h": "Bắt tạm giam Phó Giám đốc Trung tâm đăng kiểm 20-08D ở Thái Nguyên vì nhận hối lộ để bỏ qua lỗi kiểm định",
-      "links": [
-        "https://vietnamnet.vn/bat-tam-giam-pho-giam-doc-trung-tam-dang-kiem-o-thai-nguyen-2589971.html"
-      ],
-      "titles": [
-        "bắt tạm giam phó giám đốc trung tâm đăng kiểm ở thái nguyên"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Trang Pháp tham gia đại nhạc hội chào năm mới 2027 của Đài truyền hình Hồ Nam",
-      "links": [
-        "https://tuoitre.vn/trang-phap-dien-dai-nhac-hoi-nam-moi-co-truong-lang-hach-thua-loi-cuc-tinh-y-cung-loat-sao-hoa-ngu-100261230164416294.htm"
-      ],
-      "titles": [
-        "trang pháp diễn đại nhạc hội năm mới có trương lăng hách thừa lỗi cúc tịnh y cùng loạt sao"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Phim điện ảnh Người mẹ xấu do Hoàng Tuấn Cường đạo diễn ra mắt rạp ngày 31.12",
-      "links": [
-        "https://thanhnien.vn/hong-dao-khen-steven-nguyen-noi-ve-danh-xung-ba-me-quoc-dan-185261229180429267.htm"
-      ],
-      "titles": [
-        "hồng đào khen steven nguyễn nói về danh xưng bà mẹ quốc dân"
-      ]
-    },
-    {
-      "t": "2026-12-30T20:50:20+07:00",
-      "topic": "nguoinoitieng",
-      "h": "Á hậu Kim Duyên đóng chung phim Remaining Sea với tài tử Hàn Quốc Lee Dong Gun",
-      "links": [
-        "https://thanhnien.vn/a-hau-kim-duyen-xay-nha-7-phong-ngu-dong-phim-cung-lee-dong-gun-185261230112126717.htm"
-      ],
-      "titles": [
-        "á hậu kim duyên xây nhà 7 phòng ngủ đóng phim cùng lee dong gun"
-      ]
-    },
     {
       "t": "2026-12-31T11:50:20+07:00",
       "topic": "bongda",
@@ -1968,6 +1755,268 @@
       "titles": [
         "người mẫu tú hảo được cầu hôn bên núi phú sĩ",
         "tú hảo nhận lời cầu hôn của quỳnh lý"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "bongda",
+      "h": "Brighton tiếp đón Man Utd tại vòng 19 Ngoại hạng Anh trong bối cảnh sở hữu phong độ cao và giữ vững top 4",
+      "links": [
+        "https://vietnamnet.vn/nhan-dinh-bong-da-brighton-vs-mu-cam-bay-cho-quy-do-2590502.html",
+        "https://dantri.com.vn/the-thao/hlv-pochettino-dat-muc-tieu-giup-man-utd-pha-dop-san-khach-20270102020350310.htm",
+        "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+      ],
+      "titles": [
+        "nhận định brighton vs mu cạm bẫy chờ quỷ đỏ",
+        "hlv pochettino đặt mục tiêu giúp man utd phá dớp sân khách",
+        "premier league team news predicted lineups for the weekend action"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "bongda",
+      "h": "Tiền đạo Nguyễn Xuân Son sẵn sàng ra mắt CLB CAND trong trận gặp Sông Lam Nghệ An tại vòng 1/8 Cúp Quốc gia",
+      "links": [
+        "https://vietnamnet.vn/vong-1-8-cup-quoc-gia-xuan-son-ra-mat-cand-2590654.html",
+        "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm"
+      ],
+      "titles": [
+        "vòng 1 8 cúp quốc gia xuân son ra mắt cand",
+        "lịch trực tiếp vòng 16 đội cúp quốc gia chờ xuân son ra mắt clb công an nhân dân"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "bongda",
+      "h": "Leeds United đánh bại Everton 3-1 để vươn lên vị trí thứ tư trên bảng xếp hạng Ngoại hạng Anh",
+      "links": [
+        "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+        "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+        "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+        "https://www.skysports.com/football/leeds-united-vs-everton/report/559629"
+      ],
+      "titles": [
+        "calvert lewin haunts everton to move leeds up to fourth and boost european push",
+        "leeds beat struggling everton to jump into top four",
+        "leeds dominate everton as calvert lewin haunts former side",
+        "calvert lewin shines as leeds beat everton on poor night for pickford"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "bongda",
+      "h": "Al Nassr thua Al Hilal 0-1 tại Saudi Pro League sau khi Cristiano Ronaldo sút dội xà ngang",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-al-nassr-vs-al-hilal-ronaldo-hut-sieu-pham-2590381.html"
+      ],
+      "titles": [
+        "ronaldo hụt siêu phẩm al nassr thua đau al hilal"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "bongda",
+      "h": "Tiền đạo Arthur Sales của Mamelodi Sundowns qua đời ở tuổi 24 vì chấn thương đầu trong buổi tập",
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward"
+      ],
+      "titles": [
+        "brazilian striker sales 24 dies after suffering head injury in training",
+        "arthur sales mamelodi sundowns brazilian forward dies aged 24 after training collision"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "bongda",
+      "h": "U.23 Việt Nam chuẩn bị bước vào năm 2027 với lịch trình tham dự 4 giải đấu liên tiếp",
+      "links": [
+        "https://thanhnien.vn/u23-viet-nam-khat-khao-chinh-phuc-vu-dai-chau-luc-185261230172857125.htm",
+        "https://thanhnien.vn/lich-thi-dau-doi-tuyen-viet-nam-nam-2027-moi-nhat-hai-don-vi-mua-ban-quyen-phat-kenh-nao-185270101172341523.htm"
+      ],
+      "titles": [
+        "u 23 việt nam khát khao chinh phục vũ đài châu lục",
+        "lịch thi đấu đội tuyển việt nam năm 2027 mới nhất hai đơn vị mua bản quyền phát kênh nào"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "cr7",
+      "h": "Al Nassr thua Al Hilal 0-1 khiến Ronaldo lỡ cơ hội rút ngắn khoảng cách trong cuộc đua vô địch Saudi Pro League",
+      "links": [
+        "https://vietnamnet.vn/ket-qua-bong-da-al-nassr-vs-al-hilal-ronaldo-hut-sieu-pham-2590381.html"
+      ],
+      "titles": [
+        "ronaldo hụt siêu phẩm al nassr thua đau al hilal"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "game",
+      "h": "Bản mod Skyblivion làm lại tựa game Oblivion trên nền tảng Skyrim sẽ phát hành chính thức vào ngày 20/3/2027",
+      "links": [
+        "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+      ],
+      "titles": [
+        "it s happening skyblivion finally has a release date"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "ai",
+      "h": "Anthropic thừa nhận vô tình gửi tiêu đề đoạn chat và dữ liệu vị trí của người dùng Claude cho nền tảng Sift trong hơn 2 năm",
+      "links": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      ],
+      "titles": [
+        "anthropic says it unintentionally sent chat and location data to a third party"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "ai",
+      "h": "Hãng thiết bị ghi âm AI Plaud thông báo bị hacker tấn công mạng, đánh cắp các bản ghi âm, bản chép lời và tóm tắt AI của khách hàng",
+      "links": [
+        "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      ],
+      "titles": [
+        "plaud says a hacker may have accessed your private recordings and conversations"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Gần 95% người bệnh dưới 50 tuổi mắc ung thư đại trực tràng phát hiện bệnh khi có triệu chứng",
+      "links": [
+        "https://thanhnien.vn/ung-thu-dai-truc-trang-o-nguoi-tre-nghien-cuu-phat-hien-3-dau-hieu-thuong-gap-185261231190028883.htm"
+      ],
+      "titles": [
+        "ung thư đại trực tràng ở người trẻ nghiên cứu phát hiện 3 dấu hiệu thường gặp"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Kiểm soát huyết áp, không tiểu đường và hút thuốc giúp sống thêm gần 13 năm không mắc sa sút trí tuệ",
+      "links": [
+        "https://www.sciencedaily.com/releases/2026/12/261215075928.htm"
+      ],
+      "titles": [
+        "avoiding these three risk factors could mean living 13 more years without dementia"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "suckhoe",
+      "h": "Các nhà khoa học lần đầu xác định 2 loại tế bào não có sự thay đổi rõ rệt ở người bị trầm cảm",
+      "links": [
+        "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
+      ],
+      "titles": [
+        "for the first time scientists pinpoint two types of brain cells linked to depression"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Từ ngày 1/1/2027, tiền lương thấp nhất làm căn cứ đóng bảo hiểm xã hội bắt buộc tăng lên 4,04 - 5,7 triệu đồng/tháng tùy vùng.",
+      "links": [
+        "https://vnexpress.net/tien-luong-lam-can-cu-dong-bhxh-thay-doi-the-nao-tu-1-1-2027-5162242.html"
+      ],
+      "titles": [
+        "tiền lương làm căn cứ đóng bhxh thay đổi thế nào từ 1 1 2027"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Doanh nghiệp trả lương thấp hơn mức lương tối thiểu vùng từ 1/1/2027 có thể bị phạt tới 150 triệu đồng theo Nghị định 283/2026.",
+      "links": [
+        "https://tuoitre.vn/tu-1-1-2027-doanh-nghiep-tra-luong-thap-hon-luong-toi-thieu-vung-co-the-bi-phat-den-150-trieu-dong-100270101151900598.htm"
+      ],
+      "titles": [
+        "từ 1 1 2027 doanh nghiệp trả lương thấp hơn lương tối thiểu vùng có thể bị phạt đến 150 tr"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "TP.HCM khởi công 12 dự án và khánh thành 8 công trình tổng vốn 38.645 tỷ đồng vào đầu năm 2027.",
+      "links": [
+        "https://vietnamnet.vn/tphcm-khoi-cong-12-du-an-von-hon-38-600-ty-dong-dau-nam-moi-2027-2590566.html"
+      ],
+      "titles": [
+        "tphcm dự kiến khởi công 12 dự án vốn hơn 38 600 tỷ đồng đầu năm mới 2027"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "chinhphu",
+      "h": "Ngày đầu kỳ nghỉ Tết Dương lịch 2027, toàn quốc xảy ra 38 vụ tai nạn giao thông làm 24 người chết và 22 người bị thương.",
+      "links": [
+        "https://vietnamnet.vn/ngay-dau-nghi-tet-duong-lich-24-nguoi-tu-vong-do-tai-nan-giao-thong-2590669.html",
+        "https://tuoitre.vn/tai-nan-giao-thong-ngay-dau-nam-giam-gan-46-xu-ly-hon-15300-truong-hop-vi-pham-100270101182054794.htm",
+        "https://dantri.com.vn/thoi-su/ngay-dau-tien-cua-nam-moi-38-vu-tai-nan-tren-ca-nuoc-lam-24-nguoi-chet-20270101182655402.htm"
+      ],
+      "titles": [
+        "ngày đầu nghỉ tết dương lịch 24 người tử vong do tai nạn giao thông",
+        "tai nạn giao thông ngày đầu năm giảm gần 46 xử lý hơn 15 300 trường hợp vi phạm",
+        "ngày đầu tiên của năm mới 38 vụ tai nạn trên cả nước làm 24 người chết"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Lễ hội Văn hóa Sông nước Cần Thơ lần 2 thu hút hàng nghìn khán giả với sân khấu nổi độc đáo",
+      "links": [
+        "https://dantri.com.vn/giai-tri/dan-truong-giu-phong-do-tuoi-50-he-lo-ve-man-dien-tren-song-gay-chu-y-20270101200902404.htm"
+      ],
+      "titles": [
+        "đan trường giữ phong độ tuổi 50 hé lộ về màn diễn trên sông gây chú ý"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Diễn viên Nguyễn Lâm Thảo Tâm chính thức đăng ký kết hôn với bạn trai Huy Bùi vào cuối năm 2026",
+      "links": [
+        "https://dantri.com.vn/giai-tri/nang-tho-cua-mat-biec-sau-7-nam-lay-chong-kem-tuoi-nhan-sac-thang-hang-20270101172540101.htm"
+      ],
+      "titles": [
+        "nàng thơ của mắt biếc sau 7 năm lấy chồng kém tuổi nhan sắc thăng hạng"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Rapper Đào Tử A1J phát hành album phòng thu thứ ba mang tên Young Girl Big City",
+      "links": [
+        "https://vnexpress.net/dao-tu-a1j-rapper-gen-z-da-nang-5154122.html"
+      ],
+      "titles": [
+        "đào tử a1j rapper gen z đa năng"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "Lana Del Rey phát hành hai album mới Stove và You've Got A Friend vào ngày 16 tháng 4",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "lana del rey reveals release date for two new albums"
+      ]
+    },
+    {
+      "t": "2027-01-02T06:50:17+07:00",
+      "topic": "nguoinoitieng",
+      "h": "NSND Thanh Lam được chồng bác sĩ hôn đắm đuối trong khoảnh khắc giao thừa chào năm mới 2027",
+      "links": [
+        "https://vietnamnet.vn/tin-sao-viet-1-1-2027-nsnd-thanh-lam-duoc-chong-bac-si-hon-2590635.html"
+      ],
+      "titles": [
+        "nsnd thanh lam được chồng bác sĩ hôn mc quyền linh tươi tắn ngày đầu năm"
       ]
     }
   ]
